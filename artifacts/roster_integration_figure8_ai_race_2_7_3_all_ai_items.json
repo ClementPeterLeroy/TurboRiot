@@ -1,0 +1,101 @@
+{
+	"active_items": 1,
+	"brake_frames": 2765,
+	"difficulty": 2,
+	"drift_frames": 1938,
+	"item_uses": 31,
+	"items_enabled": true,
+	"laps": 3,
+	"mini_turbo_frames": 432,
+	"passed": true,
+	"pickups": 31,
+	"racers": 7,
+	"results": [
+		{
+			"dnf": false,
+			"laps": [
+				34.566666666666,
+				33.0333333333315,
+				31.4166666666649
+			],
+			"name": "You (AI)",
+			"order": 1,
+			"recoveries": 0,
+			"time": 99.0166666666623
+		},
+		{
+			"dnf": false,
+			"laps": [
+				32.8166666666661,
+				34.1499999999981,
+				32.4166666666648
+			],
+			"name": "Comet",
+			"order": 2,
+			"recoveries": 0,
+			"time": 99.383333333329
+		},
+		{
+			"dnf": false,
+			"laps": [
+				33.916666666666,
+				32.5999999999982,
+				33.7999999999981
+			],
+			"name": "Echo",
+			"order": 3,
+			"recoveries": 0,
+			"time": 100.316666666662
+		},
+		{
+			"dnf": false,
+			"laps": [
+				34.166666666666,
+				33.0499999999981,
+				33.3666666666648
+			],
+			"name": "Moxie",
+			"order": 4,
+			"recoveries": 0,
+			"time": 100.583333333329
+		},
+		{
+			"dnf": false,
+			"laps": [
+				33.1333333333327,
+				34.5833333333314,
+				33.0999999999981
+			],
+			"name": "Rivet",
+			"order": 5,
+			"recoveries": 0,
+			"time": 100.816666666662
+		},
+		{
+			"dnf": false,
+			"laps": [
+				32.8833333333328,
+				34.4666666666647,
+				33.5999999999981
+			],
+			"name": "Volt",
+			"order": 6,
+			"recoveries": 0,
+			"time": 100.949999999996
+		},
+		{
+			"dnf": false,
+			"laps": [
+				34.2833333333327,
+				35.749999999998,
+				32.4333333333315
+			],
+			"name": "Dash",
+			"order": 7,
+			"recoveries": 0,
+			"time": 102.466666666662
+		}
+	],
+	"simulation_seconds": 105.483333333329,
+	"wall_seconds": 56.714873
+}

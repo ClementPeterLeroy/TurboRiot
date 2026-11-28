@@ -6,4 +6,4 @@ static func expected_hash(path: String, previous: String) -> String:
 	if _approved.is_empty():
 		var fixture: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/music_update.json"))
 		_approved=fixture.approved_code_hashes
-	return _approved.get(path,previous)
+	return preload("res://tests/roster_scope.gd").expected_hash(path,_approved.get(path,previous))

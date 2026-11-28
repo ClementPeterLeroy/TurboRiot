@@ -6,6 +6,24 @@ Pending developer acceptance. Project/menu/HUD identify `0.6.1-dev`; Windows num
 
 Initial circuit delivery: circuit selection, **two new beta test circuits without finished environments or scenery — Figure-8 Circuit and GCN Yoshi Circuit (DS)** — and corrections for racing FPS drops and Figure-8 crossing collisions. The subsequent Figure-8 and Yoshi environment assemblies below remain within this same Unreleased version. The existing reference circuit remains available. No beta release or developer acceptance is implied.
 
+### v0.7 Phase 3 complete kart collection - 2026-11-28
+
+- Added five distinct editable Blender/GLB kart assets: Stardust, Grand Prix, Deep Sea, Spark and Wildfire. Reused the common wheelbase, pivots, seating/effect interfaces and mechanical authoring helpers; no new characters or kart statistics. Vandal, Rivet and the pre-task production pairing remain byte-identical.
+- Added independent RosterAsset resources/wrappers, compatible preview profiles and a six-kart development collection. Supports common-scale comparison, individual front/rear/side views, seated/empty inspection, steering/axle animation, attachment markers and Deep Sea's optional propeller. Production menus/lineup are unchanged.
+- Consolidated static geometry and materials; identical wheel pairs share mesh data while retaining independent pivots. New karts use 2,624-7,020 assembled triangles, three/four materials and six/seven render objects. Neutral swatches use vertex colours, with separate tintable paint and emissive/window surfaces.
+- Full suite: **2,765 checks, zero failures**, including 384 collection assertions; final post-export asset checks also pass 384/0. Read-only wheel/body clearance audit: **40 cases, zero failures**, excluding intentional axle/wishbone-to-hub connections. Native import and 31 comparison/individual captures pass. The checks caught/fixed Boolean cutter orientation, bonnet stripe/tiny triangles and a Wildfire splitter steering interference.
+- Original designs are adapted to the common chassis: shortened vintage proportions, open submarine canopy and compact fins. Art acceptance, extreme-steering hand separation, detailed seat/boot clipping, transparency/device review and future mixed-grid performance remain pending. No production race assignment or final artwork approval implied. [Exact sources, exports, wrapper paths, counts, controls, validation and limits](docs/kart-collection.md).
+- Remains Unreleased, with unchanged runtime version. No staging, commits, pushes, tags, branches or GitHub actions.
+
+### v0.7 Phase 2 character/kart integration - 2026-11-28
+
+- Replaced gameplay visual geometry with configurable character/kart resources for the local player and every AI, across all four circuits and both existing race modes. Preserved gameplay controller, collisions, inventory, camera, AI and race algorithms. Rivet's temporary appearance is accepted for this phase; no remodelling.
+- Added a generic visual adapter: pelvis-anchor attachment, independent idle/left/right pose blending, signed axle rotation, front/steering-wheel pivots, existing chassis lean and dust, twin marker-aligned boost exhausts and reset cleanup. Racer palettes use per-instance overrides only on designated purple material slots; original canonical wrappers remain purple.
+- Optimised GLB export without modifying Blender masters or triangle counts: Rivet 48 objects to one; Vandal 28 to six. Shared neutral vertex-colour materials reduce runtime surfaces while preserving separate tintable slots, meshes and independent poses.
+- Final suite **2,381 checks, zero failures**, including 396 integration assertions; 114 asset checks and 115/114 City audits pass. Seven racers finish three item-enabled laps on all four circuits with no DNF; City records two recoveries. Real local three-lap progression/music and native mixer pause/loop validation pass.
+- Matched seven-racer 1080p sample: **200.88 -> 170.57 FPS**, mean **4.978 -> 5.863 ms**, P99 **9.308 -> 10.610 ms**. This is a measured performance cost, not a regression-free claim; broader device/circuit performance acceptance remains pending. Steering hands have no IK and prototype clipping needs manual review. Actual Grand Prix sequencing is absent; consecutive ordinary races/restarts are covered. [Architecture, files, replacement procedure, screenshots and evidence](docs/roster-integration.md).
+- Remains Unreleased with unchanged runtime metadata. No Git/GitHub operations or additional roster content.
+
 ### v0.7 Phase 1 authoring foundations - 2026-11-28
 
 - Added neutral editable character/kart Blender templates, independent Rivet/Vandal source prototypes and explicit GLB exports. Shared 20-bone A-pose rig, four initial animated poses, reference seat/collision guides, wheel/steering pivots and driver/hand/foot/exhaust attachment transforms establish a visual contract.

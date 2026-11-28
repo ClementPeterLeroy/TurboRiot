@@ -1,0 +1,18 @@
+{
+	"draw_calls": 1277.08046453754,
+	"duration_s": 12,
+	"fps": 200.87851648841,
+	"frames": 2411,
+	"item_seed": 7102,
+	"legacy_visuals": true,
+	"mean_ms": 4.97813313977603,
+	"p95_ms": 8.546,
+	"p99_ms": 9.308,
+	"phase": "before_matched",
+	"racers": 7,
+	"resolution": [
+		1920,
+		1080
+	],
+	"warmup_physics_ticks": 240
+}

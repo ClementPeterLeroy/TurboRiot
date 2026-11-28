@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="RosterAsset" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/roster/roster_asset.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/roster/Wildfire.tscn" id="2"]
+[resource]
+script = ExtResource("1")
+id = &"wildfire"
+display_name = "Wildfire"
+kind = "kart"
+scene = ExtResource("2")
+tint_materials = PackedStringArray("BodyPaint")

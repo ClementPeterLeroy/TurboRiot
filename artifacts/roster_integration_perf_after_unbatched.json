@@ -1,0 +1,15 @@
+{
+	"draw_calls": 1587.54598445596,
+	"duration_s": 12,
+	"fps": 128.593143536849,
+	"frames": 1544,
+	"mean_ms": 7.77646437823835,
+	"p95_ms": 11.504,
+	"p99_ms": 12.338,
+	"phase": "after_unbatched",
+	"racers": 7,
+	"resolution": [
+		1920,
+		1080
+	]
+}

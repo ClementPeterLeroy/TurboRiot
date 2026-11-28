@@ -35,8 +35,12 @@ static func validate(asset: RosterAsset) -> PackedStringArray:
    for animation in ANIMATIONS:
     if not player.has_animation(animation):errors.append('%s: missing animation %s'%[asset.id,animation])
  elif asset.kind=='kart':
-  for name in ['DriverAnchor','LeftHandTarget','RightHandTarget','LeftFootTarget','RightFootTarget','ExhaustLeft','ExhaustRight','FrontLeft','FrontRight','RearLeft','RearRight','SteeringWheel']:
+  for name in ['DriverAnchor','LeftHandTarget','RightHandTarget','LeftFootTarget','RightFootTarget','ExhaustLeft','ExhaustRight','FrontLeft','FrontRight','RearLeft','RearRight','SteeringWheel','FrontLeftSpin','FrontRightSpin','RearLeftSpin','RearRightSpin']:
    if not root.find_child(name,true,false):errors.append('%s: missing attachment/pivot %s'%[asset.id,name])
+  for wheel_name in ['FrontLeft','FrontRight','RearLeft','RearRight']:
+   var wheel := root.find_child(wheel_name,true,false)
+   var spin := root.find_child(wheel_name+'Spin',true,false)
+   if wheel and spin and spin.get_parent()!=wheel:errors.append('%s: %sSpin must be a direct child of %s'%[asset.id,wheel_name,wheel_name])
  else:errors.append('%s: unsupported asset kind %s'%[asset.id,asset.kind])
  root.free()
  return errors

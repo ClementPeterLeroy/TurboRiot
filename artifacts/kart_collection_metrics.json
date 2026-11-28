@@ -1,0 +1,47 @@
+{
+  "stardust": {
+    "triangles": 3586,
+    "render_objects": 6,
+    "unique_mesh_resources": 4,
+    "materials": 3,
+    "material_surfaces": 13,
+    "source": "assets/karts/stardust/sources/stardust.blend",
+    "glb": "assets/karts/stardust/stardust.glb"
+  },
+  "grand_prix": {
+    "triangles": 3626,
+    "render_objects": 6,
+    "unique_mesh_resources": 4,
+    "materials": 3,
+    "material_surfaces": 13,
+    "source": "assets/karts/grand_prix/sources/grand_prix.blend",
+    "glb": "assets/karts/grand_prix/grand_prix.glb"
+  },
+  "deep_sea": {
+    "triangles": 7020,
+    "render_objects": 7,
+    "unique_mesh_resources": 5,
+    "materials": 4,
+    "material_surfaces": 15,
+    "source": "assets/karts/deep_sea/sources/deep_sea.blend",
+    "glb": "assets/karts/deep_sea/deep_sea.glb"
+  },
+  "spark": {
+    "triangles": 4676,
+    "render_objects": 6,
+    "unique_mesh_resources": 4,
+    "materials": 4,
+    "material_surfaces": 14,
+    "source": "assets/karts/spark/sources/spark.blend",
+    "glb": "assets/karts/spark/spark.glb"
+  },
+  "wildfire": {
+    "triangles": 2624,
+    "render_objects": 6,
+    "unique_mesh_resources": 4,
+    "materials": 3,
+    "material_surfaces": 13,
+    "source": "assets/karts/wildfire/sources/wildfire.blend",
+    "glb": "assets/karts/wildfire/wildfire.glb"
+  }
+}

@@ -447,6 +447,33 @@ Retain checks 1-276. These checks do not mark the generated prototypes productio
 - [ ] **281. Pivots and performance.** Exercise steering/axle motion, confirm separate wheel/steering pivots and exhaust alignment, then profile repeated instances. Consolidate compatible meshes before full-grid integration.
 - [ ] **282. Approval boundary.** Verify existing game assets and behaviour remain intact. Obtain explicit art/technical approval before gameplay replacement; no additional racers, release or automatic integration.
 
+## v0.7 Phase 2 gameplay integration - manual acceptance pending
+
+Retain checks 1-282. Rivet's prototype appearance is accepted for integration, not final art approval.
+
+- [ ] **283. Complete field.** Inspect local and six AI racers across all four circuits in Quick Race and Time Trial. All use the configured character/kart; palette assignments remain recognizable.
+- [ ] **284. Seat and camera.** Confirm facing, pelvis/seat contact, feet inside cockpit, visible head/shoulders, ground clearance and no significant frame clipping. Check 80 km/h straight-line visual stability and genuine jumps/landings.
+- [ ] **285. Moving parts.** Accelerate/reverse, steer both ways and drift; wheel direction, front steering, steering wheel, pose transitions and chassis lean work independently per racer. Inspect hand separation at steering extremes (no IK implemented).
+- [ ] **286. Colour isolation.** Compare all racer colours; skin, tyres and metal stay neutral, other racers do not change, and canonical purple remains available in the workshop.
+- [ ] **287. Effects and gameplay.** Exercise pads, mushroom, mini-turbos, item use/impacts, spin-outs, collisions, falls/recovery and finish/results. Confirm twin exhaust feedback timing and unchanged handling.
+- [ ] **288. Lifecycle/music.** Pause/resume in normal/final laps, restart, abandon and start consecutive races. Music position/state remains correct and new drivers reset correctly. Actual Grand Prix sequencing awaits implementation.
+- [ ] **289. Replacement workflow.** Reimport a compatible manually authored character/kart through wrappers/profile resources without changing race/physics/AI/items/circuits/camera/menu code. Invalid rig/animation/pivot configuration produces useful diagnostics.
+- [ ] **290. Performance.** Profile a full grid on the target PC across all circuits and exported builds. Record the measured reference-sample cost (~15% FPS reduction); no blanket no-regression claim or all-device 60 FPS guarantee.
+- [ ] **291. Device/integration acceptance.** Test actual controller input, prolonged racing and exported-device visual stability; record remaining clipping/animation issues and explicitly accept this integration separately from final artwork.
+
+## v0.7 Phase 3 kart collection - manual art/fit acceptance pending
+
+Retain checks 1-291; the production racing lineup is not changed by this asset-only phase.
+
+- [ ] **292. Collection and sources.** Open the six-kart collection with F6, cycle all/individual views and inspect each new editable Blender source/GLB/wrapper/profile. Existing Vandal and Rivet remain unchanged.
+- [ ] **293. Stardust and Grand Prix identity.** Inspect teardrop body, sweeping comet fins and lights versus the compact vintage torpedo, oval grille, cream stripe, side pipes and windscreen. Confirm distinct silhouettes and the common chassis scale.
+- [ ] **294. Deep Sea identity.** Inspect the actual green submarine hull, four framed portholes, seam/rivets, partial observation glass, curved lamp, side fins and three-blade propeller. Confirm driver visibility and rear recognition; no third-party insignia or new physics.
+- [ ] **295. Spark and Wildfire identity.** Confirm Spark's squared/chamfered nose, bumper, side power cells, battery and cyan indicators; contrast Wildfire's arrowhead, flame fins/inlays and angular exhaust. Review artistic differences from supplied references.
+- [ ] **296. Seated fit.** Toggle the unchanged prototype driver in every kart. Inspect pelvis/seat, glove grips, knees/boots/pedals, head, hair and shoulders from all views and extreme steering poses. Idle joint alignment is automated; full surface clipping and steering IK are not certified.
+- [ ] **297. Moving parts and markers.** Exercise forward tyre spin, both steering directions, steering wheel and optional propeller; inspect all markers. Confirm clearance at full steering and no unintended body/wheel intersection, ground clipping or driver concealment.
+- [ ] **298. Materials and performance readiness.** Inspect canonical palettes, glass sorting and emissive surfaces under varied lighting/exported builds. Review geometry/material counts and shared wheel meshes; profile a future mixed racing grid before adopting the new assets.
+- [ ] **299. Scope and acceptance.** Verify current production visuals/physics/AI/items/camera/music/circuits remain intact. Record art/fit acceptance and remaining compromises separately; do not automatically replace the lineup or declare a release.
+
 ## Review record
 
 | Build | Date/tester | Controls/hardware/resolution | Checks/results | Acceptance |
@@ -486,3 +513,5 @@ Retain checks 1-276. These checks do not mark the generated prototypes productio
 | v0.6.1-dev menu/music | Pending | Pending | Checks 263-276 plus retained regressions pending; actual Grand Prix mode unavailable | Unreleased / not accepted |
 
 Automation is documented separately in [validation](../validation.md). A checkbox is a human verification result, not a unit-test result. Codex must never stage, commit, push, tag, publish a release or perform GitHub actions.
+
+Phase 2 integration acceptance remains pending; prototype art acceptance alone does not mark a release.

@@ -62,6 +62,8 @@ def check(value,label):
 expected={**fixture['frozen_files'],**fixture['current_hashes']}
 music=json.loads((ROOT/'tests/fixtures/music_update.json').read_text())['approved_code_hashes']
 expected.update({p:h for p,h in music.items() if p in expected})
+integration=json.loads((ROOT/'tests/fixtures/roster_integration.json').read_text())['approved_code_hashes']
+expected.update({p:h for p,h in integration.items() if p in expected})
 for path,digest in expected.items():
     check(hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest,'File scope/hash: '+path)
 for name,objects in fixture['objects'].items():
@@ -92,6 +94,7 @@ for name,objects in fixture['objects'].items():
     if name=='architectural_links':check(set(o.name for o in bpy.context.scene.objects if o.type=='MESH')==set(objects),'Exactly the two local infills are removed; all other groups remain')
 report={'checks':len(results),'failures':sum(not r['passed'] for r in results),'details':details,'results':results}
 output='music_city_locality_audit.json' if (ROOT/'tests/fixtures/music_update.json').exists() else 'v061_city_transitions_audit.json'
+output='roster_integration_locality_audit.json'
 (ROOT/'artifacts'/output).write_text(json.dumps(report,indent=2)+'\n')
 print('CITY_TRANSITION_AUDIT',report['checks'],report['failures'],details,flush=True)
 if report['failures']:raise RuntimeError('Source/locality audit failed')

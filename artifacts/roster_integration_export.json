@@ -1,0 +1,18 @@
+{
+  "rivet": {
+    "triangles_before": 6100,
+    "triangles_after": 6100,
+    "objects_before": 48,
+    "render_objects_after": 1,
+    "material_surfaces": 2,
+    "source_modified": false
+  },
+  "vandal": {
+    "triangles_before": 2456,
+    "triangles_after": 2456,
+    "objects_before": 28,
+    "render_objects_after": 6,
+    "material_surfaces": 12,
+    "source_modified": false
+  }
+}

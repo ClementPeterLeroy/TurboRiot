@@ -7,3 +7,5 @@ id = &"rivet"
 display_name = "Rivet"
 kind = "character"
 scene = ExtResource("2")
+
+tint_materials = PackedStringArray("MechanicPurple")

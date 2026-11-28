@@ -125,11 +125,6 @@ func _create_field() -> void:
 			record.kart.name = "Kart" + record.display_name
 			record.kart.transform = record.grid
 			container.add_child(record.kart)
-			for mesh_name in ["Chassis", "Nose"]:
-				var mesh := record.kart.get_node("Visual/" + mesh_name) as MeshInstance3D
-				var paint := mesh.material_override.duplicate() as StandardMaterial3D
-				paint.albedo_color = COLOURS[index % COLOURS.size()]
-				mesh.material_override = paint
 			var label := Label3D.new()
 			label.name = "DriverName"
 			label.text = record.display_name
@@ -138,6 +133,7 @@ func _create_field() -> void:
 			label.pixel_size = 0.006
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 			record.kart.get_node("Visual").add_child(label)
+		record.kart.get_node("Visual").set_racer_colour(COLOURS[index % COLOURS.size()])
 		record.session.state_changed.connect(_on_competitor_state.bind(record))
 		record.kart.reset_performed.connect(_on_kart_reset.bind(record))
 	var physical_karts: Array[KartController] = []

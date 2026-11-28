@@ -140,3 +140,5 @@ The three supplied images are in `references/` for private educational review on
 Run an item-enabled race with `godot --headless --fixed-fps 60 --path . --script tests/run_ai_race.gd -- --items --laps=3`. Native model/row/HUD captures: `godot --path . --fixed-fps 60 --script tests/capture_items_preview.gd`. Performance: `godot --path . --script tests/benchmark_items.gd` (no fixed FPS). See [validation](docs/validation.md).
 
 The [centralized music system](docs/music.md) keeps menu navigation continuous, selects racing/final-lap themes from validated local progression, and preserves race playback across pause/resume. Existing Music volume settings apply throughout. Manual listening acceptance remains pending.
+
+The development [kart collection](docs/kart-collection.md) adds Stardust, Grand Prix, Deep Sea, Spark and Wildfire alongside unchanged Vandal. Open `scenes/roster/kart_collection.tscn` with F6 for a seated/empty, six-kart comparison. These assets remain isolated from the current production racing lineup pending acceptance.

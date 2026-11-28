@@ -2,13 +2,21 @@ extends Node3D
 ## Cosmetic only: wheel pivots, body lean, procedural dust and boost exhaust.
 @onready var kart: KartController = get_parent() as KartController
 var _dust: CPUParticles3D
+var _flames: Array[MeshInstance3D]=[]
 var _flame: MeshInstance3D
 var cosmetics_enabled := true
+@export var visual_profile: RacerVisualProfile
+var presentation: RacerPresentation
 
 func _ready() -> void:
 	# The parent body is physics-interpolated. Cosmetics are already evaluated
 	# per render frame: do not interpolate their local transforms a second time.
 	physics_interpolation_mode = Node.PHYSICS_INTERPOLATION_MODE_OFF
+	presentation=RacerPresentation.new()
+	presentation.name="Presentation"
+	add_child(presentation)
+	presentation.configure(visual_profile)
+	kart.reset_performed.connect(_reset_visual)
 	_dust = CPUParticles3D.new()
 	_dust.name = "TyreDust"
 	_dust.amount = 32
@@ -51,6 +59,14 @@ func _ready() -> void:
 	fire.shading_mode = BaseMaterial3D.SHADING_MODE_UNSHADED
 	_flame.material_override = fire
 	add_child(_flame)
+	_flames.append(_flame)
+	if presentation.exhausts.size()==2:
+		_flame.position=to_local(presentation.exhausts[0].global_position)+Vector3(0,0,.4)
+		var second := _flame.duplicate() as MeshInstance3D
+		second.name="BoostExhaustRight"
+		add_child(second)
+		second.position=to_local(presentation.exhausts[1].global_position)+Vector3(0,0,.4)
+		_flames.append(second)
 
 func _process(delta: float) -> void:
 	var blend := 1.0 - exp(-10.0 * delta)
@@ -58,24 +74,27 @@ func _process(delta: float) -> void:
 	var steering := kart.current_command.steering
 	if not cosmetics_enabled:
 		rotation = Vector3.ZERO
-		for pivot: Node3D in $Wheels.get_children():
-			if str(pivot.name).begins_with("Front"):
-				pivot.rotation.y = lerpf(pivot.rotation.y, -steering * deg_to_rad(28), blend)
+		presentation.update_visual(delta,kart.signed_speed,steering,false)
 		_dust.emitting = false
-		_flame.visible = false
+		for flame in _flames:flame.visible=false
 		return
 	rotation.z = lerpf(rotation.z, -steering * (0.14 if kart.drift.active else 0.045), blend)
 	var normal := kart.surface_detector.normal
 	var pitch := -atan2(normal.dot(-kart.global_basis.z), maxf(0.1, normal.y)) if kart.is_on_floor() \
 		else atan2(kart.velocity.y, maxf(1.0, Vector2(kart.velocity.x, kart.velocity.z).length())) * 0.45
 	rotation.x = lerpf(rotation.x, pitch, blend)
-	for pivot: Node3D in $Wheels.get_children():
-		if str(pivot.name).begins_with("Front"):
-			pivot.rotation.y = lerpf(pivot.rotation.y, -steering * deg_to_rad(28), blend)
-		pivot.get_node("Tire").rotate_object_local(Vector3.UP, -kart.signed_speed * delta / 0.3)
+	presentation.update_visual(delta,kart.signed_speed,steering)
 	var dusty := kart.surface_detector.current.particle_identifier == &"dust"
 	_dust.emitting = kart.is_on_floor() and absf(kart.signed_speed) > 3 and (kart.drift.active or dusty)
 	var colors := [Color(0.8, 0.8, 0.8, 0.45), Color(0.25, 0.7, 1, 0.65), Color(1, 0.75, 0.2, 0.65), Color(0.95, 0.35, 1, 0.7)]
 	_dust.color = colors[level] if kart.drift.active else Color(0.85, 0.7, 0.45, 0.45)
-	_flame.visible = kart.boost.active()
-	_flame.scale.y = 0.8 + 0.15 * sin(Time.get_ticks_msec() * 0.05)
+	for flame in _flames:
+		flame.visible=kart.boost.active()
+		flame.scale.y=0.8+0.15*sin(Time.get_ticks_msec()*0.05)
+
+func set_racer_colour(colour: Color) -> void:
+	if presentation:presentation.set_colour(colour)
+
+func _reset_visual() -> void:
+	rotation=Vector3.ZERO
+	if presentation:presentation.reset_visual()

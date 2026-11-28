@@ -8,3 +8,5 @@ display_name = "Vandal"
 kind = "kart"
 scene = ExtResource("2")
 
+
+tint_materials = PackedStringArray("TubularPurple")

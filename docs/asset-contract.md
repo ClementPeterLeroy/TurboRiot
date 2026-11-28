@@ -1,5 +1,7 @@
 # Turbo Riot visual asset contract v1
 
+**Phase 2 addendum (2026-11-28):** [Gameplay integration](roster-integration.md) is now implemented after explicit acceptance of prototype appearance. The Phase 1 production-art limitations below remain historical context. Current compatible karts also require each named wheel's `Spin` child (e.g. `FrontLeftSpin`) directly under that pivot. `RosterAsset.tint_materials` designates recolourable slots. Runtime GLBs now use mesh consolidation and neutral vertex-colour materials; editable Blender masters remain unchanged. Configure new assets through wrapper/resources and `RacerVisualProfile`; catalog registration alone does not select the active pairing. See Phase 2 for actual runtime surface counts, performance cost and replacement instructions.
+
 2026-11-28. Isolated v0.7 Phase 1 authoring work; **not a release, production-art acceptance or gameplay integration**. Existing runtime version, music, physics, AI, circuits, menus and race rules are unchanged. Only Rivet and Vandal are registered.
 
 ## Open the workshop

@@ -36,7 +36,7 @@ func run() -> void:
  check(not RosterContract.validate(missing).is_empty(),'Missing scene reports error')
  missing.id=&'bad';missing.scene=PackedScene.new();var bare := Node3D.new();missing.scene.pack(bare);bare.free()
  check(RosterContract.validate(missing).size()>=2,'Missing rig/animation reports errors')
- missing.kind='kart';check(RosterContract.validate(missing).size()==12,'Missing kart attachments reported')
+ missing.kind='kart';check(RosterContract.validate(missing).size()==16,'Missing kart attachments reported')
  var preview = load('res://scenes/roster/asset_preview.tscn').instantiate();root.add_child(preview)
  var rig := RosterContract.find(preview.driver,'Skeleton3D') as Skeleton3D
  var player := RosterContract.find(preview.driver,'AnimationPlayer') as AnimationPlayer

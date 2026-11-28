@@ -1,0 +1,409 @@
+{
+  "checks": 40,
+  "failures": 0,
+  "results": [
+    {
+      "passed": true,
+      "message": "stardust FrontLeft -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "stardust FrontLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "stardust FrontLeft 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "stardust FrontRight -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "stardust FrontRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "stardust FrontRight 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "stardust RearLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "stardust RearRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "grand_prix FrontLeft -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "grand_prix FrontLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "grand_prix FrontLeft 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "grand_prix FrontRight -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "grand_prix FrontRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "grand_prix FrontRight 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "grand_prix RearLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "grand_prix RearRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "deep_sea FrontLeft -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "deep_sea FrontLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "deep_sea FrontLeft 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "deep_sea FrontRight -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "deep_sea FrontRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "deep_sea FrontRight 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "deep_sea RearLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "deep_sea RearRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "spark FrontLeft -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "spark FrontLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "spark FrontLeft 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "spark FrontRight -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "spark FrontRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "spark FrontRight 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "spark RearLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "spark RearRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "wildfire FrontLeft -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "wildfire FrontLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "wildfire FrontLeft 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "wildfire FrontRight -28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "wildfire FrontRight 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "wildfire FrontRight 28 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "wildfire RearLeft 0 wheel clears static body"
+    },
+    {
+      "passed": true,
+      "message": "wildfire RearRight 0 wheel clears static body"
+    }
+  ],
+  "cases": [
+    {
+      "kart": "stardust",
+      "wheel": "FrontLeft",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "stardust",
+      "wheel": "FrontLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "stardust",
+      "wheel": "FrontLeft",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "stardust",
+      "wheel": "FrontRight",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "stardust",
+      "wheel": "FrontRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "stardust",
+      "wheel": "FrontRight",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "stardust",
+      "wheel": "RearLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "stardust",
+      "wheel": "RearRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "grand_prix",
+      "wheel": "FrontLeft",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "grand_prix",
+      "wheel": "FrontLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "grand_prix",
+      "wheel": "FrontLeft",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "grand_prix",
+      "wheel": "FrontRight",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "grand_prix",
+      "wheel": "FrontRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "grand_prix",
+      "wheel": "FrontRight",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "grand_prix",
+      "wheel": "RearLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "grand_prix",
+      "wheel": "RearRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "deep_sea",
+      "wheel": "FrontLeft",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "deep_sea",
+      "wheel": "FrontLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "deep_sea",
+      "wheel": "FrontLeft",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "deep_sea",
+      "wheel": "FrontRight",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "deep_sea",
+      "wheel": "FrontRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "deep_sea",
+      "wheel": "FrontRight",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "deep_sea",
+      "wheel": "RearLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "deep_sea",
+      "wheel": "RearRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "spark",
+      "wheel": "FrontLeft",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "spark",
+      "wheel": "FrontLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "spark",
+      "wheel": "FrontLeft",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "spark",
+      "wheel": "FrontRight",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "spark",
+      "wheel": "FrontRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "spark",
+      "wheel": "FrontRight",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "spark",
+      "wheel": "RearLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "spark",
+      "wheel": "RearRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "wildfire",
+      "wheel": "FrontLeft",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "wildfire",
+      "wheel": "FrontLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "wildfire",
+      "wheel": "FrontLeft",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "wildfire",
+      "wheel": "FrontRight",
+      "degrees": -28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "wildfire",
+      "wheel": "FrontRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "wildfire",
+      "wheel": "FrontRight",
+      "degrees": 28,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "wildfire",
+      "wheel": "RearLeft",
+      "degrees": 0,
+      "triangle_contacts": 0
+    },
+    {
+      "kart": "wildfire",
+      "wheel": "RearRight",
+      "degrees": 0,
+      "triangle_contacts": 0
+    }
+  ],
+  "intentional_axle_and_wishbone_hub_connections_excluded": true
+}
