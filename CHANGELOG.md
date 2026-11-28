@@ -4,6 +4,15 @@
 
 Pending developer acceptance. Runtime/menu/HUD identify **0.7.1-dev**, Windows metadata **0.7.1.0**. Older development sections below are preserved as history; no prior release or acceptance is fabricated.
 
+### Additional karts - Alleycat and Sovereign - 2026-11-29
+
+- Produced editable Blender sources and consolidated GLBs for pink Alleycat and black/gold Sovereign. Shared standard wheels/pivots/cockpit/effect attachments remain compatible; front arches steer independently of tyre spin. Alleycat has actual recessed claw grooves; Sovereign retains separate satin-black and metallic-gold finishes.
+- Added wrapper/config resources, extended the development collection to eight karts and refreshed only Kat/Baron thumbnails. Their existing roster data now points to actual assets rather than the shared temporary visual; selection/AI/physics/race/music/circuit code is unchanged. No character models, rigs or animations added; character modelling is deferred to v0.8.
+- Measured: Alleycat **4,348 triangles / 3 materials**, Sovereign **6,264 / 4**, each eight render objects. Eight-kart contract suite **480 checks**, preservation/material suite **262**, source steering audit **56 cases**, all zero failures. Full results and limitations are in [the asset guide](docs/additional-karts.md) and [validation](docs/validation.md). Manual art/fit/exported-device approval remains pending.
+- Remains 0.7.1-dev, Unreleased. No staging, commits, pushes, tags or GitHub actions.
+
+### Initial v0.7.1 selection implementation - 2026-11-28
+
 - Added Choose Racer with an eight-card, four-column/two-row screen, actual cached kart previews, canonical colour strips, visible selection, mouse/keyboard/controller navigation, Confirm/Back and safe optional-preview fallback. Saved choice uses the existing settings.cfg and defaults safely to Rivet.
 - Added eight centralized identity resources with fixed signature karts: Rivet/Vandal, Comet/Stardust, Dash/Grand Prix, Echo/Deep Sea, Volt/Spark, Blaze/Wildfire, Kat/Alleycat, The Baron/Sovereign. Six real kart assets are used; Alleycat/Sovereign remain explicitly unproduced and use a shared temporary visual. All characters retain the Rivet prototype pending artwork replacement.
 - Replaced fixed AI names/palettes with random sampling without replacement, excluding the selected player and retaining the six-opponent cap. Participants carry one identity, intended kart and assigned visual profile; HUD/results/world names and minimap colours agree. Neutral materials and shared meshes are preserved.

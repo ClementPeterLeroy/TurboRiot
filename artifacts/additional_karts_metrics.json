@@ -1,0 +1,20 @@
+{
+  "alleycat": {
+    "triangles": 4348,
+    "render_objects": 8,
+    "unique_mesh_resources": 5,
+    "materials": 3,
+    "material_surfaces": 15,
+    "source": "assets/karts/alleycat/sources/alleycat.blend",
+    "glb": "assets/karts/alleycat/alleycat.glb"
+  },
+  "sovereign": {
+    "triangles": 6264,
+    "render_objects": 8,
+    "unique_mesh_resources": 6,
+    "materials": 4,
+    "material_surfaces": 18,
+    "source": "assets/karts/sovereign/sources/sovereign.blend",
+    "glb": "assets/karts/sovereign/sovereign.glb"
+  }
+}

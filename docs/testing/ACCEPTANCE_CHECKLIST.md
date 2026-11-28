@@ -492,6 +492,19 @@ Retain checks 1-299 and their history. Automated results do not mark this patch 
 - [ ] **311. Music and menus.** Selection navigation stays on continuous menu music. Normal/final-lap pause/resume retains playback; race launch/restart and return Home maintain expected music. Confirming a racer alone never starts race music.
 - [ ] **312. Device/release review.** Test real controller hardware, exported builds, long sessions, UI scaling, fallback visibility, prototype clipping and full-grid frame times. Record developer acceptance separately; retain the dev suffix until release approval.
 
+## Additional karts: Alleycat and Sovereign - manual art/fit acceptance pending
+
+Preserve checks 1-312. The historical v0.7.1 temporary-kart criteria record the previous delivery; these new checks cover their replacement with actual assets.
+
+- [ ] **313. Source/export availability.** Open both editable Blend masters, GLBs, wrappers and preview profiles. Inspect named components/guides and ensure manual re-export preserves the standard attachment contract.
+- [ ] **314. Eight-kart comparison.** F6 the collection, use 0/all and 1-8/individual, all four views, driver toggle and marker display. Confirm consistent scale/lighting with the original six unchanged karts.
+- [ ] **315. Moving arches and wheels.** Exercise both steering locks, axle rotation and steering wheel. Front arches steer without spinning; rear arches remain static. Check gaps, bodywork and ground clearance; no decorative collisions or new handling.
+- [ ] **316. Alleycat identity.** Inspect dominant pink/magenta, compact nose/bumper, rounded arches, swept rear and three real recessed grooves per side. Review pastel highlights under track lighting and distinguish it from comet/flame/tubular/electric designs.
+- [ ] **317. Sovereign identity.** Inspect broad symmetric black coachwork, gold grille/original crest/trim, rear housing and exhaust. Confirm satin body versus controlled metallic gold; no manufacturer marks or an excessively long nose.
+- [ ] **318. Driver/camera fit.** Inspect the unchanged temporary driver, pelvis/seat, glove/steering and boot/pedal contact at all poses, plus rear-camera head visibility. Record remaining local clipping; no new character rig or steering IK is claimed.
+- [ ] **319. Data registration.** Existing Kat/Alleycat and The Baron/Sovereign entries resolve actual geometry and new thumbnails without changed IDs, selection logic, AI assignment or colours. Verify independent paint and neutral components.
+- [ ] **320. Acceptance/performance boundary.** Test exported-device appearance, varied lighting and future mixed-grid frame times. Record art/fit approval separately from release acceptance. Character modelling remains deferred to v0.8; no new stats, music or gameplay systems.
+
 ## Review record
 
 | Build | Date/tester | Controls/hardware/resolution | Checks/results | Acceptance |

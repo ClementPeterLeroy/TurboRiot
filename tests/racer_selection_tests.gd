@@ -19,7 +19,7 @@ func run(s: SceneTree) -> void:
    s.check(event.ids.count(entry.id)==1,'Selected racer excluded from AI pool')
   var copy := RacerEvent.create(entry.id,6).snapshot();var original := copy.snapshot();copy.ids.clear()
   s.check(original.valid(6),'Snapshot does not alias mutable source arrays')
- s.check(RacerRegistry.get_racer(&'kat').kart==null and RacerRegistry.get_racer(&'baron').kart==null,'Unproduced signature models are explicitly absent')
+ s.check(RacerRegistry.get_racer(&'kat').kart.id==&'alleycat' and RacerRegistry.get_racer(&'baron').kart.id==&'sovereign','Completed signature assets are registered without identity changes')
  s.check(RacerRegistry.get_racer(&'echo').kart_id==&'deep_sea','Echo has correct signature identity')
  var seen := {}
  var rng := RandomNumberGenerator.new();rng.seed=7111

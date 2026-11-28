@@ -6,7 +6,7 @@ The established MAJOR.MINOR.PATCH convention, development suffix and numeric fou
 
 2026-11-28. Explicitly requested development patch; **Unreleased, pending developer acceptance**. Project/main menu/HUD use 0.7.1-dev; Windows file/product metadata uses 0.7.1.0 with Character Selection & AI Roster (Development) description. This does not mark any earlier v0.6.x/v0.7.0 milestone accepted or released. Commit names are not release evidence. Future release requires developer acceptance; no tag or GitHub release is created.
 
-Eight identity resources and settings-backed selection are implemented. Six signature kart models exist; Alleycat/Sovereign are explicit temporary fallbacks. Event lineup snapshots support reuse across circuits, but no playable Grand Prix sequence/points UI is claimed. Cumulative manual criteria now extend through 312. [Implementation and actual results](docs/racer-selection.md).
+Eight identity resources and settings-backed selection are implemented. All eight signature kart models now exist; Alleycat/Sovereign now have real kart assets registered through data; the additional asset patch retains 0.7.1-dev. Event lineup snapshots support reuse across circuits, but no playable Grand Prix sequence/points UI is claimed. Cumulative manual criteria now extend through 312. [Implementation and actual results](docs/racer-selection.md).
 
 The following v0.6.1 version fields and audit paragraphs are preserved as **historical snapshots**, superseded for current runtime metadata by the paragraph above.
 

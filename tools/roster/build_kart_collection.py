@@ -178,11 +178,11 @@ def finish(id):
  for o in after:
   colors=o.data.color_attributes.new(name='NeutralColour',type='FLOAT_COLOR',domain='CORNER')
   for p in o.data.polygons:
-   m=o.data.materials[p.material_index];bs=m.node_tree.nodes['Principled BSDF'];keep=m==paint or bs.inputs['Emission Strength'].default_value>0 or bs.inputs['Alpha'].default_value<1
+   m=o.data.materials[p.material_index];bs=m.node_tree.nodes['Principled BSDF'];keep=m==paint or bs.inputs['Metallic'].default_value>.1 or bs.inputs['Emission Strength'].default_value>0 or bs.inputs['Alpha'].default_value<1
    for idx in p.loop_indices:colors.data[idx].color=(1,1,1,1) if keep else bs.inputs['Base Color'].default_value
   for i,m in enumerate(o.data.materials):
    bs=m.node_tree.nodes['Principled BSDF']
-   if m!=paint and bs.inputs['Emission Strength'].default_value==0 and bs.inputs['Alpha'].default_value==1:o.data.materials[i]=neutral
+   if m!=paint and bs.inputs['Metallic'].default_value<=.1 and bs.inputs['Emission Strength'].default_value==0 and bs.inputs['Alpha'].default_value==1:o.data.materials[i]=neutral
   old=list(o.data.materials);unique=[];mapping=[]
   for m in old:
    if m not in unique:unique.append(m)

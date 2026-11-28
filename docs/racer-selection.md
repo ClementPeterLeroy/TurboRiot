@@ -1,12 +1,14 @@
 # v0.7.1: character selection and AI roster
 
+**Asset update, 2026-11-29:** [Alleycat and Sovereign are now produced](additional-karts.md) and referenced by the existing Kat/Baron data entries. The temporary kart remains only a safety fallback. The initial v0.7.1 results/Grand Prix limitations below retain their historical context; selection/AI code was not changed for this asset update.
+
 2026-11-28. **0.7.1-dev, Unreleased, pending developer acceptance.** Windows numeric resource version is 0.7.1.0. Earlier milestone/acceptance history is preserved; this does not declare v0.6.x/v0.7.0 released. No staging, commits, pushes, tags, branches, releases or GitHub actions.
 
 ## Player flow
 
 Home now has one additional entry, **Choose Racer**. The subtitle identifies the saved racer. Choose Racer presents eight cards on one page in four columns/two rows, each showing the exact character/kart name, primary-colour strip and available kart rendering. Mouse selects a card; arrows/D-pad/left stick navigate focus and Enter/A activates it. The gold border is the selected choice; keyboard/controller focus uses the existing theme. **Confirm** saves and returns Home; **Back/Escape/B** cancels the draft. Neither action launches a race. Quick Race and Time Trial keep their existing configuration/start flow.
 
-Cached PNGs are rendered from the actual kart scenes, not invented character portraits. Six signatures have model previews; Kat and The Baron show the same neutral template thumbnail labelled Temporary visual. Missing optional images become a readable placeholder, never a disabled character. No live multi-viewport rendering is used in the selection menu.
+Cached PNGs are rendered from the actual kart scenes, not invented character portraits. All eight signatures now have actual-model previews after the additional-kart delivery. The neutral template remains available for future unavailable assets. Missing optional images become a readable placeholder, never a disabled character. No live multi-viewport rendering is used in the selection menu.
 
 [1920x1080 selection](../artifacts/v071_racer_selection_1080.png), [960x540 selection](../artifacts/v071_racer_selection_540.png), [ordinary gameplay](../artifacts/v071_gameplay.png), [seven unique identities](../artifacts/v071_seven_racers.png). The seven-racer overview uses a validation-only camera/list overlay and hides the normal HUD to avoid overlapping text; it is not a new gameplay panel.
 
@@ -22,10 +24,10 @@ Cached PNGs are rendered from the actual kart scenes, not invented character por
 | echo | Echo | deep_sea | Deep Sea | #174C35 | Existing Deep Sea |
 | volt | Volt | spark | Spark | #FFCF00 | Existing Spark |
 | blaze | Blaze | wildfire | Wildfire | #D91F32 | Existing Wildfire |
-| kat | Kat | alleycat | Alleycat | #F28ACB | Temporary common template |
-| baron | The Baron | sovereign | Sovereign | #25252A | Temporary common template |
+| kat | Kat | alleycat | Alleycat | #F28ACB | Actual signature asset |
+| baron | The Baron | sovereign | Sovereign | #25252A | Actual signature asset |
 
-**Alleycat and Sovereign models are not implemented.** Their reference images were inspected, but producing them is outside this identity/selection patch. Their `kart` field is explicitly null; intended identity remains alleycat/sovereign while the actual visual profile uses `resources/roster/temporary_kart.tres` / `scenes/roster/TemporaryKart.tscn`. No existing kart is renamed or passed off as those models. The same template geometry is reused for both, with independent pink/black material overrides. Its source/GLB are unchanged. All eight characters currently use the accepted Rivet prototype, independently animated and tinted; no new character artwork was produced.
+**Alleycat and Sovereign now have actual kart assets**, registered by the later [additional-kart update](additional-karts.md). Their intended IDs remain alleycat/sovereign; Kat/Baron references now resolve the real wrapper scenes instead of null. The common temporary kart is retained only as a safety fallback for unavailable assets. All eight characters still use the accepted Rivet prototype, independently animated/tinted; no new character artwork was produced. Initial v0.7.1 fallback reports remain historical evidence.
 
 Each RacerDefinition has stable `id`, `display_name`, `kart_id`, `kart_name`, `primary_colour`, optional character/kart RosterAsset references, optional portrait and description. Scene references come through RosterAsset wrappers. Missing character scenes use the configured prototype; missing kart scenes use the configured temporary visual. Production character/kart combinations are fixed by these resources, with no independent kart selector or per-character gameplay stats.
 

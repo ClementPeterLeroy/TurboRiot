@@ -2,6 +2,14 @@
 
 2026-11-11. **Unreleased, pending developer acceptance.** Audit baseline was clean `1d97794` (v0.6.0). Earlier validation sections below remain unchanged. Current metadata is `0.6.1-dev` / Windows `0.6.1.0`. Full architecture, reference evidence, comparison limitations and commands are in [Testing Grounds](testing-grounds.md).
 
+## Additional kart assets: Alleycat and Sovereign - 2026-11-29
+
+[Editable sources, GLBs/wrappers, counts, controls, screenshots and issues](additional-karts.md). Full cumulative suite: **3,523 checks, zero failures**. Eight-kart contract/geometry checks **480/0**, added preservation/material checks **262/0**, source steering audit **56 cases / zero failures**. Front arches steer separately from axle spin, rear fenders are consolidated static bodywork, and imported gold retains metallic/satin distinctions. Sovereign's local grille bevel was corrected for robust triangle queries; disabling compression was tested and reverted rather than masking the issue.
+
+Alleycat is **4,348 triangles / three materials**; Sovereign **6,264 / four**, both eight render objects with five/six unique mesh resources. Godot headless import and native captures pass; 41 snapshots cover all eight under the same conditions. A baseline comparison verifies 252 pre-existing runtime/asset files, accounting for checkout text line endings and exact binary preservation. Only three existing data references/catalog entries are approved changes. Existing character models/rigs/animations, selection, AI, physics, camera, music and circuits remain untouched.
+
+Kat/Baron now reference actual assets through data; their logical identities are unchanged. No new character production (deferred to v0.8), release/version advance or Git/GitHub mutations. Manual criteria 313-320 remain pending: prototype clipping/hand separation, final art/lighting, exports and mixed-grid performance are not certified by isolated tests. The existing Windows certificate-store warning remains unrelated.
+
 ## v0.7.1 character selection and AI roster - 2026-11-28
 
 **0.7.1-dev, Unreleased, pending developer acceptance.** [Schema, files, UI captures, persistence, event API and limitations](racer-selection.md).

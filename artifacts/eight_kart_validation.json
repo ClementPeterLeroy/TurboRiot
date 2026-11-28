@@ -1,0 +1,127 @@
+{
+	"checks": 480,
+	"failures": 0,
+	"karts": {
+		"alleycat": {
+			"degenerate_triangles": 0,
+			"hand_foot_joint_distances": {
+				"Foot.L": 0.000000329261723663876,
+				"Foot.R": 0.000000329261723663876,
+				"Hand.L": 0.000000183713851242828,
+				"Hand.R": 0.000000183713851242828
+			},
+			"materials": 3,
+			"maximum_y": 0.724999964237213,
+			"minimum_y": -0.419999986886978,
+			"open_torso_volume": true,
+			"render_objects": 8,
+			"triangles": 4348
+		},
+		"deep_sea": {
+			"degenerate_triangles": 0,
+			"hand_foot_joint_distances": {
+				"Foot.L": 0.000000329261723663876,
+				"Foot.R": 0.000000329261723663876,
+				"Hand.L": 0.000000183713851242828,
+				"Hand.R": 0.000000183713851242828
+			},
+			"materials": 4,
+			"maximum_y": 1.07469999790192,
+			"minimum_y": -0.419999986886978,
+			"open_torso_volume": true,
+			"render_objects": 7,
+			"triangles": 7020
+		},
+		"grand_prix": {
+			"degenerate_triangles": 0,
+			"hand_foot_joint_distances": {
+				"Foot.L": 0.000000329261723663876,
+				"Foot.R": 0.000000329261723663876,
+				"Hand.L": 0.000000183713851242828,
+				"Hand.R": 0.000000183713851242828
+			},
+			"materials": 3,
+			"maximum_y": 0.724999964237213,
+			"minimum_y": -0.419999986886978,
+			"open_torso_volume": true,
+			"render_objects": 6,
+			"triangles": 3626
+		},
+		"sovereign": {
+			"degenerate_triangles": 0,
+			"hand_foot_joint_distances": {
+				"Foot.L": 0.000000329261723663876,
+				"Foot.R": 0.000000329261723663876,
+				"Hand.L": 0.000000183713851242828,
+				"Hand.R": 0.000000183713851242828
+			},
+			"materials": 4,
+			"maximum_y": 0.724999964237213,
+			"minimum_y": -0.419999986886978,
+			"open_torso_volume": true,
+			"render_objects": 8,
+			"triangles": 6264
+		},
+		"spark": {
+			"degenerate_triangles": 0,
+			"hand_foot_joint_distances": {
+				"Foot.L": 0.000000329261723663876,
+				"Foot.R": 0.000000329261723663876,
+				"Hand.L": 0.000000183713851242828,
+				"Hand.R": 0.000000183713851242828
+			},
+			"materials": 4,
+			"maximum_y": 0.724999964237213,
+			"minimum_y": -0.419999986886978,
+			"open_torso_volume": true,
+			"render_objects": 6,
+			"triangles": 4676
+		},
+		"stardust": {
+			"degenerate_triangles": 0,
+			"hand_foot_joint_distances": {
+				"Foot.L": 0.000000329261723663876,
+				"Foot.R": 0.000000329261723663876,
+				"Hand.L": 0.000000183713851242828,
+				"Hand.R": 0.000000183713851242828
+			},
+			"materials": 3,
+			"maximum_y": 0.724999964237213,
+			"minimum_y": -0.419999986886978,
+			"open_torso_volume": true,
+			"render_objects": 6,
+			"triangles": 3586
+		},
+		"vandal": {
+			"degenerate_triangles": 0,
+			"hand_foot_joint_distances": {
+				"Foot.L": 0.000000329261723663876,
+				"Foot.R": 0.000000329261723663876,
+				"Hand.L": 0.000000183713851242828,
+				"Hand.R": 0.000000183713851242828
+			},
+			"materials": 2,
+			"maximum_y": 0.794599950313568,
+			"minimum_y": -0.419999986886978,
+			"open_torso_volume": true,
+			"render_objects": 6,
+			"triangles": 2456
+		},
+		"wildfire": {
+			"degenerate_triangles": 0,
+			"hand_foot_joint_distances": {
+				"Foot.L": 0.000000329261723663876,
+				"Foot.R": 0.000000329261723663876,
+				"Hand.L": 0.000000183713851242828,
+				"Hand.R": 0.000000183713851242828
+			},
+			"materials": 3,
+			"maximum_y": 0.792499959468842,
+			"minimum_y": -0.419999986886978,
+			"open_torso_volume": true,
+			"render_objects": 6,
+			"triangles": 2624
+		}
+	},
+	"passed": true
+}

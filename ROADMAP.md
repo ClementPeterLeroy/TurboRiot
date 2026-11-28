@@ -1,6 +1,6 @@
 # Turbo Riot roadmap
 
-**Current development patch: v0.7.1-dev - Character Selection & AI Roster**, within Game Identity. Unreleased pending developer acceptance. Eight fixed racer identities, selection/persistence and event lineup snapshots are implemented; final character artwork and two signature kart models remain unfinished. Prior release/acceptance history is unchanged; the latest developer-reported released baseline remains v0.3.2. See [selection and limits](docs/racer-selection.md).
+**Current development patch: v0.7.1-dev - Character Selection & AI Roster**, within Game Identity. Unreleased pending developer acceptance. Eight fixed racer identities, selection/persistence and event lineup snapshots are implemented; all eight kart models are present, while character artwork remains unfinished. Prior release/acceptance history is unchanged; the latest developer-reported released baseline remains v0.3.2. See [selection and limits](docs/racer-selection.md).
 
 | Milestone | Scope |
 | --- | --- |
@@ -27,3 +27,7 @@ Circuit 8 reconstruction within v0.6.1 proceeds through **A: road**, **B: terrai
 Keep the exact v0.2.0 ten-check baseline in [docs/testing/ACCEPTANCE_CHECKLIST.md](docs/testing/ACCEPTANCE_CHECKLIST.md) and rerun it for every subsequent patch. The prior [runoff procedures](docs/acceptance.md) are retained. Extend the canonical checklist with stable new criteria for each patch; do not replace or silently delete existing checks. Record developer-reported manual results separately from automated results and Codex inspection. Each subsequent patch requires its baseline regressions plus its new criteria to pass before developer acceptance. Never mark a new patch as released before that acceptance.
 
 Actual implementation changes belong in CHANGELOG.md under Unreleased; future work belongs here. Version conventions belong in VERSIONING.md. Change this roadmap only when scope, priorities or testing policy change. All Git restrictions remain in force: no staging, commits, pushes, tags, releases or GitHub actions by Codex.
+
+## Character-production deferral - 2026-11-29
+
+The additional-kart brief explicitly defers character modelling to v0.8. All eight karts now exist; the existing temporary driver remains unchanged. This records the user-directed deferral without removing the previously agreed v0.8 networking milestone or claiming that either scope is implemented. Detailed v0.8 sequencing remains future work. See [additional kart delivery](docs/additional-karts.md).

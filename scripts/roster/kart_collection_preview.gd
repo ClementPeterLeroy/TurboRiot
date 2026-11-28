@@ -37,20 +37,21 @@ func _ready() -> void:
  var canvas := CanvasLayer.new();add_child(canvas);label=Label.new();label.position=Vector2(20,20);canvas.add_child(label)
  select(-1)
 func select(index: int) -> void:
- selected=clampi(index,-1,presentations.size()-1);distance=9 if selected<0 else 3.8
+ selected=clampi(index,-1,presentations.size()-1);distance=10.5 if selected<0 else 3.8
+ var columns := 4 if presentations.size()>6 else 3
  for i in presentations.size():
   presentations[i].visible=selected<0 or selected==i
-  presentations[i].position=Vector3((i%3-1)*3.2,.42,(i/3-.5)*3.4) if selected<0 else Vector3(0,.42,0)
+  presentations[i].position=Vector3((i%columns-(columns-1)*.5)*3.2,.42,(i/columns-.5)*3.4) if selected<0 else Vector3(0,.42,0)
  _caption()
 func _caption() -> void:
- if label:label.text='KART COLLECTION / '+('ALL SIX' if selected<0 else names[selected])+'\n0: all   1-6: select   Left/right: cycle   Drag: orbit   Wheel: zoom\nF1/F2/F3/F4: front/rear/side/three-quarter   W: motion   Space: steering pose\nD: driver   M: attachment markers   Canonical palettes / development preview'
+ if label:label.text='KART COLLECTION / '+(('ALL %d'%presentations.size()) if selected<0 else names[selected])+'\n0: all   1-8: select   Left/right: cycle   Drag: orbit   Wheel: zoom\nF1/F2/F3/F4: front/rear/side/three-quarter   W: motion   Space: steering pose\nD: driver   M: attachment markers   Canonical palettes / development preview'
 func _unhandled_input(event: InputEvent) -> void:
  if event is InputEventMouseMotion and Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):angle-=event.relative.x*.008;elevation=clampf(elevation+event.relative.y*.005,.08,1.1)
  if event is InputEventMouseButton and event.pressed:
   if event.button_index==MOUSE_BUTTON_WHEEL_UP:distance=maxf(2,distance-.3)
   if event.button_index==MOUSE_BUTTON_WHEEL_DOWN:distance=minf(15,distance+.3)
  if event is InputEventKey and event.pressed:
-  if event.keycode>=KEY_0 and event.keycode<=KEY_6:select(event.keycode-KEY_1)
+  if event.keycode>=KEY_0 and event.keycode<=KEY_8:select(event.keycode-KEY_1)
   if event.keycode==KEY_RIGHT:select((selected+1)%presentations.size())
   if event.keycode==KEY_LEFT:select(posmod(selected-1,presentations.size()))
   if event.keycode==KEY_W:motion=not motion

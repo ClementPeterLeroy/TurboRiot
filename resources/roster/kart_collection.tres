@@ -1,4 +1,4 @@
-[gd_resource type="Resource" load_steps=9 format=3]
+[gd_resource type="Resource" load_steps=11 format=3]
 [ext_resource type="Script" path="res://scripts/roster/roster_catalog.gd" id="1"]
 [ext_resource type="Resource" path="res://resources/roster/rivet.tres" id="2"]
 [ext_resource type="Resource" path="res://resources/roster/vandal.tres" id="3"]
@@ -7,6 +7,8 @@
 [ext_resource type="Resource" path="res://resources/roster/deep_sea.tres" id="6"]
 [ext_resource type="Resource" path="res://resources/roster/spark.tres" id="7"]
 [ext_resource type="Resource" path="res://resources/roster/wildfire.tres" id="8"]
+[ext_resource type="Resource" path="res://resources/roster/alleycat.tres" id="9"]
+[ext_resource type="Resource" path="res://resources/roster/sovereign.tres" id="10"]
 [resource]
 script = ExtResource("1")
-entries = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8")])
+entries = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("10")])

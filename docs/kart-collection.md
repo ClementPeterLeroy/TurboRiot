@@ -1,5 +1,7 @@
 # v0.7 Phase 3: complete kart collection
 
+**Current preview update:** the collection now contains eight karts; keys 7/8 inspect Alleycat/Sovereign. See [additional sources, counts and validation](additional-karts.md). The original six-asset production record below remains preserved.
+
 2026-11-28. Five new kart assets are produced and validated in isolation. **Unreleased; developer art/fit acceptance pending.** Vandal, Rivet, the current production visual profile, physics, AI, circuits, music, race progression and production menus retain their pre-task contents. This work builds on the existing uncommitted Phase 2 integration; it does not publish or replace that work. No new character models, character statistics or Capsule asset.
 
 ## Open and inspect

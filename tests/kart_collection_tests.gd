@@ -21,10 +21,11 @@ func run(s: SceneTree) -> void:
  var karts: Array[RosterAsset]=[];var ids := {}
  for asset: RosterAsset in catalog.entries:
   if asset.kind=='kart':karts.append(asset);s.check(not ids.has(asset.id),'Unique kart registration');ids[asset.id]=true
- s.check(karts.size()==6,'All six karts registered in independent development catalog')
+ s.check(karts.size()==8,'All eight karts registered in independent development catalog')
  var reference_profile := load('res://resources/roster/default_racer.tres') as RacerVisualProfile
  s.check(reference_profile.kart.id==&'vandal','Production pairing remains unchanged')
  var metadata: Dictionary=JSON.parse_string(FileAccess.get_file_as_string('res://artifacts/kart_collection_metrics.json'))
+ metadata.merge(JSON.parse_string(FileAccess.get_file_as_string('res://artifacts/additional_karts_metrics.json')))
  for asset in karts:
   var issues := RosterContract.validate(asset);s.check(issues.is_empty(),'Contract '+str(asset.id)+str(issues))
   var profile := RacerVisualProfile.new();profile.character=reference_profile.character;profile.kart=asset
@@ -79,7 +80,7 @@ func run(s: SceneTree) -> void:
   measurements[asset.id]={'triangles':triangles,'materials':materials.size(),'render_objects':meshes.size(),'hand_foot_joint_distances':distances,'open_torso_volume':seat_clear,'minimum_y':low,'maximum_y':high,'degenerate_triangles':degenerate}
   visual.free()
  var workshop = load('res://scenes/roster/kart_collection.tscn').instantiate();s.root.add_child(workshop)
- s.check(workshop.presentations.size()==6,'Preview creates all six compatible seated pairings')
+ s.check(workshop.presentations.size()==8,'Preview creates all eight compatible seated pairings')
  workshop.select(3);s.check(workshop.presentations[3].visible and not workshop.presentations[0].visible,'Individual selection')
  var propeller := workshop.presentations[3].vehicle.find_child('PropellerPivot',true,false) as Node3D
  var prior := propeller.transform
@@ -95,4 +96,4 @@ func run(s: SceneTree) -> void:
  for marker in workshop.marker_gizmos:s.check(marker.visible,'Attachment marker inspection')
  workshop.free()
  var report := {'checks':s.checks-initial_checks,'failures':s.failures-initial_failures,'passed':s.failures==initial_failures,'karts':measurements}
- FileAccess.open('res://artifacts/kart_collection_validation.json',FileAccess.WRITE).store_string(JSON.stringify(report,'\t'))
+ FileAccess.open('res://artifacts/eight_kart_validation.json',FileAccess.WRITE).store_string(JSON.stringify(report,'\t'))
