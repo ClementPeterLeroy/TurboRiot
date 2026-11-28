@@ -6,6 +6,14 @@ Pending developer acceptance. Project/menu/HUD identify `0.6.1-dev`; Windows num
 
 Initial circuit delivery: circuit selection, **two new beta test circuits without finished environments or scenery — Figure-8 Circuit and GCN Yoshi Circuit (DS)** — and corrections for racing FPS drops and Figure-8 crossing collisions. The subsequent Figure-8 and Yoshi environment assemblies below remain within this same Unreleased version. The existing reference circuit remains available. No beta release or developer acceptance is implied.
 
+### v0.7 Phase 1 authoring foundations - 2026-11-28
+
+- Added neutral editable character/kart Blender templates, independent Rivet/Vandal source prototypes and explicit GLB exports. Shared 20-bone A-pose rig, four initial animated poses, reference seat/collision guides, wheel/steering pivots and driver/hand/foot/exhaust attachment transforms establish a visual contract.
+- Added data-driven visual roster resources, reusable imported-model wrappers, compatibility diagnostics and an isolated orbit/view/animation/pivot workshop. Existing vehicles, physics, AI, circuits, menus, music and race progression remain unchanged; no other racers or gameplay selection added.
+- Godot import/native captures pass; 114 isolated contract assertions and all 1,985 existing regressions pass. Rivet: 6,100 triangles, five materials, 20 bones; Vandal: 2,456 triangles, four materials. Material count is not draw-call count.
+- **Production art is not complete:** generated faceted character/clothing/hair, segmented joint topology, kart finish and batching require substantial manual refinement and fit review. No final art approval, universal proportion retargeting, full-grid performance or clipping certification is claimed. [Sources, contract, export/registration procedure, previews, evidence and limitations](docs/asset-contract.md).
+- Remains Unreleased with unchanged runtime version; no Git/GitHub operations. Gameplay integration awaits explicit approval.
+
 ### Menu and music system - 2026-11-27
 
 - Added persistent `MusicManager` Autoload with looped existing `main_menu_first.wav`, `racing_general.wav` and `racing_final_lap.wav`. Sequential configurable fades keep only one music transport audible; assets and their import settings remain unchanged.

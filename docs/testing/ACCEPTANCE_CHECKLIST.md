@@ -436,6 +436,17 @@ Retain checks 1-262 unchanged. Run these with speakers/headphones and the export
 - [ ] **275. Missing assets and overrides.** In a disposable test setup, verify missing final falls back to general, missing required music produces safe silence/diagnostics, and optional circuit themes fall back to globals. Restore assets afterward.
 - [ ] **276. Regression/device acceptance.** Verify SFX, physics, camera, race/checkpoint rules, scene transitions and longer play remain correct on the target PC/controller. Consecutive ordinary races reset independently; actual Grand Prix testing is deferred until that mode exists.
 
+## v0.7 Phase 1 asset foundations - pending human review
+
+Retain checks 1-276. These checks do not mark the generated prototypes production-ready.
+
+- [ ] **277. Editable neutral templates.** Open both template sources, inspect A-pose, named rig, four actions, scale/orientation and reference geometry; edit/export a duplicate without running the generator over manual work.
+- [ ] **278. Manual asset registration.** Import a compatible duplicate through a wrapper and roster resource, without editing core gameplay. Confirm invalid bones/animations/attachments produce actionable errors.
+- [ ] **279. Rig deformation and fit.** Scrub every clip; inspect shoulders/elbows/knees/hips, normalized weights, hand grip, pedals, pelvis/seat, hair and frame clearance. Correct remaining clipping and deformation before approval.
+- [ ] **280. Art review.** Compare front/rear/side silhouettes, hair, face, mechanic clothing and tubular chassis with the brief. Generated prototypes currently require substantial refinement; record discrepancies explicitly.
+- [ ] **281. Pivots and performance.** Exercise steering/axle motion, confirm separate wheel/steering pivots and exhaust alignment, then profile repeated instances. Consolidate compatible meshes before full-grid integration.
+- [ ] **282. Approval boundary.** Verify existing game assets and behaviour remain intact. Obtain explicit art/technical approval before gameplay replacement; no additional racers, release or automatic integration.
+
 ## Review record
 
 | Build | Date/tester | Controls/hardware/resolution | Checks/results | Acceptance |

@@ -2,6 +2,12 @@
 
 2026-11-11. **Unreleased, pending developer acceptance.** Audit baseline was clean `1d97794` (v0.6.0). Earlier validation sections below remain unchanged. Current metadata is `0.6.1-dev` / Windows `0.6.1.0`. Full architecture, reference evidence, comparison limitations and commands are in [Testing Grounds](testing-grounds.md).
 
+## v0.7 Phase 1 isolated asset foundations - 2026-11-28
+
+[Asset contract, exact sources, preview controls and limitations](asset-contract.md). Godot editor import and native front/rear/side/seated captures pass. Dedicated roster validation passes **114 checks**, including invalid configurations, bone hierarchy, four imported looping actions, finite animated transforms and wheel pivots. Driving_Idle hand-head/grip separation is approximately 0.00000026 m. The unchanged full suite passes **1,985 checks, zero failures**. Reports/captures use `roster_` filenames; historical City contact report is preserved.
+
+These results certify initial compatibility, not finished artwork. Rivet is 6,100 triangles / five materials / 20 bones; Vandal 2,456 triangles / four materials. Generated models retain many editable objects; joint topology, character identity/detail, kart finish, clipping review and full-grid draw-call performance remain outstanding. Required manual checks 277-282 are pending. Core runtime/version, music, races, kart physics, circuits and current playable visuals remain unchanged. No Git/GitHub operations or release declaration.
+
 ## Menu and music update - current results
 
 2026-11-27. **0.6.1-dev, Unreleased, pending developer acceptance.** [Implementation, changed files, commands and evidence](music.md).

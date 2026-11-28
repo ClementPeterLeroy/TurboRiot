@@ -1,0 +1,36 @@
+{
+  "character_template": {
+    "triangles": 3136,
+    "materials": 3,
+    "bones": 20,
+    "animations": [
+      "Driving_Idle",
+      "Driving_Left",
+      "Driving_Right",
+      "Standing_Idle"
+    ]
+  },
+  "rivet": {
+    "triangles": 6100,
+    "materials": 5,
+    "bones": 20,
+    "animations": [
+      "Driving_Idle",
+      "Driving_Left",
+      "Driving_Right",
+      "Standing_Idle"
+    ]
+  },
+  "kart_template": {
+    "triangles": 2456,
+    "materials": 4,
+    "bones": 0,
+    "animations": []
+  },
+  "vandal": {
+    "triangles": 2456,
+    "materials": 4,
+    "bones": 0,
+    "animations": []
+  }
+}

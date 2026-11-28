@@ -1,0 +1,9 @@
+{
+	"checks": 114,
+	"failures": 0,
+	"hand_distances": {
+		"LeftHandTarget": 0.000000261514315980094,
+		"RightHandTarget": 0.000000261514315980094
+	},
+	"passed": true
+}

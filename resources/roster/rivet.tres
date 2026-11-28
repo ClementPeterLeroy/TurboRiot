@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="RosterAsset" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/roster/roster_asset.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/roster/Rivet.tscn" id="2"]
+[resource]
+script = ExtResource("1")
+id = &"rivet"
+display_name = "Rivet"
+kind = "character"
+scene = ExtResource("2")

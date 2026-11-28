@@ -1,0 +1,11 @@
+{
+  "triangles": 3136,
+  "materials": 3,
+  "bones": 20,
+  "animations": [
+    "Driving_Idle",
+    "Driving_Left",
+    "Driving_Right",
+    "Standing_Idle"
+  ]
+}
