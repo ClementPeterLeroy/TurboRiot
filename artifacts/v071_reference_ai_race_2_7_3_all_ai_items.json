@@ -1,0 +1,101 @@
+{
+	"active_items": 0,
+	"brake_frames": 7844,
+	"difficulty": 2,
+	"drift_frames": 2571,
+	"item_uses": 27,
+	"items_enabled": true,
+	"laps": 3,
+	"mini_turbo_frames": 492,
+	"passed": true,
+	"pickups": 30,
+	"racers": 7,
+	"results": [
+		{
+			"dnf": false,
+			"laps": [
+				31.3833333333328,
+				30.3166666666649,
+				30.9499999999982
+			],
+			"name": "The Baron",
+			"order": 1,
+			"recoveries": 0,
+			"time": 92.649999999996
+		},
+		{
+			"dnf": false,
+			"laps": [
+				32.6166666666661,
+				31.3499999999982,
+				30.8999999999983
+			],
+			"name": "Rivet",
+			"order": 2,
+			"recoveries": 0,
+			"time": 94.8666666666626
+		},
+		{
+			"dnf": false,
+			"laps": [
+				31.0833333333328,
+				34.599999999998,
+				29.3833333333317
+			],
+			"name": "Comet",
+			"order": 3,
+			"recoveries": 1,
+			"time": 95.0666666666626
+		},
+		{
+			"dnf": false,
+			"laps": [
+				33.3333333333327,
+				31.9833333333315,
+				30.3833333333316
+			],
+			"name": "Kat",
+			"order": 4,
+			"recoveries": 0,
+			"time": 95.6999999999959
+		},
+		{
+			"dnf": false,
+			"laps": [
+				33.8333333333327,
+				32.2333333333315,
+				30.9499999999982
+			],
+			"name": "Dash",
+			"order": 5,
+			"recoveries": 0,
+			"time": 97.0166666666624
+		},
+		{
+			"dnf": false,
+			"laps": [
+				34.5333333333327,
+				32.9666666666648,
+				32.5666666666648
+			],
+			"name": "Volt",
+			"order": 6,
+			"recoveries": 0,
+			"time": 100.066666666662
+		},
+		{
+			"dnf": false,
+			"laps": [
+				35.7999999999993,
+				32.8333333333315,
+				31.8333333333315
+			],
+			"name": "Blaze",
+			"order": 7,
+			"recoveries": 0,
+			"time": 100.466666666662
+		}
+	],
+	"simulation_seconds": 103.483333333329,
+	"wall_seconds": 24.379014
+}

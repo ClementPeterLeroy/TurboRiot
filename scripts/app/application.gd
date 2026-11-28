@@ -67,9 +67,10 @@ func _bind_pause() -> void:
 func show_home() -> void:
 	_music().play_menu()
 	screen = "home"
-	menu.page("TURBO RIOT", "TESTING GROUNDS  /  v0.6.1-dev")
+	menu.page("TURBO RIOT", "v%s  /  %s" % [ProjectSettings.get_setting("application/config/version"),RacerRegistry.get_racer(settings.selected_character).display_name])
 	menu.button("Quick Race", func() -> void: show_configuration(RaceSetup.Mode.QUICK_RACE))
 	menu.button("Time Trial", func() -> void: show_configuration(RaceSetup.Mode.TIME_TRIAL))
+	menu.button("Choose Racer", show_racers)
 	menu.button("Settings", func() -> void: show_settings("home"))
 	menu.button("Credits", show_credits)
 	menu.button("Exit Game", quit_game)
@@ -119,13 +120,16 @@ func show_circuits(request: RaceSetup) -> void:
 	gallery.back_requested.connect(func() -> void: show_configuration(draft.mode))
 	menu.show_gallery(gallery)
 
-func start_session(request: RaceSetup, countdown := false) -> void:
+func start_session(request: RaceSetup, countdown := false, event: RacerEvent=null) -> void:
 	if transitioning: return
+	if event and not event.valid(request.validated().opponents):
+		push_warning("Invalid event roster; refusing to replace an event lineup.");return
 	transitioning = true
 	_generation += 1
 	var generation := _generation
 	_dispose_game()
 	setup = request.validated()
+	setup.event_roster=event.snapshot() if event and event.valid(setup.opponents) else RacerEvent.create(settings.selected_character,setup.opponents)
 	if setup.controller >= 0 and setup.controller not in Input.get_connected_joypads(): setup.controller = -2
 	if setup.mode == RaceSetup.Mode.QUICK_RACE: quick_setup = setup.validated()
 	else: trial_setup = setup.validated()
@@ -141,6 +145,7 @@ func start_session(request: RaceSetup, countdown := false) -> void:
 	instance.managed = true
 	instance.process_mode = Node.PROCESS_MODE_PAUSABLE
 	var race := instance.get_node("RaceManager") as RaceManager
+	race.event_roster=setup.event_roster.snapshot()
 	race.opponent_count = setup.opponents
 	race.difficulty = setup.difficulty
 	race.lap_count = setup.laps
@@ -187,7 +192,7 @@ func _dispose_game() -> void:
 	game = null
 
 func restart_session() -> void:
-	start_session(setup, true)
+	start_session(setup, true, setup.event_roster)
 
 func _seal_results() -> void:
 	if not is_instance_valid(game): return
@@ -297,7 +302,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		elif screen == "pause": resume_session()
 		elif screen == "settings": close_settings()
 		elif screen == "circuits": show_configuration(_circuit_mode)
-		elif screen == "config" or screen == "credits": show_home()
+		elif screen in ["config","credits","racers"]: show_home()
 		elif screen == "loading": return_home()
 		get_viewport().set_input_as_handled()
 		return
@@ -324,3 +329,16 @@ func _on_controller_connection(device: int, connected: bool) -> void:
 
 func _music() -> MusicController:
 	return get_node("/root/MusicManager") as MusicController
+
+func show_racers() -> void:
+	screen="racers";menu.page("","")
+	var view := RacerSelection.new();view.configure(RacerRegistry.entries(),settings.selected_character)
+	view.confirmed.connect(_confirm_racer);view.cancelled.connect(show_home)
+	menu.show_racers(view)
+func _confirm_racer(id: StringName) -> void:
+	var previous := settings.selected_character
+	settings.selected_character=RacerRegistry.get_racer(id).id
+	var error := settings.save_settings()
+	if error!=OK:
+		settings.selected_character=previous;menu.racer_selection.status.text="Could not save racer selection. Please try again.";push_warning("Racer settings save failed: "+str(error));return
+	show_home()

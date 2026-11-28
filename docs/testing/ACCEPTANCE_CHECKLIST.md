@@ -474,6 +474,24 @@ Retain checks 1-291; the production racing lineup is not changed by this asset-o
 - [ ] **298. Materials and performance readiness.** Inspect canonical palettes, glass sorting and emissive surfaces under varied lighting/exported builds. Review geometry/material counts and shared wheel meshes; profile a future mixed racing grid before adopting the new assets.
 - [ ] **299. Scope and acceptance.** Verify current production visuals/physics/AI/items/camera/music/circuits remain intact. Record art/fit acceptance and remaining compromises separately; do not automatically replace the lineup or declare a release.
 
+## v0.7.1 character selection and AI identity - manual acceptance pending
+
+Retain checks 1-299 and their history. Automated results do not mark this patch released.
+
+- [ ] **300. Eight visible choices.** Open Choose Racer from Home. All eight names, signature kart names and canonical colour strips fit on one four-column/two-row page at 1080p, 960x540 and supported UI scales, with readable previews and no scrolling/details pages.
+- [ ] **301. Draft and confirmation.** Use mouse, keyboard, D-pad and stick. Selection highlight is clear; activating a card neither saves nor launches. Confirm saves and returns Home; Back/Escape/B cancels.
+- [ ] **302. Saved identity.** First launch defaults to Rivet; choose another racer, restart the application and change display/audio settings. The choice persists. Invalid/deleted saved IDs safely select Rivet.
+- [ ] **303. Unique opponents.** Test six AI and smaller fields including zero. Player is excluded, no identity repeats, names are exact and one of eight is unused in a seven-racer field. The cap remains six AI.
+- [ ] **304. Correct visuals and colours.** Inspect all eight identities as player and AI. Six existing signature models match their entries; Kat/Alleycat and The Baron/Sovereign explicitly use temporary visuals. Skin/tyres/metal stay neutral and one racer's tint never changes another.
+- [ ] **305. Consistent presentation.** World labels, local HUD, minimap and results use the same assigned identity, with player/AI designation separate. No earlier fixed AI names or generic AI-number aliases appear where character names belong.
+- [ ] **306. Event lifetime.** New standalone races draw fresh lineups; restart preserves exact player/opponent order and assigned models throughout the race.
+- [ ] **307. Cross-circuit event snapshot.** Inspect/test the event API with one snapshot across circuits and a new snapshot for a new event. Actual Grand Prix UI/points/standings sequence is not implemented and cannot be certified as a completed championship here.
+- [ ] **308. Selection changes.** Change saved racer before a new event; its AI pool excludes the new choice. Existing event/restart identities remain fixed; external snapshot edits do not rewrite active participants.
+- [ ] **309. Missing optional artwork.** Verify placeholder cards remain selectable when optional previews are unavailable. Final Alleycat/Sovereign and seven new character models are not claimed produced; restore any disposable test assets afterward.
+- [ ] **310. Racing regressions.** Drive all four circuits: acceleration/braking, drifting, pads/boosts/items, impacts, jumps/landing, checkpoint progression, fall/recovery, camera stability at speed and finish/results remain correct.
+- [ ] **311. Music and menus.** Selection navigation stays on continuous menu music. Normal/final-lap pause/resume retains playback; race launch/restart and return Home maintain expected music. Confirming a racer alone never starts race music.
+- [ ] **312. Device/release review.** Test real controller hardware, exported builds, long sessions, UI scaling, fallback visibility, prototype clipping and full-grid frame times. Record developer acceptance separately; retain the dev suffix until release approval.
+
 ## Review record
 
 | Build | Date/tester | Controls/hardware/resolution | Checks/results | Acceptance |

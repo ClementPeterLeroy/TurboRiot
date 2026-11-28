@@ -69,5 +69,7 @@ func _draw_markers(canvas: Control) -> void:
 	if not is_instance_valid(race) or not is_instance_valid(track): return
 	for record in race.competitors:
 		var position_on_track := track.to_local(record.kart.get_global_transform_interpolated().origin)
-		canvas.draw_circle(project(Vector2(position_on_track.x, position_on_track.z)), 4 if record.is_player else 2.5,
-			Color("ffda58") if record.is_player else Color("fafafa"))
+		var marker_position := project(Vector2(position_on_track.x, position_on_track.z))
+		canvas.draw_circle(marker_position,5.5 if record.is_player else 3.5,Color.WHITE)
+		canvas.draw_circle(marker_position, 4 if record.is_player else 2.5,
+			record.primary_colour)

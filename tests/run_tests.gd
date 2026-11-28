@@ -49,6 +49,7 @@ func _run() -> void:
 	await preload("res://tests/yoshi_environment_tests.gd").new().run(self)
 	await preload("res://tests/roster_integration_tests.gd").new().run(self)
 	await preload("res://tests/kart_collection_tests.gd").new().run(self)
+	await preload("res://tests/racer_selection_tests.gd").new().run(self)
 	await preload("res://tests/music_tests.gd").new().run(self)
 	print("Turbo Riot: %d checks, %d failures" % [checks, failures])
 	quit(1 if failures else 0)

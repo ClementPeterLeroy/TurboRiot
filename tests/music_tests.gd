@@ -21,7 +21,7 @@ func run(s: SceneTree) -> void:
 	s.check(fixture.approved_code_hashes.keys().size()==5,"Music scope supersedes exactly five integration files, preserving historical fixtures")
 	for path in fixture.assets:s.check(FileAccess.get_sha256("res://"+path)==fixture.assets[path],"Original music file unchanged: "+path)
 	for path in fixture.unchanged_gameplay:s.check(FileAccess.get_sha256("res://"+path)==preload("res://tests/roster_scope.gd").expected_hash(path,fixture.unchanged_gameplay[path]),"Music preserves gameplay/circuit data: "+path)
-	for path in fixture.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==fixture.approved_code_hashes[path],"Reviewed music integration: "+path)
+	for path in fixture.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==preload("res://tests/selection_scope.gd").expected_hash(path,fixture.approved_code_hashes[path]),"Reviewed music integration: "+path)
 	var buses := AudioServer.bus_count
 	MusicController.ensure_buses()
 	s.check(AudioServer.bus_count==buses and AudioServer.get_bus_index("Music")>=0 and AudioServer.get_bus_index("Effects")>=0,"Audio buses are independent and created once")

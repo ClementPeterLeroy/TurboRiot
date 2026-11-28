@@ -6,8 +6,8 @@ func run(s: SceneTree) -> void:
  var start_checks: int=s.checks;var start_failures: int=s.failures
  var fixture: Dictionary=JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/roster_integration.json'))
  s.check(fixture.approved_code_hashes.size()==3,'Only visual scene/adapter wiring and colour dispatch supersede old runtime hashes')
- for path in fixture.approved_code_hashes:s.check(FileAccess.get_sha256('res://'+path)==fixture.approved_code_hashes[path],'Reviewed integration file '+path)
- for path in fixture.unchanged_runtime:s.check(FileAccess.get_sha256('res://'+path)==fixture.unchanged_runtime[path],'Unchanged physics/AI/items/camera/audio/track '+path)
+ for path in fixture.approved_code_hashes:s.check(FileAccess.get_sha256('res://'+path)==preload("res://tests/selection_scope.gd").expected_hash(path,fixture.approved_code_hashes[path]),'Reviewed integration file '+path)
+ for path in fixture.unchanged_runtime:s.check(FileAccess.get_sha256('res://'+path)==preload("res://tests/selection_scope.gd").expected_hash(path,fixture.unchanged_runtime[path]),'Unchanged physics/AI/items/camera/audio/track '+path)
  var scene := load('res://scenes/kart.tscn') as PackedScene
  var a := scene.instantiate() as KartController;var b := scene.instantiate() as KartController
  s.root.add_child(a);s.root.add_child(b);a.set_physics_process(false);b.set_physics_process(false)
@@ -52,11 +52,11 @@ func run(s: SceneTree) -> void:
    for record in race.competitors:
     var presentation: RacerPresentation=record.kart.get_node('Visual').presentation
     s.check(presentation.driver!=null and presentation.vehicle!=null,'Configured human/AI visuals '+str(id))
-    for entry in presentation._tints:s.check(entry.paint.albedo_color==RaceManager.COLOURS[record.id],'Existing racer palette preserved')
+    s.check(not presentation._tints.is_empty() and presentation._tints.all(func(entry: Dictionary) -> bool:return entry.paint.albedo_color==record.primary_colour),'Authoritative racer palette applied independently')
    app.pause_session();s.check(s.paused,'Pause freezes race');app.resume_session();s.check(not s.paused,'Resume restores race')
  app.restart_session()
  while app.transitioning:await s.process_frame
  s.check(app.game.get_node('Kart/Visual').presentation.driver!=null,'Restart rebuilds independent presentation')
  app.return_home();app.queue_free();await s.process_frame
  var report := {'checks':s.checks-start_checks,'failures':s.failures-start_failures,'passed':s.failures==start_failures}
- FileAccess.open('res://artifacts/roster_integration_tests.json',FileAccess.WRITE).store_string(JSON.stringify(report,'\t'))
+ FileAccess.open('res://artifacts/v071_integration_regressions.json',FileAccess.WRITE).store_string(JSON.stringify(report,'\t'))

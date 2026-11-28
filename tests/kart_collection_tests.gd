@@ -16,7 +16,7 @@ func hit_above_seat(vehicle: Node3D) -> bool:
 func run(s: SceneTree) -> void:
  var initial_checks: int=s.checks;var initial_failures: int=s.failures
  var frozen: Dictionary=JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/kart_collection_frozen.json'))
- for path in frozen:s.check(FileAccess.get_sha256('res://'+path)==frozen[path],'Collection leaves existing runtime/lineup/model unchanged: '+path)
+ for path in frozen:s.check(FileAccess.get_sha256('res://'+path)==preload("res://tests/selection_scope.gd").expected_hash(path,frozen[path]),'Collection leaves existing runtime/lineup/model unchanged: '+path)
  var catalog := load('res://resources/roster/kart_collection.tres')
  var karts: Array[RosterAsset]=[];var ids := {}
  for asset: RosterAsset in catalog.entries:

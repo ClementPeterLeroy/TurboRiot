@@ -119,6 +119,7 @@ func _refresh() -> void:
 	race_label.text = "POSITION %d / %d    LAP %d / %d\nTOTAL %s     LAP %s\nLAST %s     BEST %s" % [
 		race.player_position(), race.competitors.size(), session.current_lap(), session.lap_count, format_time(session.race_time),
 		format_time(session.current_lap_time()), optional_time(session.last_lap_time()), optional_time(session.best_lap_time())]
+	race_label.text=_identity_label() + "\n" + race_label.text
 	indicator.text = session.indicator()
 	indicator.visible = not indicator.text.is_empty()
 	card.visible = session.state == RaceSession.State.READY or session.state == RaceSession.State.FINISHED
@@ -140,7 +141,7 @@ func _refresh() -> void:
 			"DNF" if player.dnf else format_time(session.final_time), format_time(session.best_lap_time())]
 		for record in race.standings():
 			var status := format_time(record.session.final_time) if record.finish_order > 0 else ("DNF" if record.dnf else "RACING")
-			card_text.text += "%s  %s   %s\n" % [str(record.finish_order) if record.finish_order > 0 else "—", record.display_name, status]
+			card_text.text += "%s  %s   %s\n" % [str(record.finish_order) if record.finish_order > 0 else "—", record.display_name + (" (Player)" if record.is_player else " (AI)"), status]
 		if not race.race_complete:
 			card_text.text += "\nOther racers are still finishing.\n"
 		card_text.text += "\nYOUR LAPS\n"
@@ -178,3 +179,8 @@ static func format_time(seconds: float) -> String:
 
 static func optional_time(seconds: float) -> String:
 	return format_time(seconds) if seconds > 0.0 else "--:--.---"
+
+func _identity_label() -> String:
+	if race.competitors.is_empty():return ""
+	var player: CompetitorState=race.competitors[0]
+	return "%s / %s (Player)" % [player.display_name,player.identity.kart_name]

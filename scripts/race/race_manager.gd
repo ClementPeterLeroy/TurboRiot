@@ -5,12 +5,11 @@ signal field_completed
 ## Each physical kart owns its own race model, validation and recovery cursor.
 const KART_SCENE := preload("res://scenes/kart.tscn")
 const PROFILES := [preload("res://resources/ai/casual.tres"), preload("res://resources/ai/standard.tres"), preload("res://resources/ai/challenging.tres")]
-const NAMES := ["Rivet", "Comet", "Moxie", "Volt", "Dash", "Echo", "Blaze", "Pip", "Nova", "Bolt", "Jinx"]
-const COLOURS := [Color("ef4444"), Color("3b82f6"), Color("facc15"), Color("22c55e"), Color("a855f7"), Color("22d3ee"), Color("f97316")]
+var event_roster: RacerEvent
 @export var track: TrackBuilder
 @export var kart: KartController
 @export_range(1, 20) var lap_count := 3
-@export_range(0, 11) var opponent_count := 6
+@export_range(0, 6) var opponent_count := 6
 @export_enum("Casual", "Standard", "Challenging") var difficulty := 1
 @export var driver_profile_override: AIDriverProfile
 @export var ai_only := false
@@ -53,7 +52,7 @@ func _ready() -> void:
 	for argument in OS.get_cmdline_user_args():
 		if not use_command_line_configuration: break
 		if argument == "--ai-only": ai_only = true
-		if argument.begins_with("--opponents="): opponent_count = clampi(argument.get_slice("=", 1).to_int(), 0, 11)
+		if argument.begins_with("--opponents="): opponent_count = clampi(argument.get_slice("=", 1).to_int(), 0, 6)
 		if argument.begins_with("--difficulty="):
 			var selected := ["casual", "standard", "challenging"].find(argument.get_slice("=", 1).to_lower())
 			if selected >= 0: difficulty = selected
@@ -92,6 +91,9 @@ func grid_transform(index: int) -> Transform3D:
 	return track.global_transform * Transform3D(Basis.looking_at(forward), track.sample_center(offset) + forward.cross(Vector3.UP) * side + Vector3.UP * 0.65)
 
 func _create_field() -> void:
+	opponent_count=clampi(opponent_count,0,6)
+	if event_roster==null or not event_roster.valid(opponent_count):event_roster=RacerEvent.create(&"rivet",opponent_count)
+	event_roster=event_roster.snapshot()
 	var container := Node3D.new()
 	container.name = "Opponents"
 	add_child(container)
@@ -101,9 +103,15 @@ func _create_field() -> void:
 		var record := CompetitorState.new()
 		record.id = index
 		record.is_player = index == 0
-		record.display_name = ("You (AI)" if ai_only else "You") if index == 0 else NAMES[index - 1]
+		record.identity=RacerRegistry.get_racer(event_roster.ids[index])
+		record.character_id=record.identity.id
+		record.kart_id=record.identity.kart_id
+		record.primary_colour=record.identity.primary_colour
+		record.display_name=record.identity.display_name
 		record.session = session if index == 0 else RaceSession.new()
 		record.kart = kart if index == 0 else KART_SCENE.instantiate() as KartController
+		record.visual_profile=record.identity.visual_profile(RacerRegistry.fallback_kart(),RacerRegistry.fallback_character())
+		record.kart.get_node("Visual").assign_profile(record.visual_profile,record.primary_colour)
 		record.grid = grid_transform(index)
 		record.session.checkpoint_count = gates.size()
 		record.session.lap_count = lap_count
@@ -133,7 +141,10 @@ func _create_field() -> void:
 			label.pixel_size = 0.006
 			label.billboard = BaseMaterial3D.BILLBOARD_ENABLED
 			record.kart.get_node("Visual").add_child(label)
-		record.kart.get_node("Visual").set_racer_colour(COLOURS[index % COLOURS.size()])
+		if index==0:
+			var player_label := Label3D.new()
+			player_label.name="DriverName";player_label.text=record.display_name+" (Player)";player_label.position.y=1.65;player_label.billboard=BaseMaterial3D.BILLBOARD_ENABLED;player_label.font_size=28;player_label.pixel_size=.006
+			record.kart.get_node("Visual").add_child(player_label)
 		record.session.state_changed.connect(_on_competitor_state.bind(record))
 		record.kart.reset_performed.connect(_on_kart_reset.bind(record))
 	var physical_karts: Array[KartController] = []

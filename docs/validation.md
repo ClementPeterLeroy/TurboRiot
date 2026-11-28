@@ -2,6 +2,16 @@
 
 2026-11-11. **Unreleased, pending developer acceptance.** Audit baseline was clean `1d97794` (v0.6.0). Earlier validation sections below remain unchanged. Current metadata is `0.6.1-dev` / Windows `0.6.1.0`. Full architecture, reference evidence, comparison limitations and commands are in [Testing Grounds](testing-grounds.md).
 
+## v0.7.1 character selection and AI roster - 2026-11-28
+
+**0.7.1-dev, Unreleased, pending developer acceptance.** [Schema, files, UI captures, persistence, event API and limitations](racer-selection.md).
+
+Full suite: **3,165 checks, zero failures**, including **592 selection/identity checks**; final focused run 592/0. Actual keyboard/controller/mouse navigation, eight-card bounds at three resolutions, confirm/cancel, application/settings reloads, malformed IDs, every player's opponent counts, unique assignments, correct profiles/palettes, snapshot copies, restart, pause/resume and event reuse across all four circuits pass. Old menu/palette assertions are updated for the authorized feature; historical frozen JSONs remain intact with a separate twelve-file scope override. Other 103 runtime/asset files remain hash-protected.
+
+Seven controllers complete three real item-enabled laps on Desert Run, Circuit 8, Serpent Coast and City Square with no DNF. Desert Run records one recovery; the others record none. Native real-time music PCM/loop/pause probe passes 2,060 checks. City locality/roof audits pass **115/114 checks**, zero failures. Headless import and native selection/gameplay/grid captures pass. The certificate-store warning remains a Windows sandbox issue.
+
+Alleycat/Sovereign models are not produced; both use a shared temporary template while retaining their intended identity names. All characters reuse the prototype Rivet. Actual Grand Prix UI/points/standings do not exist: snapshot persistence across circuit loads is tested, not a completed playable championship. Manual criteria 300-312, real devices/exports, prototype fit and broader performance remain pending. No Git/GitHub mutations or release declaration.
+
 ## v0.7 Phase 3 isolated kart collection - 2026-11-28
 
 [Sources, wrappers, counts, controls, screenshots and limitations](kart-collection.md). Five new assets validate independently through the common contract/adapter. Full suite **2,765 checks, zero failures**, including **384 collection checks**; the final shared-mesh export also passes the standalone 384 checks. Actual source wheel/body triangle audit passes **40 cases**, excluding explicitly intentional axle/wishbone-to-hub joints. Standard wheel positions, pelvis convention, idle hand/foot targets, finite/nondegenerate meshes, open torso volume and ground clearance pass. The preview demonstrates independent steering/axles and Deep Sea's optional propeller.

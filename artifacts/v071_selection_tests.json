@@ -1,0 +1,17 @@
+{
+	"championship_lineup_api": true,
+	"checks": 592,
+	"failures": 0,
+	"grand_prix_ui_present": false,
+	"passed": true,
+	"roster_ids": [
+		"rivet",
+		"comet",
+		"dash",
+		"echo",
+		"volt",
+		"blaze",
+		"kat",
+		"baron"
+	]
+}

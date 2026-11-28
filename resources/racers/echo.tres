@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="RacerDefinition" load_steps=4 format=3]
+[ext_resource type="Script" path="res://scripts/roster/racer_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/roster/rivet.tres" id="2"]
+[ext_resource type="Resource" path="res://resources/roster/deep_sea.tres" id="3"]
+[resource]
+script = ExtResource("1")
+id = &"echo"
+display_name = "Echo"
+kart_id = &"deep_sea"
+kart_name = "Deep Sea"
+primary_colour = Color(0.09019607843137255, 0.2980392156862745, 0.20784313725490197, 1)
+character = ExtResource("2")
+kart = ExtResource("3")

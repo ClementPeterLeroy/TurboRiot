@@ -98,3 +98,15 @@ func set_racer_colour(colour: Color) -> void:
 func _reset_visual() -> void:
 	rotation=Vector3.ZERO
 	if presentation:presentation.reset_visual()
+
+func assign_profile(profile: RacerVisualProfile,colour: Color) -> void:
+	visual_profile=profile
+	if not is_node_ready():
+		ready.connect(func() -> void: set_racer_colour(colour),CONNECT_ONE_SHOT)
+		return
+	if presentation:
+		remove_child(presentation);presentation.free()
+	presentation=RacerPresentation.new();presentation.name="Presentation";add_child(presentation)
+	if presentation.configure(profile):presentation.set_colour(colour)
+	for i in mini(_flames.size(),presentation.exhausts.size()):
+		_flames[i].position=to_local(presentation.exhausts[i].global_position)+Vector3(0,0,.4)

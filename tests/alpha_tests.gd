@@ -89,7 +89,7 @@ func _application(s: SceneTree) -> void:
 	app.settings.path = "res://.godot/alpha_app_test_settings.cfg"
 	s.root.add_child(app)
 	await _frames(s)
-	s.check(app.screen == "home" and app.game == null and app.menu.focusables.size() == 5, "Application starts with one navigable five-entry main menu")
+	s.check(app.screen == "home" and app.game == null and app.menu.focusables.size() == 6, "Application starts with one navigable six-entry main menu")
 	var first := app.menu.focusables[0]
 	s.check(s.root.gui_get_focus_owner() == first, "Initial menu has visible keyboard/controller focus")
 	await _key(s, KEY_DOWN)

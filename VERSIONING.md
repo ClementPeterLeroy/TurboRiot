@@ -2,6 +2,14 @@
 
 The established MAJOR.MINOR.PATCH convention, development suffix and numeric four-part Windows format are preserved.
 
+## Current: v0.7.1-dev - Character Selection & AI Roster
+
+2026-11-28. Explicitly requested development patch; **Unreleased, pending developer acceptance**. Project/main menu/HUD use 0.7.1-dev; Windows file/product metadata uses 0.7.1.0 with Character Selection & AI Roster (Development) description. This does not mark any earlier v0.6.x/v0.7.0 milestone accepted or released. Commit names are not release evidence. Future release requires developer acceptance; no tag or GitHub release is created.
+
+Eight identity resources and settings-backed selection are implemented. Six signature kart models exist; Alleycat/Sovereign are explicit temporary fallbacks. Event lineup snapshots support reuse across circuits, but no playable Grand Prix sequence/points UI is claimed. Cumulative manual criteria now extend through 312. [Implementation and actual results](docs/racer-selection.md).
+
+The following v0.6.1 version fields and audit paragraphs are preserved as **historical snapshots**, superseded for current runtime metadata by the paragraph above.
+
 ## v0.6.1 — Circuit Selection & First Testing Grounds
 
 This version adds circuit selection and **two new beta test circuits: Figure-8 Circuit and GCN Yoshi Circuit (DS)**, alongside the existing reference circuit. Their initial delivery contained playable greybox layouts **without finished environments or scenery**. The subsequent Figure-8 bridge/grandstand/environment assembly stays within this same Unreleased version, pending developer/artistic acceptance; Yoshi subsequently gains its coastal garden environment within the same version, also pending developer/artistic acceptance. Their beta status describes testing maturity, not a published beta release.

@@ -1,6 +1,6 @@
 # Turbo Riot roadmap
 
-**Current development milestone: v0.6.1-dev - Circuit Selection & First Testing Grounds.** Latest developer-reported released baseline remains v0.3.2. v0.4/v0.5 acceptance is not inferred from commit titles. v0.6.0 history remains preserved. v0.6.1 is Unreleased pending developer acceptance; see [Testing Grounds](docs/testing-grounds.md).
+**Current development patch: v0.7.1-dev - Character Selection & AI Roster**, within Game Identity. Unreleased pending developer acceptance. Eight fixed racer identities, selection/persistence and event lineup snapshots are implemented; final character artwork and two signature kart models remain unfinished. Prior release/acceptance history is unchanged; the latest developer-reported released baseline remains v0.3.2. See [selection and limits](docs/racer-selection.md).
 
 | Milestone | Scope |
 | --- | --- |
@@ -11,7 +11,7 @@
 | **v0.5.0 — Power-Up Mayhem** | Implemented power-up baseline: controlled kart-to-kart momentum exchange; boost-pad initial impulse without control lock; Mushroom (5A), Red Shell (5B), Green Shell (5C), Banana (5D); shared player/AI inventory; exactly three blue-marker rows of four loot boxes. **5E reserved/deferred.** Manual acceptance pending. |
 | **v0.6.0 — Playable Alpha** | Implemented alpha baseline: complete single-player menu/race flow, Quick Race/Time Trial configuration, pause/results/settings, modular audio and broader device/display testing. **No new circuits or track-framework redesign.** Manual acceptance pending. |
 | **v0.6.1 — Circuit Selection & First Testing Grounds** | Initial delivery: circuit selection, shared definitions/loading/minimaps and two new beta test circuits without finished environments: Figure-8 and GCN Yoshi Circuit (DS), with collision/checkpoints/AI and racing FPS-drop/crossing corrections. Subsequent work includes Circuit 8/Serpent Coast environments and City Square initial construction with authored surfaces, reusable houses, two stair streets, docks and branch-aware racing/recovery. City Square time balance and traffic reliability remain beta tuning work. Legend Park/GCN Baby Park and Riot Arena/Wario Stadium remain deferred. Educational reference environments are not distributed original game content. Original circuit development remains required within Testing Grounds; no implementation in v0.6.0. |
-| **v0.7.0 — Game Identity** | Original characters, karts, visual identity, original environments and audio. Replace the educational reference circuit for distribution. Includes Graffiti Speed logo/TR icon and Graffiti Impact paint-splash startup animation. |
+| **v0.7.0 — Game Identity** | Original characters, karts, visual identity, original environments and audio. Replace the educational reference circuit for distribution. Includes Graffiti Speed logo/TR icon and Graffiti Impact paint-splash startup animation. Current v0.7.1 adds eight fixed identities, Choose Racer and persistent event lineups; final artwork and actual Grand Prix sequencing/points UI are not implied. |
 | **v0.8.0 — Multiplayer Foundations** | Networking approach, synchronization and multiplayer prototype. |
 | **v0.9.0 — Beta & Balancing** | Performance, stability, accessibility, content polish and competitive balance. |
 | **v1.0.0 — First Release** | Release-ready original content, tested builds, onboarding and packaging. |

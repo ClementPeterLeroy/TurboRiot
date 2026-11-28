@@ -1,0 +1,5 @@
+extends RefCounted
+static var approved: Dictionary={}
+static func expected_hash(path: String,previous: String) -> String:
+ if approved.is_empty():approved=JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/v071_scope.json')).approved_code_hashes
+ return approved.get(path,previous)

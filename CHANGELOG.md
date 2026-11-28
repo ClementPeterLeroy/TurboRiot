@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased - v0.7.1-dev - Character Selection & AI Roster
+
+Pending developer acceptance. Runtime/menu/HUD identify **0.7.1-dev**, Windows metadata **0.7.1.0**. Older development sections below are preserved as history; no prior release or acceptance is fabricated.
+
+- Added Choose Racer with an eight-card, four-column/two-row screen, actual cached kart previews, canonical colour strips, visible selection, mouse/keyboard/controller navigation, Confirm/Back and safe optional-preview fallback. Saved choice uses the existing settings.cfg and defaults safely to Rivet.
+- Added eight centralized identity resources with fixed signature karts: Rivet/Vandal, Comet/Stardust, Dash/Grand Prix, Echo/Deep Sea, Volt/Spark, Blaze/Wildfire, Kat/Alleycat, The Baron/Sovereign. Six real kart assets are used; Alleycat/Sovereign remain explicitly unproduced and use a shared temporary visual. All characters retain the Rivet prototype pending artwork replacement.
+- Replaced fixed AI names/palettes with random sampling without replacement, excluding the selected player and retaining the six-opponent cap. Participants carry one identity, intended kart and assigned visual profile; HUD/results/world names and minimap colours agree. Neutral materials and shared meshes are preserved.
+- Added copied event snapshots: standalone new events draw fresh opponents; restart preserves the field; an event can span circuits for a future Grand Prix controller. Actual Grand Prix mode/points/standings UI does not exist and is not claimed implemented.
+- Full suite **3,165 checks, zero failures**, including 592 selection assertions. Seven racers finish three item laps on each of four circuits without DNF; one recovery is recorded on Desert Run. Native music/mixer, import, captures and 115/114 City audits pass. Manual criteria 300-312 remain pending. [Files, roster schema, persistence, event API, screenshots and limits](docs/racer-selection.md).
+- No kart handling, AI difficulty, item rules, circuit geometry, music implementation, free kart selection or character-specific stats added. No Git/GitHub operations performed.
+
 ## Unreleased — v0.6.1-dev — Circuit Selection & First Testing Grounds
 
 Pending developer acceptance. Project/menu/HUD identify `0.6.1-dev`; Windows numeric metadata uses `0.6.1.0`. Historical entries below remain unchanged; no prior milestone is retrospectively accepted or released.

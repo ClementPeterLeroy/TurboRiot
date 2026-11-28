@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="RacerDefinition" load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/roster/racer_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/roster/rivet.tres" id="2"]
+[resource]
+script = ExtResource("1")
+id = &"kat"
+display_name = "Kat"
+kart_id = &"alleycat"
+kart_name = "Alleycat"
+primary_colour = Color(0.9490196078431372, 0.5411764705882353, 0.796078431372549, 1)
+character = ExtResource("2")

@@ -24,7 +24,7 @@ func run() -> void:
     for mesh_name in ['Chassis','Nose']:
      var mesh := visual.get_node(mesh_name) as MeshInstance3D
      var paint := mesh.material_override.duplicate() as StandardMaterial3D
-     paint.albedo_color=RaceManager.COLOURS[record.id];mesh.material_override=paint
+     paint.albedo_color=record.primary_colour;mesh.material_override=paint
  app.game.get_node('Items').rng.seed=7102
  race.start_race()
  for i in 240:await physics_frame

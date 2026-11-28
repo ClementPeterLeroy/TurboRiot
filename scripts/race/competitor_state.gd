@@ -2,6 +2,11 @@ class_name CompetitorState
 extends RefCounted
 ## One independent race model and sweep/recovery cursor per physical kart.
 var id := 0
+var identity: RacerDefinition
+var visual_profile: RacerVisualProfile
+var character_id: StringName
+var kart_id: StringName
+var primary_colour: Color
 var display_name := "Player"
 var is_player := false
 var kart: KartController

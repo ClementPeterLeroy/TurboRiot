@@ -9,6 +9,7 @@ var focusables: Array[Control] = []
 var _column := VBoxContainer.new()
 var _background := ColorRect.new()
 var _scroll := ScrollContainer.new()
+var racer_selection: RacerSelection
 var gallery: CircuitGallery
 
 func _ready() -> void:
@@ -69,6 +70,8 @@ func _resize() -> void:
 	_column.custom_minimum_size.x = minf(640, maxf(260, size.x - 48))
 
 func page(title: String, detail: String, overlay := false) -> void:
+	if is_instance_valid(racer_selection):
+		remove_child(racer_selection);racer_selection.queue_free();racer_selection=null
 	if is_instance_valid(gallery):
 		remove_child(gallery)
 		gallery.queue_free()
@@ -158,3 +161,8 @@ func finish() -> void:
 
 func _focus_later(control: Control) -> void:
 	if is_instance_valid(control) and control.is_inside_tree() and visible: control.grab_focus()
+
+func show_racers(view: RacerSelection) -> void:
+	_column.visible=false;racer_selection=view;add_child(view)
+	view.cue_requested.connect(func(event: StringName) -> void:cue_requested.emit(event))
+	focusables.assign(view.focusables)

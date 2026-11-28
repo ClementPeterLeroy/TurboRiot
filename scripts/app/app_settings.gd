@@ -1,6 +1,7 @@
 class_name AppSettings
 extends RefCounted
 const RESOLUTIONS := [Vector2i(960, 540), Vector2i(1280, 720), Vector2i(1600, 900), Vector2i(1920, 1080), Vector2i(1024, 768)]
+var selected_character: StringName = &"rivet"
 var fullscreen := false
 var resolution := Vector2i(1280, 720)
 var vsync := true
@@ -16,6 +17,7 @@ static func number(value: Variant, fallback: float, minimum: float, maximum: flo
 func copy() -> AppSettings:
 	var result := AppSettings.new()
 	result.path = path
+	result.selected_character=selected_character
 	result.fullscreen = fullscreen
 	result.resolution = resolution
 	result.vsync = vsync
@@ -28,6 +30,8 @@ func load_settings() -> Error:
 	var file := ConfigFile.new()
 	var error := file.load(path)
 	if error != OK: return error # Fresh defaults are valid when absent/corrupt.
+	var saved: Variant=file.get_value("racer","selected_character","rivet")
+	selected_character=StringName(saved) if RacerRegistry.valid(saved) else &"rivet"
 	var value: Variant = file.get_value("display", "fullscreen", false)
 	fullscreen = value if value is bool else false
 	value = file.get_value("display", "vsync", true)
@@ -43,6 +47,7 @@ func load_settings() -> Error:
 
 func save_settings() -> Error:
 	var file := ConfigFile.new()
+	file.set_value("racer","selected_character",str(selected_character) if RacerRegistry.valid(selected_character) else "rivet")
 	file.set_value("display", "fullscreen", fullscreen)
 	file.set_value("display", "resolution", resolution)
 	file.set_value("display", "vsync", vsync)
