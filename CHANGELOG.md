@@ -1,17 +1,37 @@
 # Changelog
 
-## Unreleased - v0.7.1-dev - Character Selection & AI Roster
+## Unreleased - v0.7.3-dev - Race Interface
 
-Pending developer acceptance. Runtime/menu/HUD identify **0.7.1-dev**, Windows metadata **0.7.1.0**. Older development sections below are preserved as history; no prior release or acceptance is fabricated.
+Pending developer acceptance. Authoritative project version is **0.7.3-dev**, Windows numeric metadata **0.7.3.0**, player-facing label **v0.7.3 — Race Interface**. The developer's exact v0.7.0/v0.7.1/v0.7.2 titles supersede earlier shorthand headings; dated changes, measurements and prior acceptance status are preserved below.
+
+- Reworked the default race HUD into a square top-left inventory, outlined ordinal bottom-left position with the supplied eight-colour palette, monospaced top-right official timer/lap counter, and bottom-right cached minimap. Normal play no longer displays testing descriptions or technical labels.
+- Moved existing driving telemetry behind named **F2 / testing_hud**, independently of **F3 / debug_hud**. F3 retains checkpoints, AI/presentation diagnostics and the F4/F6/F7/F8 tools; its long panel scrolls. Existing display/UI scale settings apply to both corner HUD and menus.
+- Added reusable ItemSlot presentation: approximately two-second fast/decelerating icon roulette reveals the existing predetermined reward, followed by a short flash. The existing inventory owns the human use gate and reveal clock; AI delay/probabilities/ownership stay unchanged. Pause freezes it; loss, recovery, restart, finish and race disposal cancel obsolete presentation.
+- Added the official logo/left-aligned six-entry home presentation and one shared 3D showcase viewport using actual driver-free kart scenes. Resource catalog maps Quick Race/Vandal, Time Trial/Stardust, Choose Racer/Grand Prix, Settings/Deep Sea, Credits/Spark and Exit Game/Wildfire. Cached scenes and one visible vehicle support brief fade transitions; showcasing never changes the saved racer or restarts music.
+- Minimap reuses cached authoritative curve snapshots, includes branch routes, outlines dark roster colours and draws the enlarged player marker last. Higher-road clearance bands distinguish Circuit 8; top-down racer markers still cannot convey which level they occupy at an exact overlap.
+- Updated runtime/export version metadata, current documentation, exact version-title policy, README and cumulative acceptance checks 321-340. No kart/character art, physics, AI driving, circuits, roster mappings, new modes/items or music implementation changed. Grand Prix sequencing/points UI remains absent; manual controller, fullscreen/device and artistic acceptance remain pending.
+
+- Validation: Godot headless import, **3,985 cumulative checks / zero failures**, including **462** new interface checks; real-time music/mixer **2,140/0** and Blender architecture/locality **114/0**, **115/0**. Fifteen native screenshots cover menus, HUD layers, roulette and all four circuits; measured 1080p seven-racer means are 171.1 FPS player / 150.9 testing / 138.3 testing + debug, with sequential-sample limitations. [Architecture, files, captures and remaining acceptance](docs/race-interface.md).
+
+## Unreleased - v0.7.2-dev - Character selection and AI identity implementation
+
+Pending developer acceptance. Runtime/menu/HUD identify **0.7.2-dev**, Windows metadata **0.7.2.0**. Older development sections below are preserved as history; no prior release or acceptance is fabricated.
+
+### Versioning and documentation maintenance - 2026-11-29
+
+- Aligned project/HUD development identity to **0.7.2-dev**, Windows file/product metadata to **0.7.2.0**, and active README, roadmap, selection/asset guides and acceptance labels to the developer-confirmed development sequence: v0.7.0 menu/initial identity, v0.7.1 six-kart roster, v0.7.2 selection/AI identity and the final two kart assets.
+- Reviewed README feature, play, architecture and testing sections in place; retained dated validation measurements and original implementation notes. Added the mandatory ongoing maintenance/delivery and manual-only version-control policy to AGENTS.md and VERSIONING.md. No gameplay or asset content changed; developer acceptance remains pending.
+
+- Validation: Godot 4.7.2 headless import and **3,523 cumulative checks, zero failures**; metadata/documentation consistency passed. Historical fixtures/reports are retained with an explicit three-file metadata scope. [Maintenance file inventory and limitations](docs/version-maintenance.md).
 
 ### Additional karts - Alleycat and Sovereign - 2026-11-29
 
 - Produced editable Blender sources and consolidated GLBs for pink Alleycat and black/gold Sovereign. Shared standard wheels/pivots/cockpit/effect attachments remain compatible; front arches steer independently of tyre spin. Alleycat has actual recessed claw grooves; Sovereign retains separate satin-black and metallic-gold finishes.
 - Added wrapper/config resources, extended the development collection to eight karts and refreshed only Kat/Baron thumbnails. Their existing roster data now points to actual assets rather than the shared temporary visual; selection/AI/physics/race/music/circuit code is unchanged. No character models, rigs or animations added; character modelling is deferred to v0.8.
 - Measured: Alleycat **4,348 triangles / 3 materials**, Sovereign **6,264 / 4**, each eight render objects. Eight-kart contract suite **480 checks**, preservation/material suite **262**, source steering audit **56 cases**, all zero failures. Full results and limitations are in [the asset guide](docs/additional-karts.md) and [validation](docs/validation.md). Manual art/fit/exported-device approval remains pending.
-- Remains 0.7.1-dev, Unreleased. No staging, commits, pushes, tags or GitHub actions.
+- Remains 0.7.2-dev, Unreleased. No staging, commits, pushes, tags or GitHub actions.
 
-### Initial v0.7.1 selection implementation - 2026-11-28
+### Initial v0.7.2 selection implementation - 2026-11-28
 
 - Added Choose Racer with an eight-card, four-column/two-row screen, actual cached kart previews, canonical colour strips, visible selection, mouse/keyboard/controller navigation, Confirm/Back and safe optional-preview fallback. Saved choice uses the existing settings.cfg and defaults safely to Rivet.
 - Added eight centralized identity resources with fixed signature karts: Rivet/Vandal, Comet/Stardust, Dash/Grand Prix, Echo/Deep Sea, Volt/Spark, Blaze/Wildfire, Kat/Alleycat, The Baron/Sovereign. Six real kart assets are used; Alleycat/Sovereign remain explicitly unproduced and use a shared temporary visual. All characters retain the Rivet prototype pending artwork replacement.
@@ -20,11 +40,9 @@ Pending developer acceptance. Runtime/menu/HUD identify **0.7.1-dev**, Windows m
 - Full suite **3,165 checks, zero failures**, including 592 selection assertions. Seven racers finish three item laps on each of four circuits without DNF; one recovery is recorded on Desert Run. Native music/mixer, import, captures and 115/114 City audits pass. Manual criteria 300-312 remain pending. [Files, roster schema, persistence, event API, screenshots and limits](docs/racer-selection.md).
 - No kart handling, AI difficulty, item rules, circuit geometry, music implementation, free kart selection or character-specific stats added. No Git/GitHub operations performed.
 
-## Unreleased — v0.6.1-dev — Circuit Selection & First Testing Grounds
+## Unreleased - v0.7.1 - Character Selection & AI Roster System
 
-Pending developer acceptance. Project/menu/HUD identify `0.6.1-dev`; Windows numeric metadata uses `0.6.1.0`. Historical entries below remain unchanged; no prior milestone is retrospectively accepted or released.
-
-Initial circuit delivery: circuit selection, **two new beta test circuits without finished environments or scenery — Figure-8 Circuit and GCN Yoshi Circuit (DS)** — and corrections for racing FPS drops and Figure-8 crossing collisions. The subsequent Figure-8 and Yoshi environment assemblies below remain within this same Unreleased version. The existing reference circuit remains available. No beta release or developer acceptance is implied.
+Developer-confirmed development classification. The dated evidence below retains its original runtime metadata and validation context; no release is inferred.
 
 ### v0.7 Phase 3 complete kart collection - 2026-11-28
 
@@ -34,6 +52,10 @@ Initial circuit delivery: circuit selection, **two new beta test circuits withou
 - Full suite: **2,765 checks, zero failures**, including 384 collection assertions; final post-export asset checks also pass 384/0. Read-only wheel/body clearance audit: **40 cases, zero failures**, excluding intentional axle/wishbone-to-hub connections. Native import and 31 comparison/individual captures pass. The checks caught/fixed Boolean cutter orientation, bonnet stripe/tiny triangles and a Wildfire splitter steering interference.
 - Original designs are adapted to the common chassis: shortened vintage proportions, open submarine canopy and compact fins. Art acceptance, extreme-steering hand separation, detailed seat/boot clipping, transparency/device review and future mixed-grid performance remain pending. No production race assignment or final artwork approval implied. [Exact sources, exports, wrapper paths, counts, controls, validation and limits](docs/kart-collection.md).
 - Remains Unreleased, with unchanged runtime version. No staging, commits, pushes, tags, branches or GitHub actions.
+
+## Unreleased - v0.7.0 - Menu and Music System Update
+
+Developer-confirmed development classification. Original implementation records and their runtime metadata are retained below; no release is inferred.
 
 ### v0.7 Phase 2 character/kart integration - 2026-11-28
 
@@ -60,6 +82,12 @@ Initial circuit delivery: circuit selection, **two new beta test circuits withou
 - Added optional circuit racing/final theme metadata with global fallbacks and safe missing-asset handling. No new menus or Grand Prix implementation. Existing synthesized sound effects remain; synthesized placeholder music is no longer used by the application.
 - Verification: **1,985 Godot checks, zero failures**, including 302 music assertions; real-time Dummy-mixer PCM/loop/pause validation passes, plus physical one- and three-lap local races. City locality/roof audits pass 115/114 checks. Human listening and exported-device acceptance remain pending. [Implementation, changed files, commands and limits](docs/music.md).
 - Remains **0.6.1-dev, Unreleased**. No historical version entries rewritten or Git/GitHub operations performed.
+
+## Unreleased — v0.6.1-dev — Circuit Selection & First Testing Grounds
+
+Pending developer acceptance. Project/menu/HUD identify `0.6.1-dev`; Windows numeric metadata uses `0.6.1.0`. Historical entries below remain unchanged; no prior milestone is retrospectively accepted or released.
+
+Initial circuit delivery: circuit selection, **two new beta test circuits without finished environments or scenery — Figure-8 Circuit and GCN Yoshi Circuit (DS)** — and corrections for racing FPS drops and Figure-8 crossing collisions. The subsequent Figure-8 and Yoshi environment assemblies below remain within this same Unreleased version. The existing reference circuit remains available. No beta release or developer acceptance is implied.
 
 ### City Square local transition fixes - 2026-11-27
 

@@ -11,6 +11,7 @@ var _background := ColorRect.new()
 var _scroll := ScrollContainer.new()
 var racer_selection: RacerSelection
 var gallery: CircuitGallery
+var home_view: HomePresentation
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -70,6 +71,10 @@ func _resize() -> void:
 	_column.custom_minimum_size.x = minf(640, maxf(260, size.x - 48))
 
 func page(title: String, detail: String, overlay := false) -> void:
+	if is_instance_valid(home_view):
+		remove_child(home_view)
+		home_view.queue_free()
+		home_view = null
 	if is_instance_valid(racer_selection):
 		remove_child(racer_selection);racer_selection.queue_free();racer_selection=null
 	if is_instance_valid(gallery):
@@ -111,7 +116,13 @@ func focusable(control: Control) -> void:
 func button(title: String, callback: Callable, back := false) -> Button:
 	var control := Button.new()
 	control.text = title
-	body.add_child(control)
+	if is_instance_valid(home_view):
+		home_view.buttons.add_child(control)
+		control.alignment = HORIZONTAL_ALIGNMENT_LEFT
+		var index := focusables.size()
+		control.focus_entered.connect(func() -> void: home_view.showcase.show_kart(index))
+		control.mouse_entered.connect(func() -> void: control.grab_focus())
+	else: body.add_child(control)
 	focusable(control)
 	control.pressed.connect(func() -> void:
 		cue_requested.emit(&"back" if back else &"confirm")
@@ -151,6 +162,7 @@ func slider(title: String, value: float, minimum := 0.0, maximum := 1.0) -> HSli
 	return control
 
 func finish() -> void:
+	if is_instance_valid(home_view): home_view._layout()
 	for index in focusables.size():
 		var control := focusables[index]
 		control.focus_neighbor_top = focusables[posmod(index - 1, focusables.size())].get_path()
@@ -158,6 +170,11 @@ func finish() -> void:
 		control.focus_next = control.focus_neighbor_bottom
 		control.focus_previous = control.focus_neighbor_top
 	if not focusables.is_empty(): _focus_later.call_deferred(focusables[0])
+
+func show_home() -> void:
+	_column.visible = false
+	home_view = HomePresentation.new()
+	add_child(home_view)
 
 func _focus_later(control: Control) -> void:
 	if is_instance_valid(control) and control.is_inside_tree() and visible: control.grab_focus()

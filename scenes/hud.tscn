@@ -68,7 +68,7 @@ offset_left = 28.0
 offset_top = -42.0
 offset_right = -28.0
 offset_bottom = -15.0
-text = "v0.7.1-dev   /   Turbo Riot   /   Development build"
+text = "v0.7.3-dev   /   Turbo Riot   /   Development build"
 
 [node name="DebugPanel" type="PanelContainer" parent="."]
 visible = false
@@ -77,9 +77,12 @@ anchor_right = 1.0
 offset_left = -425.0
 offset_top = 24.0
 offset_right = -28.0
-offset_bottom = 174.0
+anchor_bottom = 1.0
+offset_bottom = -200.0
 theme_override_styles/panel = SubResource("HUDBackground")
-[node name="Debug" type="Label" parent="DebugPanel"]
+[node name="Scroll" type="ScrollContainer" parent="DebugPanel"]
+horizontal_scroll_mode = 0
+[node name="Debug" type="Label" parent="DebugPanel/Scroll"]
 text = "Debug"
 
 [node name="Overlay" type="Control" parent="."]

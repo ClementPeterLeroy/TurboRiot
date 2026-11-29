@@ -1,6 +1,20 @@
-# v0.6.1-dev — Circuit Selection & First Testing Grounds validation
+# Turbo Riot validation
 
-2026-11-11. **Unreleased, pending developer acceptance.** Audit baseline was clean `1d97794` (v0.6.0). Earlier validation sections below remain unchanged. Current metadata is `0.6.1-dev` / Windows `0.6.1.0`. Full architecture, reference evidence, comparison limitations and commands are in [Testing Grounds](testing-grounds.md).
+Current development version: **0.7.3-dev**, Unreleased pending developer acceptance. The developer-confirmed classification is recorded in [CHANGELOG.md](../CHANGELOG.md); dated measurement artifacts retain their original filenames and contents.
+
+## v0.7.3 Race Interface - 2026-11-29
+
+Godot 4.7.2 headless import passed. Focused UI/inventory/minimap/preservation validation: **462 checks, zero failures**; existing application/circuit integration checks: **155/0**. Real-time native Dummy-mixer music validation: **2,140/0**, with race decoder pause/resume, looping and theme transitions preserved. The full cumulative suite passed **3,985/0**, including unchanged physics/racing regressions. Blender architecture/locality audits passed **114/0** and **115/0**; final metadata/documentation preservation checks passed **565/0**. [Architecture, exact menu mapping, screenshots, controls and limitations](race-interface.md).
+
+Native uncapped 1080p samples on RTX 3070 Ti Laptop / Ryzen 7 6800H measured mean **171.1 FPS** for seven racers/player HUD, **150.9** testing HUD and **138.3** testing + debug. These sequential development samples are not matched-lap benchmarks or a universal performance guarantee. Fifteen screenshots cover all four circuits and both 1080p/540p layouts. Preserve earlier reports and manual statuses; checks 321-340 require developer acceptance.
+
+## v0.7.2 version/documentation maintenance - 2026-11-29
+
+Godot 4.7.2 headless editor import passed; the full cumulative suite passed **3,523 checks, zero failures** after explicitly accounting for the three authorized metadata replacements. Documentation/version consistency and audit Python syntax passed; checks 1-320 and original fixture/report evidence are preserved. No gameplay or asset content changed. [Metadata, README changes, complete file inventory and limits](version-maintenance.md). Machine-readable results: `artifacts/v072_version_maintenance.json`. Developer acceptance remains pending.
+
+## Historical v0.6.1 testing-grounds audit
+
+2026-11-11. **Unreleased, pending developer acceptance.** Audit baseline was clean `1d97794` (v0.6.0). Earlier validation sections below remain unchanged. Metadata at that audit was `0.6.1-dev` / Windows `0.6.1.0`. Full architecture, reference evidence, comparison limitations and commands are in [Testing Grounds](testing-grounds.md).
 
 ## Additional kart assets: Alleycat and Sovereign - 2026-11-29
 
@@ -10,9 +24,9 @@ Alleycat is **4,348 triangles / three materials**; Sovereign **6,264 / four**, b
 
 Kat/Baron now reference actual assets through data; their logical identities are unchanged. No new character production (deferred to v0.8), release/version advance or Git/GitHub mutations. Manual criteria 313-320 remain pending: prototype clipping/hand separation, final art/lighting, exports and mixed-grid performance are not certified by isolated tests. The existing Windows certificate-store warning remains unrelated.
 
-## v0.7.1 character selection and AI roster - 2026-11-28
+## v0.7.2 character selection and AI roster - 2026-11-28
 
-**0.7.1-dev, Unreleased, pending developer acceptance.** [Schema, files, UI captures, persistence, event API and limitations](racer-selection.md).
+**Classified as v0.7.2, Unreleased, pending developer acceptance.** The original run used the earlier `0.7.1-dev` label; its measurements and artifacts are preserved. [Schema, files, UI captures, persistence, event API and limitations](racer-selection.md).
 
 Full suite: **3,165 checks, zero failures**, including **592 selection/identity checks**; final focused run 592/0. Actual keyboard/controller/mouse navigation, eight-card bounds at three resolutions, confirm/cancel, application/settings reloads, malformed IDs, every player's opponent counts, unique assignments, correct profiles/palettes, snapshot copies, restart, pause/resume and event reuse across all four circuits pass. Old menu/palette assertions are updated for the authorized feature; historical frozen JSONs remain intact with a separate twelve-file scope override. Other 103 runtime/asset files remain hash-protected.
 

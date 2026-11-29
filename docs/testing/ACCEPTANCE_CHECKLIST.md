@@ -461,7 +461,7 @@ Retain checks 1-282. Rivet's prototype appearance is accepted for integration, n
 - [ ] **290. Performance.** Profile a full grid on the target PC across all circuits and exported builds. Record the measured reference-sample cost (~15% FPS reduction); no blanket no-regression claim or all-device 60 FPS guarantee.
 - [ ] **291. Device/integration acceptance.** Test actual controller input, prolonged racing and exported-device visual stability; record remaining clipping/animation issues and explicitly accept this integration separately from final artwork.
 
-## v0.7 Phase 3 kart collection - manual art/fit acceptance pending
+## v0.7.1 Character Selection & AI Roster System - six-kart production (Phase 3) - manual art/fit acceptance pending
 
 Retain checks 1-291; the production racing lineup is not changed by this asset-only phase.
 
@@ -474,7 +474,7 @@ Retain checks 1-291; the production racing lineup is not changed by this asset-o
 - [ ] **298. Materials and performance readiness.** Inspect canonical palettes, glass sorting and emissive surfaces under varied lighting/exported builds. Review geometry/material counts and shared wheel meshes; profile a future mixed racing grid before adopting the new assets.
 - [ ] **299. Scope and acceptance.** Verify current production visuals/physics/AI/items/camera/music/circuits remain intact. Record art/fit acceptance and remaining compromises separately; do not automatically replace the lineup or declare a release.
 
-## v0.7.1 character selection and AI identity - manual acceptance pending
+## v0.7.2 Character selection and AI identity implementation - manual acceptance pending
 
 Retain checks 1-299 and their history. Automated results do not mark this patch released.
 
@@ -494,7 +494,7 @@ Retain checks 1-299 and their history. Automated results do not mark this patch 
 
 ## Additional karts: Alleycat and Sovereign - manual art/fit acceptance pending
 
-Preserve checks 1-312. The historical v0.7.1 temporary-kart criteria record the previous delivery; these new checks cover their replacement with actual assets.
+Preserve checks 1-312. The historical v0.7.2 temporary-kart criteria record the previous delivery; these new checks cover their replacement with actual assets.
 
 - [ ] **313. Source/export availability.** Open both editable Blend masters, GLBs, wrappers and preview profiles. Inspect named components/guides and ensure manual re-export preserves the standard attachment contract.
 - [ ] **314. Eight-kart comparison.** F6 the collection, use 0/all and 1-8/individual, all four views, driver toggle and marker display. Confirm consistent scale/lighting with the original six unchanged karts.
@@ -546,3 +546,28 @@ Preserve checks 1-312. The historical v0.7.1 temporary-kart criteria record the 
 Automation is documented separately in [validation](../validation.md). A checkbox is a human verification result, not a unit-test result. Codex must never stage, commit, push, tag, publish a release or perform GitHub actions.
 
 Phase 2 integration acceptance remains pending; prototype art acceptance alone does not mark a release.
+
+## v0.7.3 — Race Interface - manual acceptance pending
+
+Preserve checks 1-320 and their recorded history. Automated checks do not imply developer acceptance or release.
+
+- [ ] **321. Default corner HUD.** Enter Quick Race and Time Trial: square inventory top left, official timer/laps top right, position bottom left and minimap bottom right; the centre is clear and testing/debug information starts hidden.
+- [ ] **322. Positions.** Verify live authoritative positions, the larger numeric component/smaller ordinal suffix and exact supplied 1st-8th palette with readable outlines. Eight display values must not increase the six-AI limit.
+- [ ] **323. Timer.** Verify mm:ss.XXX padding, stable digit positions, zero during countdown, pause/resume, official finish freeze and new-race/restart reset.
+- [ ] **324. Laps.** Verify validated local progression for one and multiple configured laps, including final-lap accent; no HUD-created progress.
+- [ ] **325. Inventory artwork.** Inspect a neutral empty square and all four actual item icons at an identical size. Consumption/loss clears the icon; Time Trial cannot acquire competitive items.
+- [ ] **326. Predetermined roulette.** Collect a real box; inspect rapid cycling, deceleration, approximately two-second reveal and short flash ending on exactly the granted item without rerolls or duplicate grants.
+- [ ] **327. Use gate.** Attempts during roulette cannot consume/spawn an item, including direct activation paths. A held button cannot fire automatically at reveal completion; a fresh valid press uses the original item system.
+- [ ] **328. Roulette pause.** Pause in each animation phase, wait and resume; reveal timing and reward remain unchanged while paused.
+- [ ] **329. Roulette cleanup.** Test second boxes while rolling/held, losing an item, recovery, restart, leaving the race and finishing mid-roll. No obsolete animation grants an item or contaminates the next race.
+- [ ] **330. Route outlines.** Verify actual proportions and positions on all four playable circuits, City Square branches and Circuit 8 upper-road clearance band. Exact top-down overlaps retain their documented height ambiguity.
+- [ ] **331. Racer markers.** Check all roster colours, especially black/dark blue/dark green, thin AI outlines and the player's stronger outline/approximately 1.67x radius, drawn above opponents. Recovery updates world positions immediately.
+- [ ] **332. Independent overlays.** F2 toggles testing telemetry and F3 independently retains existing checkpoint/AI/presentation diagnostics. Test all four combinations and F4/F6/F7/F8; neither key affects driving.
+- [ ] **333. Six main-menu actions.** Inspect the original logo and left-aligned Quick Race, Time Trial, Choose Racer, Settings, Credits and Exit Game; verify every original destination with mouse, keyboard and controller.
+- [ ] **334. Showcase mapping.** Verify Vandal, Stardust, Grand Prix, Deep Sea, Spark and Wildfire in that menu order. Only one driver-free kart renders in one shared viewport, transitions smoothly and never changes saved player identity.
+- [ ] **335. Exact version identity.** Main menu displays v0.7.3 — Race Interface from authoritative project settings. Development/export metadata and the four agreed historical titles match VERSIONING.md and CHANGELOG.md; no release is implied.
+- [ ] **336. Responsive layout.** Review windowed/fullscreen, 960x540, 1024x768, 1080p and UI scales 0.85-1.25. No clipping, corner overlaps, blocked focus or panel collisions; debug content remains scrollable.
+- [ ] **337. Music continuity.** Menu focus/showcase changes do not restart menu music. Preserve race/final-lap/pause/resume/restart/results behaviour and existing volume settings.
+- [ ] **338. Gameplay regression.** Verify races, all six AI, roster assignments, checkpoints/results, drifting, items and collisions. Reuse event lineups across circuits through the existing API; no playable Grand Prix mode is claimed.
+- [ ] **339. Device performance.** Profile a full active grid on each circuit at 1080p on the target PC, including exported builds, and compare player/testing/debug layers. Confirm no significant HUD/minimap cost; native development samples are not a universal 60 FPS guarantee.
+- [ ] **340. Developer acceptance.** Review final framing, typography, roulette rhythm, input-device behaviour and all previous regressions; record explicit acceptance and outstanding limitations before release.

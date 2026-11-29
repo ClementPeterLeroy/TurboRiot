@@ -1,0 +1,997 @@
+{
+  "version": "0.7.2-dev",
+  "windows_version": "0.7.2.0",
+  "release_status": "Unreleased, pending developer acceptance",
+  "headless_import": "passed",
+  "godot_suite": {
+    "checks": 3523,
+    "failures": 0
+  },
+  "audit_python_syntax": "passed",
+  "consistency": {
+    "checks": 244,
+    "failures": 0,
+    "results": [
+      {
+        "pass": true,
+        "label": "Runtime development version"
+      },
+      {
+        "pass": true,
+        "label": "Windows file_version"
+      },
+      {
+        "pass": true,
+        "label": "Windows product_version"
+      },
+      {
+        "pass": true,
+        "label": "HUD version"
+      },
+      {
+        "pass": true,
+        "label": "Menu version derived from project"
+      },
+      {
+        "pass": true,
+        "label": "Exactly three metadata exceptions"
+      },
+      {
+        "pass": true,
+        "label": "Approved hash project.godot"
+      },
+      {
+        "pass": true,
+        "label": "Approved hash export_presets.cfg"
+      },
+      {
+        "pass": true,
+        "label": "Approved hash scenes/hud.tscn"
+      },
+      {
+        "pass": true,
+        "label": "Current version README.md"
+      },
+      {
+        "pass": true,
+        "label": "Current version ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current version VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current version docs/roadmap.md"
+      },
+      {
+        "pass": true,
+        "label": "Current version docs/racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current version docs/additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current version docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Development history v0.7.0"
+      },
+      {
+        "pass": true,
+        "label": "Development history v0.7.1"
+      },
+      {
+        "pass": true,
+        "label": "Development history v0.7.2"
+      },
+      {
+        "pass": true,
+        "label": "All 320 acceptance checks preserved"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/yoshi-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/controls.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/blender-circuit-workflow.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/controls.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/music.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/track-reference.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/v0.3.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/acceptance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Link README.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/v0.4.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/v0.5.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Link VERSIONING.md -> docs/circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/version-maintenance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/roster-integration.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/music.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/yoshi-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/blender-road-export.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Link CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link ROADMAP.md -> docs/racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Link ROADMAP.md -> docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Link ROADMAP.md -> docs/figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Link ROADMAP.md -> docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Link ROADMAP.md -> docs/testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Link ROADMAP.md -> docs/acceptance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link ROADMAP.md -> AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Link ROADMAP.md -> docs/additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/roadmap.md -> city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/roadmap.md -> ../ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/roadmap.md -> figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/roadmap.md -> figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/roadmap.md -> testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/roadmap.md -> playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/roadmap.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/roadmap.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_racer_selection_1080.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_racer_selection_540.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_gameplay.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_seven_racers.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_selection_tests.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_capture_lineup.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_music_playback.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_locality_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/racer-selection.md -> ../artifacts/v071_roof_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/eight_kart_all.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/eight_kart_alleycat_empty.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/eight_kart_alleycat_seated.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/eight_kart_sovereign_empty.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/eight_kart_sovereign_seated.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/additional_karts_metrics.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/eight_kart_validation.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/additional_karts_validation.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/additional-karts.md -> ../artifacts/eight_kart_clearance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/kart-collection.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/kart-collection.md -> ../artifacts/kart_collection_all.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/kart-collection.md -> asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/kart-collection.md -> ../artifacts/kart_collection_metrics.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/kart-collection.md -> ../artifacts/kart_collection_validation.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/kart-collection.md -> ../artifacts/kart_collection_clearance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> version-maintenance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/kart_collection_metrics.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/kart_collection_validation.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/kart_collection_clearance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/kart_collection_all.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> roster-integration.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/roster_integration_perf_before_matched.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/roster_integration_perf_after_batched.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/roster_integration_after_batched.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> music.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_roof_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_driving.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_structure_physics.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_ai_race_2_7_1_all_ai_baseline.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_before_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_transitions_after_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_architecture_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_architecture_clearance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_architecture_entry_1105.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_architecture_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_architecture_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_architecture_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_architecture_before_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_architecture_after_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_structure_physics.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_structural_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_structural_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_structural_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_structural_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_structural_before_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_structural_after_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_player_launch_0.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_player_launch_1.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_feedback_contact.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_feedback_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_feedback_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_feedback_house_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_stair_times.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_initial_stair_times.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_feedback_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_initial_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_diag_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_initial_stair_times.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_city_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_final_polish_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_final_polish_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/v061_stadium_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> yoshi-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> v0.5.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> v0.4.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/competitors_grid.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/competitors_racing.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/competitors_debug.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/competitors_results.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> ../artifacts/corrective_layout.png"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> v0.3.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> acceptance.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/validation.md -> v0.2.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Link docs/version-maintenance.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Historical reports restored exactly"
+      }
+    ]
+  },
+  "restored_historical_reports": [
+    "artifacts\\v061_city_feedback_contact.json"
+  ],
+  "git_operations": false
+}

@@ -2,11 +2,24 @@
 
 The established MAJOR.MINOR.PATCH convention, development suffix and numeric four-part Windows format are preserved.
 
-## Current: v0.7.1-dev - Character Selection & AI Roster
+## Current: v0.7.3-dev - Race Interface
 
-2026-11-28. Explicitly requested development patch; **Unreleased, pending developer acceptance**. Project/main menu/HUD use 0.7.1-dev; Windows file/product metadata uses 0.7.1.0 with Character Selection & AI Roster (Development) description. This does not mark any earlier v0.6.x/v0.7.0 milestone accepted or released. Commit names are not release evidence. Future release requires developer acceptance; no tag or GitHub release is created.
+2026-11-29. **Unreleased, pending developer acceptance.** Project metadata uses `0.7.3-dev`, with authoritative `application/config/version_title="Race Interface"`. Windows file/product versions are `0.7.3.0`. ProjectVersion derives the player-facing **v0.7.3 — Race Interface** label by removing only the development suffix for presentation; that label does not declare a release. The HUD's testing footer retains an explicit development notice.
 
-Eight identity resources and settings-backed selection are implemented. All eight signature kart models now exist; Alleycat/Sovereign now have real kart assets registered through data; the additional asset patch retains 0.7.1-dev. Event lineup snapshots support reuse across circuits, but no playable Grand Prix sequence/points UI is claimed. Cumulative manual criteria now extend through 312. [Implementation and actual results](docs/racer-selection.md).
+This patch changes race HUD/menu presentation and the human inventory's two-second reveal/use gate. Timing, lap/progress rules, roster assignment, physics, AI and assets are preserved. Cumulative manual criteria extend through 340. [Implementation and validation](docs/race-interface.md).
+
+## Development history and maintenance
+
+The developer-confirmed titles are:
+
+- **v0.7.0 — Menu and Music System Update**
+- **v0.7.1 — Character Selection & AI Roster System**
+- **v0.7.2 — Character selection and AI identity implementation**
+- **v0.7.3 — Race Interface**
+
+These supersede earlier shorthand titles without declaring any release accepted. Original implementation notes and measured artifacts remain preserved. The six-kart production record and later Alleycat/Sovereign additions remain intact. See [CHANGELOG.md](CHANGELOG.md) for actual changes and [AGENTS.md](AGENTS.md) for the ongoing maintenance policy.
+
+After every task, inspect version metadata and review README sections in place. Keep actual additions, fixes and limitations under the current Unreleased changelog heading; preserve previous entries. Use version-first release/proposed commit titles, never conventional prefixes. Report current version, metadata, README/changelog changes, created/modified files, tests, limitations and a proposed version-first title. No automated Git commands or GitHub operations are permitted; the developer manages all version control manually in VS Code.
 
 The following v0.6.1 version fields and audit paragraphs are preserved as **historical snapshots**, superseded for current runtime metadata by the paragraph above.
 

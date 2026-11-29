@@ -68,6 +68,7 @@ func show_home() -> void:
 	_music().play_menu()
 	screen = "home"
 	menu.page("TURBO RIOT", "v%s  /  %s" % [ProjectSettings.get_setting("application/config/version"),RacerRegistry.get_racer(settings.selected_character).display_name])
+	menu.show_home()
 	menu.button("Quick Race", func() -> void: show_configuration(RaceSetup.Mode.QUICK_RACE))
 	menu.button("Time Trial", func() -> void: show_configuration(RaceSetup.Mode.TIME_TRIAL))
 	menu.button("Choose Racer", show_racers)

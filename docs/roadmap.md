@@ -1,5 +1,7 @@
 # Turbo Riot roadmap
 
+Current development patch: **v0.7.3-dev — Race Interface**, Unreleased pending developer acceptance. The canonical roadmap and version history are linked below.
+
 City Square initial construction is now implemented within v0.6.1-dev: two stair streets, fountain, coastal docks, gardens and reusable town architecture. It is the fourth gallery circuit; street-time balancing and traffic reliability remain beta tuning work. [Scope, evidence and limitations](city-square.md). Only Legend Park and Riot Arena remain deferred catalog entries; this supersedes the earlier three-deferred-circuit status below without changing milestone numbering.
 
 The canonical current milestone and full agreed plan are maintained in [ROADMAP.md](../ROADMAP.md). Keep scope changes there to avoid conflicting copies. Circuit 8's [stadium/bridge environment](figure8-stadium.md) has developer approval of its reconstruction/artistic direction. The [final logo/two-pad pass](figure8-final-polish.md) is implemented, pending acceptance; earlier assembly and road study remain archived. No release acceptance is inferred.

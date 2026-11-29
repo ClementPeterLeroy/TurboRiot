@@ -1,6 +1,6 @@
 # Controls
 
-Applies to **v0.6.1-dev - Circuit Selection & First Testing Grounds**, Unreleased and pending developer acceptance. F5 launches the application menu; direct F6 on the raw race scene retains legacy shortcuts for authoring/tests.
+Applies to **v0.7.3-dev - Race Interface**, Unreleased and pending developer acceptance. F5 launches the application menu; direct F6 on the raw race scene retains legacy shortcuts for authoring/tests.
 
 Quick Race / Time Trial → configuration → Choose Circuit → select a card → Start Race. Mouse click, arrow keys/Enter or D-pad/A select cards; Esc/B or Back returns to configuration with settings/selection preserved. Restart keeps the chosen circuit. The HUD minimap uses the selected circuit's geometry. See [Testing Grounds](testing-grounds.md).
 
@@ -14,7 +14,8 @@ Quick Race / Time Trial → configuration → Choose Circuit → select a card �
 | Start race from READY | Enter / Space | A / bottom face button |
 | Recover at latest valid checkpoint | R | Y / top face button |
 | Restart entire race | F5 (in game window) | X / left face button |
-| Toggle debug HUD and AI line/targets | F3 | Back / Select |
+| Toggle testing telemetry over the player HUD | F2 | Keyboard F2 |
+| Toggle debug HUD and AI line/targets independently | F3 | Back / Select |
 | Cycle AI telemetry selection | F8 | — |
 | Pause / resume in gameplay | Esc | Start |
 | Menu confirm / back | Enter or Space / Esc | A / B |
@@ -30,7 +31,7 @@ R clears velocity, restores the latest validated checkpoint's safe location/orie
 
 F5/Pad X **restarts the whole field**: all grid poses, empty results, zero clocks, checkpoint/AI state reset and a fresh countdown. It works during countdown, racing and results. In the editor F5 runs the project; the restart binding applies to the focused game window. Enter/Pad A starts only from READY. Results buttons can be clicked with the mouse or reached by keyboard/controller focus. The application provides Restart Race and Main Menu.
 
-F3 shows checkpoint planes plus floor contact, coordinates, FPS, normalized inputs and expected checkpoint in a separate debug panel. Speed uses actual horizontal velocity in km/h; direction is FORWARD, REVERSE or STOPPED based on longitudinal movement. Esc/Pad Start pauses in the application; direct raw-scene fixtures retain their earlier exit action. No timings or records are saved between runs.
+F2 (`testing_hud`) toggles the testing layer over the always-visible player HUD, including speed, estimated acceleration, inputs, handling and checkpoint information. F3 (`debug_hud`, also Pad Back) independently toggles the existing debug layer. Both overlays start disabled. F3 shows checkpoint planes plus floor contact, coordinates, FPS, normalized inputs and expected checkpoint in a separate debug panel. Speed uses actual horizontal velocity in km/h; direction is FORWARD, REVERSE or STOPPED based on longitudinal movement. Esc/Pad Start pauses in the application; direct raw-scene fixtures retain their earlier exit action. No timings or records are saved between runs.
 
 Drift requires ground contact, forward speed at least 8.5 m/s and steering magnitude at least 0.3 by default. Keep holding Shift/LB and countersteer freely. Charge accumulates only with sufficient steering and actual lateral slip (at least 0.65 m/s); holding the button on a straight does not earn a turbo. Levels arrive at 1.0/2.0/3.5 seconds of valid activity. Release while that activity remains valid to boost. Air, low speed, severe wall impact, recovery and restart cancel charge. Blue/gold/purple smoke and the charge gauge indicate tiers.
 
@@ -50,9 +51,9 @@ RaceManager in `main.tscn` configures opponents, difficulty and race limits befo
 
 Drive through a floating question-mark box while your single inventory slot is empty. Full inventory leaves the box available. Press Space / Pad B once to use; release before another use. Space starts only from READY and does not auto-use an item held through countdown. Mushroom boosts for 1.8 seconds and ignores sand/grass acceleration, speed and grip penalties without changing the displayed terrain. Red shells seek an eligible opponent ahead with bounded turning and otherwise fly straight; green shells fly straight and ricochet up to four times. Shell hits cause a physical 360° / 1.35-second spin. Bananas drop behind, settle and cause a 540° / 1.65-second spin. Shell owner grace is 0.6 seconds; banana grace is 1 second. Owners can subsequently hit their own returning items. 5E is excluded.
 
-Boxes respawn after 5 seconds. Boosts never add their multipliers; pads/mushrooms retain the stronger cap and longer timer under the default policy, while weaker mini-turbos are ignored. Mushroom immunity has its own timer and fades back to normal terrain behavior; pads/mini-turbos retain normal terrain penalties. Mushroom and pad activations produce radial edge speed lines with a brief burst and smooth fade.
+A local pickup reveals its already-owned reward through approximately two seconds of icon roulette before use is allowed. Pause freezes the reveal; release and press again after it ends if the use button was held. AI timing is unchanged. Boxes respawn after 5 seconds. Boosts never add their multipliers; pads/mushrooms retain the stronger cap and longer timer under the default policy, while weaker mini-turbos are ignored. Mushroom immunity has its own timer and fades back to normal terrain behavior; pads/mini-turbos retain normal terrain penalties. Mushroom and pad activations produce radial edge speed lines with a brief burst and smooth fade.
 
-During a spin, forward momentum falls significantly and steering/acceleration are temporarily impaired, then return over 0.35 seconds. The body really rotates, and banana can leave you facing backward. The HUD shows SPIN-OUT / RECOVERING CONTROL. Overlapping hits cannot extend an active reaction; a short post-recovery guard remains. R clears held item and temporary effects; F5/Return to Ready clears every inventory, projectile, trap, effect and box timer. Full procedures: [Power-Up Mayhem](power-up-mayhem.md) and [balancing correction](power-up-balancing.md).
+During a spin, forward momentum falls significantly and steering/acceleration are temporarily impaired, then return over 0.35 seconds. The body really rotates through a full turn; banana no longer leaves the kart facing backwards. The Testing HUD shows SPIN-OUT / RECOVERING CONTROL. Overlapping hits cannot extend an active reaction; a short post-recovery guard remains. R clears held item and temporary effects; F5/Return to Ready clears every inventory, projectile, trap, effect and box timer. Full procedures: [Power-Up Mayhem](power-up-mayhem.md) and [balancing correction](power-up-balancing.md).
 
 ## Application menus, pause and settings
 

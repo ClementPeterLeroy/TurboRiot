@@ -1,0 +1,43 @@
+{
+	"cpu": "AMD Ryzen 7 6800H with Radeon Graphics",
+	"fixed_fps": false,
+	"limitation": "Sequential native samples; active seven-racer races are not a matched-lap benchmark or a frame-rate guarantee.",
+	"renderer": "NVIDIA GeForce RTX 3070 Ti Laptop GPU",
+	"resolution": [
+		1920,
+		1080
+	],
+	"samples": {
+		"home_one_showcase": {
+			"frames": 120,
+			"mean_fps": 491.73677330525,
+			"mean_ms": 2.03360833333333,
+			"p95_ms": 2.954
+		},
+		"home_preview_hidden": {
+			"frames": 120,
+			"mean_fps": 623.642278788887,
+			"mean_ms": 1.60348333333333,
+			"p95_ms": 2.357
+		},
+		"seven_racers_player_hud": {
+			"frames": 120,
+			"mean_fps": 171.127387227052,
+			"mean_ms": 5.8436,
+			"p95_ms": 8.537
+		},
+		"seven_racers_testing_and_debug": {
+			"frames": 120,
+			"mean_fps": 138.278638370248,
+			"mean_ms": 7.231775,
+			"p95_ms": 9.791
+		},
+		"seven_racers_testing_hud": {
+			"frames": 120,
+			"mean_fps": 150.921754616319,
+			"mean_ms": 6.62595,
+			"p95_ms": 9.239
+		}
+	},
+	"vsync": false
+}

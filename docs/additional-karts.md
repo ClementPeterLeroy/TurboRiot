@@ -1,6 +1,6 @@
 # Additional kart production: Alleycat and Sovereign
 
-2026-11-29. **Kart assets only; Unreleased pending developer art/fit acceptance.** Runtime remains 0.7.1-dev. Kat and The Baron are existing logical identities: this work supplies their missing vehicles, not character models. Character modelling is explicitly deferred to v0.8. No new skeletons, animations, handling stats, AI logic, selection/menu logic, music or circuit geometry.
+2026-11-29. **Kart assets only; Unreleased pending developer art/fit acceptance.** Runtime at that asset delivery was 0.7.2-dev; current metadata is recorded in [VERSIONING.md](../VERSIONING.md). Kat and The Baron are existing logical identities: this work supplies their missing vehicles, not character models. Character modelling is explicitly deferred to v0.8. No new skeletons, animations, handling stats, AI logic, selection/menu logic, music or circuit geometry.
 
 ## Sources, exports and registration
 

@@ -16,7 +16,8 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 config/name="Turbo Riot"
 config/description="An original low-poly arcade kart prototype."
-config/version="0.7.1-dev"
+config/version="0.7.3-dev"
+config/version_title="Race Interface"
 run/main_scene="res://scenes/app.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 

@@ -4,8 +4,8 @@ func frames(s: SceneTree,count := 4) -> void:
 func run(s: SceneTree) -> void:
  var checks_before: int=s.checks;var failures_before: int=s.failures
  var fixture: Dictionary=JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/v071_scope.json'))
- for path in fixture.approved_code_hashes:s.check(FileAccess.get_sha256('res://'+path)==fixture.approved_code_hashes[path],'Reviewed selection scope '+path)
- for path in fixture.unchanged_runtime:s.check(FileAccess.get_sha256('res://'+path)==fixture.unchanged_runtime[path],'Selection preserves existing physics/AI/items/audio/circuit/asset '+path)
+ for path in fixture.approved_code_hashes:s.check(FileAccess.get_sha256('res://'+path)==preload('res://tests/selection_scope.gd').expected_hash(path,fixture.approved_code_hashes[path]),'Reviewed selection scope '+path)
+ for path in fixture.unchanged_runtime:s.check(FileAccess.get_sha256('res://'+path)==preload('res://tests/selection_scope.gd').expected_hash(path,fixture.unchanged_runtime[path]),'Selection preserves existing physics/AI/items/audio/circuit/asset '+path)
  var entries := RacerRegistry.entries();s.check(entries.size()==8,'Eight authoritative characters')
  var unique := {};var karts := {}
  for entry in entries:

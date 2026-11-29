@@ -14,6 +14,7 @@ func run(s: SceneTree) -> void:
 	race.session.advance(3)
 	var world := main.get_node("Items") as ItemSystem
 	var a := race.kart
+	a.get_node("Inventory").reveal_duration = 0.0 # Exercise existing item mechanics without presentation delay.
 	var b := race.competitors[1].kart
 	for body in [a, b]:
 		body.get_node("Recovery").set_physics_process(false)

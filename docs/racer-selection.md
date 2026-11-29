@@ -1,8 +1,10 @@
-# v0.7.1: character selection and AI roster
+# v0.7.2 — Character selection and AI identity implementation
 
-**Asset update, 2026-11-29:** [Alleycat and Sovereign are now produced](additional-karts.md) and referenced by the existing Kat/Baron data entries. The temporary kart remains only a safety fallback. The initial v0.7.1 results/Grand Prix limitations below retain their historical context; selection/AI code was not changed for this asset update.
+**Asset update, 2026-11-29:** [Alleycat and Sovereign are now produced](additional-karts.md) and referenced by the existing Kat/Baron data entries. The temporary kart remains only a safety fallback. The initial v0.7.2 results/Grand Prix limitations below retain their historical context; selection/AI code was not changed for this asset update.
 
-2026-11-28. **0.7.1-dev, Unreleased, pending developer acceptance.** Windows numeric resource version is 0.7.1.0. Earlier milestone/acceptance history is preserved; this does not declare v0.6.x/v0.7.0 released. No staging, commits, pushes, tags, branches, releases or GitHub actions.
+Implementation date: 2026-11-28; development classification corrected on 2026-11-29. **0.7.2-dev, Unreleased, pending developer acceptance.** At that delivery Windows numeric resource version was 0.7.2.0; current runtime/UI metadata is maintained in [VERSIONING.md](../VERSIONING.md). Earlier milestone/acceptance history is preserved; this does not declare v0.6.x/v0.7.0 released. No staging, commits, pushes, tags, branches, releases or GitHub actions.
+
+The initial selection measurements and captures were recorded under the earlier `0.7.1-dev` label. Their artifacts and counts are preserved; the developer has classified that work as v0.7.2. Current metadata is corrected without claiming a release.
 
 ## Player flow
 
@@ -27,7 +29,7 @@ Cached PNGs are rendered from the actual kart scenes, not invented character por
 | kat | Kat | alleycat | Alleycat | #F28ACB | Actual signature asset |
 | baron | The Baron | sovereign | Sovereign | #25252A | Actual signature asset |
 
-**Alleycat and Sovereign now have actual kart assets**, registered by the later [additional-kart update](additional-karts.md). Their intended IDs remain alleycat/sovereign; Kat/Baron references now resolve the real wrapper scenes instead of null. The common temporary kart is retained only as a safety fallback for unavailable assets. All eight characters still use the accepted Rivet prototype, independently animated/tinted; no new character artwork was produced. Initial v0.7.1 fallback reports remain historical evidence.
+**Alleycat and Sovereign now have actual kart assets**, registered by the later [additional-kart update](additional-karts.md). Their intended IDs remain alleycat/sovereign; Kat/Baron references now resolve the real wrapper scenes instead of null. The common temporary kart is retained only as a safety fallback for unavailable assets. All eight characters still use the accepted Rivet prototype, independently animated/tinted; no new character artwork was produced. Initial v0.7.2 fallback reports remain historical evidence.
 
 Each RacerDefinition has stable `id`, `display_name`, `kart_id`, `kart_name`, `primary_colour`, optional character/kart RosterAsset references, optional portrait and description. Scene references come through RosterAsset wrappers. Missing character scenes use the configured prototype; missing kart scenes use the configured temporary visual. Production character/kart combinations are fixed by these resources, with no independent kart selector or per-character gameplay stats.
 

@@ -120,7 +120,7 @@ func _application(s: SceneTree) -> void:
 		click.position = quick.get_global_rect().get_center()
 		click.button_index = MOUSE_BUTTON_LEFT
 		click.pressed = pressed
-		s.root.push_input(click)
+		s.root.push_input(click, true) # get_global_rect() is in logical viewport coordinates.
 	await _frames(s)
 	s.check(app.screen == "config", "Mouse click reaches Quick Race through actual GUI routing")
 	app.show_home()
@@ -197,6 +197,7 @@ func _application(s: SceneTree) -> void:
 	var items := app.game.get_node("Items") as ItemSystem
 	var inventory := kart.get_node("Inventory") as KartInventory
 	inventory.pickup(ItemCatalog.ITEMS[0])
+	inventory.request(false, 2.01) # Existing pause/input regression starts after the new reveal.
 	Input.action_press("use_item")
 	app.pause_session()
 	app.resume_session()
@@ -209,6 +210,7 @@ func _application(s: SceneTree) -> void:
 	Input.action_release("use_item")
 	s.check(inventory.held == null and kart.boost.mushroom_remaining > 0, "Item input re-arms normally after release")
 	inventory.pickup(ItemCatalog.ITEMS[2])
+	inventory.request(false, 2.01)
 	items.activate(kart, inventory)
 	kart.receive_item_hit(Vector3.RIGHT, 1.35, 0.55, 0.24, 0.55, 360)
 	items.rows[0].boxes[0].try_collect(kart)

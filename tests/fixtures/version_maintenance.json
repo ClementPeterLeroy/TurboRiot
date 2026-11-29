@@ -1,0 +1,13 @@
+{
+  "reason": "Developer-authorized v0.7.2 metadata correction; no gameplay changes",
+  "previous_code_hashes": {
+    "project.godot": "01e65f60b0f091b2669be12fb8a1e2e7aeb12e706ff9c039385ab66fb0bc5e0f",
+    "export_presets.cfg": "17a10b8a3e1cae5fae4f7a819f08f5e7e1053629615f3cc3cb0ab8ac565d9134",
+    "scenes/hud.tscn": "a29c2b2655dbb342d6cf14c6c2018951e67a603cc9a8a082822c91dd12b88ff1"
+  },
+  "approved_code_hashes": {
+    "project.godot": "c9a3151a0bb3b3a7010802d8222e72e2a4ee1e937ea4b59169a78b4d3fb13edd",
+    "export_presets.cfg": "4f933aa925050006c7931264624247f77132491079f74476224f8f8da1e2dcb1",
+    "scenes/hud.tscn": "2de025603eaebdb9dca91d8b503dfbf22678e99434fe8535e2765196f632650d"
+  }
+}

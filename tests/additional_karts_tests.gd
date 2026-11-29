@@ -2,7 +2,9 @@ extends RefCounted
 func run(s: SceneTree) -> void:
  var initial: int=s.checks;var failed: int=s.failures
  var fixture: Dictionary=JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/additional_karts_scope.json'))
- for path in fixture.unchanged_runtime:s.check(FileAccess.get_sha256('res://'+path)==fixture.unchanged_runtime[path],'Kart-only patch preserves '+path)
+ var metadata: Dictionary=JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/version_maintenance.json')).approved_code_hashes
+ metadata.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/race_interface_scope.json')).approved_code_hashes,true)
+ for path in fixture.unchanged_runtime:s.check(FileAccess.get_sha256('res://'+path)==metadata.get(path,fixture.unchanged_runtime[path]),'Kart-only patch preserves '+path+' (later metadata maintenance allowed)')
  for path in fixture.approved_data_hashes:s.check(FileAccess.get_sha256('res://'+path)==fixture.approved_data_hashes[path],'Reviewed asset registration '+path)
  for pair in [[&'kat',&'alleycat'],[&'baron',&'sovereign']]:
   var entry := RacerRegistry.get_racer(pair[0])

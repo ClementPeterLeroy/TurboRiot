@@ -100,7 +100,7 @@ func _physics_process(delta: float) -> void:
 			_fx.remove_at(index)
 
 func activate(kart: KartController, inventory: KartInventory) -> bool:
-	if not inventory.held or not kart.driving_enabled: return false
+	if not inventory.held or inventory.is_revealing() or not kart.driving_enabled: return false
 	var item := inventory.held
 	if item.identifier == &"5A":
 		if not kart.activate_item_boost(&"mushroom", item.boost_strength, item.boost_duration): return false
