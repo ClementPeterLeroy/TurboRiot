@@ -1,4 +1,4 @@
-# Circuit 8 — editable environment assembly
+# Circuit 8 - editable environment assembly
 
 2026-11-14. Implemented within **v0.6.1-dev**, Unreleased pending developer/artistic acceptance. Version/export metadata is unchanged. This is the first assembled Circuit 8 testing environment, not distribution-ready original circuit content.
 

@@ -1,4 +1,4 @@
-> v0.3.1 — Corrective Patch, following v0.3.0-dev — Arcade Handling (both Unreleased; acceptance pending): this historical procedure remains preserved. Current fence positions/openings and legal runoff checkpoint behavior are specified in [track-reference.md](track-reference.md) and cumulative checks 27–36 in [testing/ACCEPTANCE_CHECKLIST.md](testing/ACCEPTANCE_CHECKLIST.md); older road-only checkpoint and perimeter coordinates below are superseded.
+> v0.3.1 - Corrective Patch, following v0.3.0-dev - Arcade Handling (both Unreleased; acceptance pending): this historical procedure remains preserved. Current fence positions/openings and legal runoff checkpoint behavior are specified in [track-reference.md](track-reference.md) and cumulative checks 27–36 in [testing/ACCEPTANCE_CHECKLIST.md](testing/ACCEPTANCE_CHECKLIST.md); older road-only checkpoint and perimeter coordinates below are superseded.
 
 # Manual acceptance and regression baseline
 
@@ -11,7 +11,7 @@
 - **v0.3.0 barrier/runoff correction:** Pending developer acceptance. The boxes below are intentionally unchecked for the current patch. Previous acceptance does not approve new geometry.
 - For every subsequent patch, rerun V02-01 through V02-10 and all still-applicable later checks. Append a new section with stable IDs, steps and expected outcomes. Keep previous results/history; do not remove deferred checks or substitute automated results for manual ones. Record date, build, tester, devices and outcomes when reviewed. A patch is not released/accepted until the developer approves it.
 
-## v0.2.0 durable baseline — rerun for the current patch
+## v0.2.0 durable baseline - rerun for the current patch
 
 - [ ] **V02-01 Startup/readiness:** Open the configured main scene, run it, confirm READY, correct grid spawn and readable HUD. Kart throttle/steering cannot move it before GO.
 - [ ] **V02-02 Countdown:** Start with Enter/Space or the Start Race button. See 3, 2, 1, GO once. Timing starts at GO. Repeated start input does not spawn/reset overlapping countdowns.
@@ -24,7 +24,7 @@
 - [ ] **V02-09 Restart/results controls:** Restart during countdown, racing and results. Grid position, checkpoints, laps and all clocks reset, with one fresh countdown. Return to Ready and Exit work without hidden race state.
 - [ ] **V02-10 Editor/debug/rebuild:** Confirm the recognizable circuit, road/ground alignment, coloured barriers and readable HUD. Toggle F3 to inspect gates/debug. Reopen/rebuild scenes without duplicate nodes or stale race gates. Record target resolution/hardware and visible issues.
 
-## v0.3.0 correction — new criteria, all pending
+## v0.3.0 correction - new criteria, all pending
 
 - [ ] **V03-R01 Accessible sand:** On the early right-hand straight (roughly 5.5–7.5% of centerline lap length), drive outward across the kerb into the wide sandy apron. Reach the outer blocks, then steer back onto asphalt without R or an invisible kerb-side wall.
 - [ ] **V03-R02 Accessible grass:** At the same straight, cross the inside sand strip into the green infield; repeat on the long left straight (roughly 53–58%). Return to road safely. No off-road grip/speed penalty should be introduced by this patch.

@@ -1,4 +1,4 @@
-# v0.4.0-dev — Racing Competitors
+# v0.4.0-dev - Racing Competitors
 
 **Unreleased, pending developer testing.** Default play is one human plus six AI racers on the existing circuit. v0.3.2 is the developer-reported released baseline; see [the initial audit](v0.4.0-audit.md) for the untagged/stale-metadata discrepancy. No prior history is silently reclassified.
 

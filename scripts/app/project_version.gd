@@ -5,4 +5,4 @@ static func number() -> String:
 	return str(ProjectSettings.get_setting("application/config/version", "")).trim_suffix("-dev")
 
 static func display() -> String:
-	return "v%s — %s" % [number(), ProjectSettings.get_setting("application/config/version_title", "Turbo Riot")]
+	return "v%s - %s" % [number(), ProjectSettings.get_setting("application/config/version_title", "Turbo Riot")]

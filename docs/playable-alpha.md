@@ -1,4 +1,4 @@
-# v0.6.0-dev — Playable Alpha
+# v0.6.0-dev - Playable Alpha
 
 Unreleased, pending developer acceptance. Launch the project with **F5** to open `scenes/app.tscn`. The existing `scenes/main.tscn` remains a standalone race/authoring fixture; its direct-run shortcuts are retained for earlier tests. v0.4/v0.5 are not retrospectively accepted or released.
 

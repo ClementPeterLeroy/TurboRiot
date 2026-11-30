@@ -1,4 +1,4 @@
-# Power-Up Balancing & Feedback — v0.5.0 development correction
+# Power-Up Balancing & Feedback - v0.5.0 development correction
 
 **Unreleased, pending developer acceptance.** This request is implemented within `0.5.0-dev`, not as a new v0.5.1 release. At the start of this correction, local HEAD was `0d69490` (v0.4.0), no tags existed, project/export metadata remained `0.5.0-dev` / `0.5.0.0`, and CHANGELOG explicitly marked v0.5.0 Unreleased. Existing staged work was inspected without changing the index. Earlier changelog entries, milestone numbering and metadata are preserved; ROADMAP requires no scope change.
 

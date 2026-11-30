@@ -2,6 +2,37 @@
 
 Current development version: **0.7.3-dev**, Unreleased pending developer acceptance. The developer-confirmed classification is recorded in [CHANGELOG.md](../CHANGELOG.md); dated measurement artifacts retain their original filenames and contents.
 
+
+## v0.7.4 - Sound of Speed - 2026-11-30
+
+**0.7.4-dev, Windows 0.7.4.0, Unreleased pending developer acceptance.** [Audio architecture, assets, tuning, commands and listening limits](sound-of-speed.md).
+
+- Godot 4.7.2 headless editor import passes. Full fixed-60-FPS suite: **4,455 checks, zero failures**, including **470 audio/preservation checks**. Existing driving, race, AI, item, circuit, vertical/presentation, roster, interface and music regressions remain in the runner. New actual-controller scenarios cover maximum charge/release, hit interruption, recovery and falling; deterministic sparkle samples are **4/7/11/14 over two seconds** at the four tiers.
+- Native real-time kart PCM/transport probe: **59 checks, zero failures**, without fixed FPS. Both original WAV loops cross selected boundaries without stopping. Speed changes retain the engine transport; pause holds decoder positions and resumes the same decoders without replaying entry. Effects gain/mute, brief boost accent, finish/restart/menu cleanup and default mix headroom pass. Sampled Master peak remains below **0.12** for the measured engine/drift/release stages with racing music. This does not prove subjective balance or all combinations of user volume/event overlap.
+- Unchanged real-time music playback probe: **1,932 checks, zero failures**. Menu/general/final PCM, loops, final-lap transition and pause/resume transports pass. Counts vary with rendered polling frames; this is a new run, not a replacement for earlier measurements.
+- Documentation/preservation audit: **734 checks, zero failures**, including version/title consistency, local links, ASCII dash convention, original historical narrative/changelog, 356 cumulative criteria and restored historical reports.
+- Read-only Blender roof and local-transition audits: **114/0 and 115/0**. Source recordings/music and **371 pre-existing runtime/resource files** are hash-preserved. The later scope override authorizes exactly five existing paths: AudioDirector, standalone main wrapper, project configuration, Windows version metadata and static HUD footer. Historical fixtures are unchanged.
+
+Fresh results: `artifacts/v074_kart_audio_tests.json`, `v074_kart_audio_playback.json`, `v074_music_playback.json`, `v074_audio_roof_audit.json`, `v074_audio_locality_audit.json`; fresh versions of regenerated old regression reports are archived under `artifacts/v074_regression/` before restoring the historical originals. Local logs are under ignored `.godot/v074/`. The existing Windows certificate-store warning remains unrelated.
+
+The seven existing WAVs are not generated/replaced. Physics, drift charge, boost tuning, items, AI, identities, circuit geometry and music source are unchanged. Manual checks **341-356** append to unchanged **1-340**. Headphone/speaker listening, perceptual loop seams and balance, physical-driver latency, exported builds and target-PC full-grid acceptance remain pending. No version-control or GitHub operations were performed.
+
+## v0.7.3 document punctuation - 2026-11-30
+
+Normalized project documents and version/proposed-commit titles to ASCII hyphens under the developer's explicit instruction, including historical Markdown. The current commit-message draft contained no U+2014. Public version-label generation and its interface assertion were aligned; gameplay and numeric/development version metadata are unchanged. Focused interface results and the complete file inventory are recorded in `artifacts/v073_punctuation_20261130.json`; older validation records retain their original test dates and results.
+
+## v0.7.3 chronological history reconstruction - 2026-11-30
+
+Documentation-only correction: VERSIONING.md now contains the full chronological development/release account requested by the developer, from v0.1 through all v0.7.x patches. It uses 25 Turbo Riot briefs, the available discussion, 44 pre-existing project documents and original technical entries. Metadata/maintenance rules moved to [versioning-policy.md](versioning-policy.md); [history-sources.md](history-sources.md) inventories the evidence and version-label reconciliation.
+
+**737 checks passed, zero failures:** complete phase/patch coverage, source inventory, document links/anchors, current metadata, preserved technical change records and all 340 acceptance checks, and 288 unchanged runtime/resource hashes. The reconstruction introduces no gameplay or roadmap-priority changes and does not rerun or redate the older Godot/performance results. Detailed checks and file inventory: [history reconstruction report](../artifacts/v073_history_reconstruction_20261130.json). Current metadata remains **0.7.3-dev / 0.7.3.0**, pending developer acceptance.
+
+## v0.7.3 documentation/history audit - 2026-11-30
+
+Documentation-only task: read the supplied history and inspect current source, scene/catalog registration, roster resources and metadata through the filesystem. Reconciled the canonical history and exact version titles, corrected six/eight and sandbox-readiness distinctions, simplified versioning/README/navigation and recorded the developer's Grand Prix-first priority with multiplayer deferred. Current runtime/export identity stays **0.7.3-dev / 0.7.3.0**; release acceptance remains pending.
+
+**598 checks passed, zero failures:** document links/anchors, current metadata and canonical titles, exact retention of original changelog entries, rebased archival prose, all 340 unchanged acceptance checks and 288 unchanged runtime/resource hashes. Detailed results and file inventory: [documentation audit](../artifacts/v073_documentation_audit_20261130.json). **No gameplay, performance or Godot suite was rerun for this documentation-only task.** The 2026-11-29 results below retain their original date and scope; they are not new validation or manual acceptance. See [documentation responsibilities and readiness](README.md) and [the canonical plan](../ROADMAP.md#grand-prix-first).
+
 ## v0.7.3 Race Interface - 2026-11-29
 
 Godot 4.7.2 headless import passed. Focused UI/inventory/minimap/preservation validation: **462 checks, zero failures**; existing application/circuit integration checks: **155/0**. Real-time native Dummy-mixer music validation: **2,140/0**, with race decoder pause/resume, looping and theme transitions preserved. The full cumulative suite passed **3,985/0**, including unchanged physics/racing regressions. Blender architecture/locality audits passed **114/0** and **115/0**; final metadata/documentation preservation checks passed **565/0**. [Architecture, exact menu mapping, screenshots, controls and limitations](race-interface.md).
@@ -90,7 +121,7 @@ During implementation, the focused tests caught clipping dust/collapsed imported
 
 Manual checks **245-254** append to unchanged 1-244. Human visual review, longer sessions, controller hardware and an exported build remain pending. No roadmap/version advance, new decoration, road/gameplay changes or Git/GitHub operations. Final local logs: `.godot/city_architecture_*.log`.
 
-## City Square annotated structural refinements — preceding results
+## City Square annotated structural refinements - preceding results
 
 2026-11-27. [Structural scope, files, source editing and acceptance](city-square-structure.md). All horizontal route points/handles and approved model files are preserved; version remains **0.6.1-dev**, Unreleased. No decoration/release acceptance is inferred.
 
@@ -103,7 +134,7 @@ Manual checks **245-254** append to unchanged 1-244. Human visual review, longer
 
 Current logs are `.godot/city_structural_*.log`. Inspect shoreline/garden corner insets, roof/window/foundation joins, every open grass edge, longer sessions and exported builds manually. New criteria **231–244** append to preserved 1–230. No staging, commits, pushes, tags or GitHub actions; earlier numerical results below remain historical.
 
-## City Square race/camera launch correction — preceding results
+## City Square race/camera launch correction - preceding results
 
 2026-11-27. A local City Square scene save translated the complete `Ground` instance **+67.18084 m on X**, independently of its unchanged centerline, checkpoints and grid. Both application race modes reproduced the failure: spawn rays hit `TownLandCollision` instead of the road, the kart lost floor contact, speed magnitude reached about 143.6 m/s from falling, and the active camera compressed to about **1.32 m** from the kart. Its target binding was valid; this was a geometry/route alignment error rather than a missing camera.
 
@@ -116,7 +147,7 @@ Use **F5 → Quick Race or Time Trial → City Square → Start Race**, then sta
 
 Manual checks **229–230** remain pending. Version is still 0.6.1-dev, Unreleased. The known Windows root-certificate-store warning remains; no Git operations or release acceptance.
 
-## City Square feedback correction — preceding results
+## City Square feedback correction - preceding results
 
 2026-11-27. [Diagnosis, changed files and developer procedures](city-square-feedback.md). House designs are developer-approved; circuit/correction acceptance remains pending. Version stays **0.6.1-dev**, Unreleased. Earlier construction results below retain their original scope.
 
@@ -130,7 +161,7 @@ Manual checks **229–230** remain pending. Version is still 0.6.1-dev, Unreleas
 
 Godot headless editor import passes. Current logs are `.godot/city_feedback_*.log`; known Windows certificate-store warnings persist. Native sector/structural captures show the current assembly. Prior test runs had temporary fixture parse errors, corrected before the passing complete suite; no such errors remain in final logs. Manual criteria **222–228** append to unchanged 1–221, with no release acceptance or Git/GitHub operations.
 
-## City Square initial construction — preceding results
+## City Square initial construction - preceding results
 
 2026-11-27. [Implementation, scene hierarchy, editable sources, sector captures and limitations](city-square.md). Still **0.6.1-dev**, Unreleased pending developer acceptance. The initial two-beta-circuit delivery and historical validation below remain unchanged; City Square is now the fourth gallery circuit.
 
@@ -143,7 +174,7 @@ Godot headless editor import passes. Current logs are `.godot/city_feedback_*.lo
 
 No existing circuit meshes/scenery, driving constants or version metadata changed. Broader gameplay feel, both stair visuals/seams, full building/coast inspection, traffic reliability, route time balance, sustained performance, controller hardware and exported builds remain manual work. Criteria **214–221** append to the unchanged cumulative 1–213 history. No staging, commits, pushes, tags or GitHub operations.
 
-## Circuit selection gallery — preceding results
+## Circuit selection gallery - preceding results
 
 2026-11-26. [Design, metadata, captures and file scope](circuit-gallery.md). Version remains **0.6.1-dev**, Unreleased pending developer acceptance. No gameplay/geometry changes or Git mutations.
 
@@ -154,7 +185,7 @@ No existing circuit meshes/scenery, driving constants or version metadata change
 
 Only three circuits currently have authoritative race integration. Legend Park is a standalone authoring fixture; Riot Arena and Sunhaven Square are deferred catalog entries. They have no invented public previews/launch cards. Physical controller hardware and exported builds remain manual acceptance items **208–213**. Previous texture-import edits remain local; engine validation can refresh their derived metadata. Existing kart/camera/track/model source files are unchanged. Earlier results below retain their historical scope and names.
 
-## Circuit 8 final logo/pad polish — preceding results
+## Circuit 8 final logo/pad polish - preceding results
 
 2026-11-26. The developer approved the existing stadium/environment reconstruction and artistic direction. [Final polish file scope, screenshots and behavior](figure8-final-polish.md). Only the official two-sided gantry artwork and two functional pads are added; version remains **0.6.1-dev**, Unreleased pending final acceptance.
 
@@ -166,7 +197,7 @@ Only three circuits currently have authoritative race integration. Legend Park i
 
 Both logo faces and both pad approaches were inspected using normal chase-camera captures. The logo intentionally occupies 3.84 × 1.638 m inside the much wider existing beam to preserve its ratio. No arch geometry, stadium design, lighting, camera, kart physics, original pad tuning or unrelated gameplay was changed. Manual criteria **203–207**, sustained target-device review and exported builds remain pending. No Git mutations or GitHub actions; all earlier history and owner edits remain preserved.
 
-## Circuit 8 stadium environment — preceding results
+## Circuit 8 stadium environment - preceding results
 
 2026-11-26. [Asset/editing guide, six chase-camera sites and limitations](figure8-stadium.md). The developer authorized the full environment after reviewing the road stage. Bridge/approach infrastructure, curved stands, pit/control architecture, safety/perimeter and material/signage stages are implemented within **0.6.1-dev**, Unreleased pending developer acceptance.
 
@@ -177,7 +208,7 @@ Both logo faces and both pad approaches were inspected using normal chase-camera
 
 Spectators, gantry lights and timing board are decorative/static; glass is opaque, masts add no dynamic lights, the pit apron adds no racing route, and outside terrain remains the original test floor. Thin fences can alias. Read the full visual limitations before acceptance. Manual criteria **193–202** are appended, preserving 1–192. No kart/camera/controller or version metadata changes, no Git mutations; the owner's pre-existing banana edit is retained.
 
-## Circuit 8 reconstruction — Milestone A, preceding results
+## Circuit 8 reconstruction - Milestone A, preceding results
 
 2026-11-26. [Audit, editable sources, screenshots and remaining defects](figure8-road-reconstruction.md). Road reconstruction only; version remains **0.6.1-dev**, Unreleased pending developer acceptance.
 
@@ -189,7 +220,7 @@ Spectators, gantry lights and timing board are decorative/static; glass is opaqu
 
 Raised approaches still float above placeholder ground. Bridge thickness/supports, final barriers, curved stadium/pits, materials and lighting await B–D. Developer driving/artistic review remains pending checks **188–192**. No changes to kart physics/camera or version metadata; no Git mutations. The pre-existing banana resource edit is untouched. Earlier results preserve their original scope and dates.
 
-## Banana spin direction correction — preceding results
+## Banana spin direction correction - preceding results
 
 2026-11-21. The 540° configured banana spin finished half a turn away from its incoming heading, then restored traction toward that reversed heading. Changed only `resources/items/banana.tres` rotation to **360°**. Existing physical rotation/inertia/control recovery code, 1.65-second disruption, 0.5 momentum retention/speed multiplier, 0.2 grip, 0.35-second control recovery and shell tuning remain unchanged. Legitimate steering still applies normally; there is no heading teleport, route alignment or duplicated movement branch.
 
@@ -199,7 +230,7 @@ Raised approaches still float above placeholder ground. Bridge thickness/support
 
 Manual feel/steering/camera review remains pending checks **185–187**. Prior 540° development/changelog/test history is preserved. No version increment, staging, commits, pushes, tags, releases or GitHub actions.
 
-## Yoshi coastal environment — preceding results
+## Yoshi coastal environment - preceding results
 
 2026-11-21. [Assets, artist workflow and screenshots](yoshi-environment.md).
 
@@ -211,7 +242,7 @@ Manual feel/steering/camera review remains pending checks **185–187**. Prior 5
 
 Logs are local under `.godot/yoshi_*`. No version/export metadata or Git mutations. Developer checks 177–184 remain pending, including real input/camera feel, artistic review, all difficulties, exported builds and prolonged play.
 
-## Circuit 8 environment assembly — preceding results
+## Circuit 8 environment assembly - preceding results
 
 2026-11-14. [Full audit, assets, editing instructions, screenshots and measurement limits](figure8-environment.md).
 
@@ -224,7 +255,7 @@ Logs are local under `.godot/yoshi_*`. No version/export metadata or Git mutatio
 
 Developer/artistic checks 167–176 remain pending, including real controls, edge-case camera views, all AI difficulties, exported builds and prolonged performance. No version/roadmap milestone changes, staging, commits, pushes, tags, releases or GitHub actions.
 
-## Bikini Bottom test_v2 recovery wiring — preceding results
+## Bikini Bottom test_v2 recovery wiring - preceding results
 
 2026-11-13. `Bikini_bottom_test_v2.tscn` was a separate scene without the original sandbox's recovery script/bindings. It therefore used (178,158) m horizontal half-extents and the −8 m fall threshold. Running the shared physical recovery regressions against both scenes before the fix produced **28 checks, four failures**, all in v2: insufficient fall clearance, road outside the envelope and false recovery during both low/outer-road contact scenarios.
 
@@ -234,7 +265,7 @@ The v2 root now uses the existing `imported_test_recovery.gd`, bound to `bikini_
 - Godot 4.7.2 headless editor import and a 180-frame direct v2 runtime both exit 0. Local logs: `.godot/bikini_v2_before.log` (expected failures), `.godot/bikini_v2_import.log`, `.godot/bikini_v2_tests.log`, `.godot/bikini_v2_runtime.log`.
 - Stop the running game, open `scenes/tracks/Bikini_bottom_test_v2.tscn` and launch with F6. Manual full-lap checks 165–166 remain pending; no race integration or performance acceptance is implied. Future sandbox copies must retain the root script and bind their own road/kart. Version unchanged; no Git mutations.
 
-## Bikini Bottom sandbox recovery correction — preceding results
+## Bikini Bottom sandbox recovery correction - preceding results
 
 2026-11-12. The imported test road exceeded the shared KartRecovery defaults in both depth and horizontal extent. A script attached only to `scenes/tracks/Bikini_bottom_test.tscn` now calculates the world-space road AABB at startup and configures that kart's existing Recovery component. For the current GLB/transform: X/Z half-extents **236.544 / 151.069 m**, fall threshold **−22.004 m**. Margins are exported on the test-scene root. The authored spawn remains in place and is verified to have road support. Shared recovery/handling/geometry and other circuit settings are unchanged.
 
@@ -245,7 +276,7 @@ The v2 root now uses the existing `imported_test_recovery.gd`, bound to `bikini_
 
 Stop/relaunch the sandbox with F6 to apply the startup configuration. Bounds recalculate after a reimport and fresh scene start; they do not update continuously while a running model is edited. This correction does not regenerate the sandbox's saved collision snapshot or add race/AI integration. Human full-lap checks 162–164 remain pending; it is not a claim that every possible recovery cause is eliminated. No version increment or Git mutations.
 
-## Circuit racing performance correction — preceding results
+## Circuit racing performance correction - preceding results
 
 See [diagnosis, implementation and benchmark procedure](circuit-performance.md). Flat-road collision now uses exact-top convex sections; elevated/banked roads retain the prior triangle collision. Minimap routes use cached display-resolution paths and independent live marker drawing. No handling, camera, AI difficulty, scenery or version change.
 
@@ -258,7 +289,7 @@ See [diagnosis, implementation and benchmark procedure](circuit-performance.md).
 
 Logs: ignored `.godot/performance_*.log`, `.godot/circuit_performance_final.log`. Manual criteria 157–161 extend retained 1–156. Developer hardware, human driving, exported builds and prolonged-play performance remain pending acceptance. No staging, commits, pushes, tags, releases or GitHub actions performed.
 
-## Figure-8 crossing correction — preceding validation
+## Figure-8 crossing correction - preceding validation
 
 The [collision investigation](figure-8-crossing-fix.md) reproduced a sharp kart-box underside catching a triangle seam and producing a secondary opposing wall normal. The final change is confined to the shared kart collision hull: an upper native box and two native lower spheres, retaining the original combined dimensions. Road/trace/barrier, controller/handling, surface and camera code remain unchanged. Experimental road replacements and beveled/capsule hulls were rejected and removed.
 
@@ -295,7 +326,7 @@ Final reports: `artifacts/v061_figure_final_ai_race_2_7_3_all_ai_items.json`, `a
 
 These are automated/native-render checks, not developer acceptance, physical-controller testing or human handling assessment. Review cumulative checks **1–151**, including source silhouette/width comparisons, Figure-8 bridge/camera clearance, high-speed visual presentation, all AI difficulty profiles and real devices. Curvature fitting, constant widths and crossing elevations are documented approximations. Broad hardware performance, long-duration allocation profiling and exported builds remain unverified. No stage/commit/push/tag/release/GitHub/remote actions were performed.
 
-# v0.6.0-dev — Playable Alpha validation
+# v0.6.0-dev - Playable Alpha validation
 
 2026-11-10. **Unreleased, pending developer acceptance.** Baseline source audit found HEAD `e22a2f2` titled v0.5.1, earlier v0.5.0 commit `a31ff9f`, and runtime metadata still `0.5.0-dev`. Commit labels do not supply acceptance or retroactively rename earlier history. Target identity is `0.6.0-dev` / Windows `0.6.0.0`; latest developer-reported released baseline remains v0.3.2. Earlier validation reports below remain verbatim.
 
@@ -342,7 +373,7 @@ No staging, commits, pushes, tags, releases or remote actions by Codex. Earlier 
 
 ---
 
-# v0.5.0-dev — Power-Up Balancing & Feedback validation
+# v0.5.0-dev - Power-Up Balancing & Feedback validation
 
 2026-11-10. **Unreleased; developer acceptance pending.** Local history at the start of this correction showed HEAD `0d69490` (v0.4.0), no tags, `0.5.0-dev` / Windows `0.5.0.0` metadata and an explicit Unreleased v0.5.0 changelog. This work stays inside that patch; no v0.5.1 release or metadata change is claimed. Earlier reports and release entries below retain their original wording/results.
 
@@ -403,7 +434,7 @@ Do not use fixed FPS for the native render-rate probe. Re-run cumulative checks 
 
 ---
 
-# v0.5.0-dev — Power-Up Mayhem validation (2026-11-10)
+# v0.5.0-dev - Power-Up Mayhem validation (2026-11-10)
 
 **Unreleased, pending developer acceptance.** Current identity: `0.5.0-dev` / numeric Windows `0.5.0.0`. Earlier reports below retain their original versions/results; they are not claims about the new patch.
 
@@ -462,7 +493,7 @@ Remaining manual work: cumulative checks **1–90**, all new **66–90** uncheck
 
 ---
 
-# v0.4.0-dev — Racing Competitors validation (2026-11-10)
+# v0.4.0-dev - Racing Competitors validation (2026-11-10)
 
 **Unreleased, pending developer testing/acceptance.** The developer identifies v0.3.2 as the latest released baseline. [The initial audit](v0.4.0-audit.md) records local commit `96934a4`, absent local tags and the older `0.3.0-dev` metadata found there; earlier history below remains preserved. Current project/HUD identifiers are `0.4.0-dev`, with numeric Windows export fields `0.4.0.0`.
 
@@ -515,7 +546,7 @@ See [architecture, parameters and manual play instructions](racing-competitors.m
 
 # Historical v0.3.x validation record
 
-# v0.3.0 development patch — persistent visual oscillation, second investigation
+# v0.3.0 development patch - persistent visual oscillation, second investigation
 
 **Unreleased; developer acceptance pending.** The developer confirmed the first contact correction did not eliminate the original high-speed visual symptom. The shoulder fix is retained; stable body Y is not visual acceptance. No version advance or roadmap change.
 
@@ -527,11 +558,11 @@ See [architecture, parameters and manual play instructions](racing-competitors.m
 
 Implementation: explicit render interpolation in `project.godot` (version untouched), shared-pose/moving-target follow in ChaseCamera, render-only cosmetic interpolation ownership in KartVisuals, scene-local PresentationDebug and HUD integration. New presentation tests, native capture helper and historical camera fixture accompany documentation updates and pending manual checks **46–49**. The earlier kart-controller/ramp shoulder correction is unchanged by this second investigation.
 
-Use **F3** for telemetry, **F4** for A/B/C/D, **F6** for optional CSV and **F7** for temporary 60/120/uncapped rendering. **A — Normal** is the acceptance mode. Detailed evidence, controls, measurements, fixture limitations and historical attribution are in [presentation-investigation.md](presentation-investigation.md). The exact developer-visible symptom on their hardware remains unaccepted until manually confirmed, even with the improved transform and rendered-pixel evidence. No staging, commits, pushes, tags or GitHub actions.
+Use **F3** for telemetry, **F4** for A/B/C/D, **F6** for optional CSV and **F7** for temporary 60/120/uncapped rendering. **A - Normal** is the acceptance mode. Detailed evidence, controls, measurements, fixture limitations and historical attribution are in [presentation-investigation.md](presentation-investigation.md). The exact developer-visible symptom on their hardware remains unaccepted until manually confirmed, even with the improved transform and rendered-pixel evidence. No staging, commits, pushes, tags or GitHub actions.
 
 ---
 
-# Historical v0.3.0 development patch — vertical-contact validation (2026-11-09)
+# Historical v0.3.0 development patch - vertical-contact validation (2026-11-09)
 
 **Unreleased, manual acceptance pending; project version remains `0.3.0-dev`.** This further correction stays within v0.3.0. The existing v0.3.1 documentation history below is preserved. No roadmap/version advance or Git actions.
 
@@ -547,9 +578,9 @@ The reproduced cause is false takeoff at shoulder joins; straight asphalt was al
 
 ---
 
-# Historical v0.3.1 — Corrective Patch validation (2026-11-09)
+# Historical v0.3.1 - Corrective Patch validation (2026-11-09)
 
-**Unreleased, pending developer acceptance**, following **v0.3.0-dev — Arcade Handling**. The corrective work is now documented as v0.3.1 at the developer’s request; tests below ran with project/HUD identity `0.3.0-dev` and Windows resource version `0.3.0.0`. This documentation relabeling does not rerun tests or change build metadata. Roadmap milestones and accepted v0.2.0 history are preserved. Manual checks 1–26 remain preserved and checks 27–36 are appended in [the cumulative checklist](testing/ACCEPTANCE_CHECKLIST.md). No current manual pass is claimed.
+**Unreleased, pending developer acceptance**, following **v0.3.0-dev - Arcade Handling**. The corrective work is now documented as v0.3.1 at the developer’s request; tests below ran with project/HUD identity `0.3.0-dev` and Windows resource version `0.3.0.0`. This documentation relabeling does not rerun tests or change build metadata. Roadmap milestones and accepted v0.2.0 history are preserved. Manual checks 1–26 remain preserved and checks 27–36 are appended in [the cumulative checklist](testing/ACCEPTANCE_CHECKLIST.md). No current manual pass is claimed.
 
 ## Actual results
 
@@ -574,7 +605,7 @@ Human reference comparison, exhaustive possible off-road racing lines, driving f
 
 ---
 
-# Historical full v0.3.0-dev validation — Arcade Handling (2026-11-09)
+# Historical full v0.3.0-dev validation - Arcade Handling (2026-11-09)
 
 This full handling patch is **Unreleased and pending developer acceptance**. Prior v0.2.0 acceptance is preserved, but no current-version manual gameplay/feel/controller retest is claimed. The canonical checklist contains the supplied exact regression checks 1–10 and new manual checks 11–26 at [testing/ACCEPTANCE_CHECKLIST.md](testing/ACCEPTANCE_CHECKLIST.md).
 
@@ -610,7 +641,7 @@ The scripted driving capture accumulated **1.0167 valid drift seconds**, release
 
 ---
 
-# Historical v0.3.0-dev prerequisite validation — Barrier/runoff correction
+# Historical v0.3.0-dev prerequisite validation - Barrier/runoff correction
 
 The developer confirmed on 2026-11-08 that all ten v0.2.0 manual acceptance checks passed. That is the accepted regression baseline. The current correction remains **Unreleased, pending developer acceptance**; previous acceptance does not certify its new geometry. See [the cumulative manual checklist](acceptance.md).
 
@@ -630,7 +661,7 @@ The same pre-existing sandbox certificate-store warning was emitted; it did not 
 
 ---
 
-# Historical v0.2.0-dev validation — Race Foundations
+# Historical v0.2.0-dev validation - Race Foundations
 
 The following records the original implementation validation. The developer later confirmed all ten manual checks passed, as recorded above; its original pending-review wording is historical.
 

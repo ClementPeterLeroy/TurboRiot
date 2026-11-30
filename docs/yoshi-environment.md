@@ -1,4 +1,4 @@
-# Yoshi — coastal garden raceway
+# Yoshi - coastal garden raceway
 
 2026-11-21. Implemented within **v0.6.1-dev**, Unreleased pending developer/artistic acceptance. No new release or milestone is introduced.
 
@@ -15,10 +15,10 @@ The two 14 m-long arched passages have approximately 28 m-wide openings. They ar
 ```text
 scenes/tracks/yoshi_ds.tscn
   Ground (island_ground.tscn)
-    Island — imported land, sand and cliff geometry
-    GroundBody — upward-facing, grass-tagged support
+    Island - imported land, sand and cliff geometry
+    GroundBody - upward-facing, grass-tagged support
   EnvironmentArt (yoshi_environment.tscn)
-    Sea — editable ShaderMaterial, subtle animated streaks
+    Sea - editable ShaderMaterial, subtle animated streaks
     Trees / GardenTree00…20
     Flowers / Flowerbed00…11
     Tunnels / Tunnel0…1

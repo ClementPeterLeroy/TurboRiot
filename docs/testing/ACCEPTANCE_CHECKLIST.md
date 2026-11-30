@@ -6,13 +6,13 @@
 - **v0.4.0-dev:** Unreleased, pending developer testing of all retained regressions plus new checks 50–65. High-speed visible stability remains required.
 
 - **v0.2.0:** All ten original checks were manually accepted by the developer (confirmed 2026-11-08). Their exact wording below was supplied in the v0.3.0 brief on 2026-11-09.
-- **v0.3.0-dev — Arcade Handling:** Checks 11–26 and baseline regressions remain pending manual acceptance.
-- **v0.3.1 — Corrective Patch:** Checks 27–36 plus all earlier regressions remain pending. No checkbox is marked passed merely because automation or rendering succeeded. No current gameplay/feel/hardware acceptance is claimed by Codex. Record the actual runtime build identity alongside the patch label; see [versioning](../../VERSIONING.md).
+- **v0.3.0-dev - Arcade Handling:** Checks 11–26 and baseline regressions remain pending manual acceptance.
+- **v0.3.1 - Corrective Patch:** Checks 27–36 plus all earlier regressions remain pending. No checkbox is marked passed merely because automation or rendering succeeded. No current gameplay/feel/hardware acceptance is claimed by Codex. Record the actual runtime build identity alongside the patch label; see [versioning](../../VERSIONING.md).
 - **v0.3.0 vertical-contact correction:** Checks 37–45 and all prior regressions remain pending; runtime version is unchanged.
 - Preserve checks and append new ones for later patches. Record build, date, tester, controls/hardware, resolution, result and issue links. Historical acceptance does not automatically accept changed behavior.
 - The earlier [runoff checklist](../acceptance.md) remains preserved with stable V02/V03-R IDs. Its access, re-entry, collision and race-integrity checks remain regressions. The correction-only expectation of unchanged surface behavior is superseded by checks 14–15 in this full handling patch. No earlier pending correction check is silently marked accepted.
 
-## v0.2.0 regressions — previously manually accepted; current v0.3.1 regression run pending
+## v0.2.0 regressions - previously manually accepted; current v0.3.1 regression run pending
 
 - [ ] **1. Track layout follows the overhead reference.** Check the overhead, corner order/proportions and normal chase view.
 - [ ] **2. Coloured faceted barriers render correctly.** Inspect red/blue/yellow/green faces and collision placement, including the outer perimeter/open section.
@@ -25,7 +25,7 @@
 - [ ] **9. Restart clears the entire race state.** Try during countdown, racing and results; verify one fresh countdown, grid spawn, empty laps/zero clocks.
 - [ ] **10. Camera, driving and collisions remain functional.** Test keyboard and available gamepad, reverse/brake, walls and reset snapping. Record devices actually used.
 
-## v0.3.0-dev — Arcade Handling checks — manual verification pending
+## v0.3.0-dev - Arcade Handling checks - manual verification pending
 
 - [ ] **11. Kart can leave asphalt and drive onto sand.** Cross the kerb on both sides of the early straight; drive back via the sloped shoulder without R.
 - [ ] **12. Kart can drive onto grass where intended.** Cross the sand strip into the infield from the early right straight or long left straight.
@@ -44,7 +44,7 @@
 - [ ] **25. Recovery and restart clear temporary movement states.** Clear drift/charge/boost on R, automatic fall/upright/bounds recovery, restart and race finish. No leftover acceleration, charge or orientation from the previous run.
 - [ ] **26. Existing race progression remains functional.** Complete three laps with surfaces/drifts/pads mixed in. Optional ramp/runoff exploration must not bypass required checkpoints. Results/restart/Return to Ready still work.
 
-## v0.3.1 — Corrective Patch checks — manual verification pending
+## v0.3.1 - Corrective Patch checks - manual verification pending
 
 Checks 1–26 above are retained verbatim as history/regressions. For the corrected source circuit, check 13’s former profile/opening/perimeter coordinates are superseded by the stepped outer fence and two infield openings described in [track-reference.md](../track-reference.md). Legal runoff now counts at checkpoints; any older road-only expectation is superseded by check 31. No checkbox below is pre-accepted.
 
@@ -61,7 +61,7 @@ Checks 1–26 above are retained verbatim as history/regressions. For the correc
 
 For 27–30 compare the overhead and chase views, inspect both grass openings, and try colour group size three then restore five. For 31–32 test both sides of corners, grass at finish, reverse/order violations and large infield cuts. For 33–34 enter each pad forward, backward and facing away; check smooth acceleration/yaw, cooldown and expiry, plus drift mini-turbos. For 35–36 drive into a trunk and through adjacent crown space. Rerun earlier race, drift, recovery and camera checks and record actual hardware.
 
-## v0.3.0 development patch — vertical-contact correction, manual verification pending
+## v0.3.0 development patch - vertical-contact correction, manual verification pending
 
 This is an additional correction within the existing v0.3.0 patch, with no project version advance. Earlier v0.3.0-dev handling and v0.3.1 corrective history/checks remain preserved. Rerun all prior regressions with these new checks; no automated result marks a manual checkbox accepted.
 
@@ -77,7 +77,7 @@ This is an additional correction within the existing v0.3.0 patch, with no proje
 
 Test the right and left straights in both directions, coast/stop/brake, countersteer and drift, then cross each sloping shoulder out and back repeatedly. In F3, inspect floor contact while comparing the body and chase view. Use the optional ramp for a genuine takeoff and landing; it must not be pulled down by snapping. Exercise R and F5 before and after a jump. Record real keyboard/gamepad hardware, frame rate and any reproducible remaining bounce. See [diagnosis](../vertical-stability.md).
 
-## v0.3.0 — high-speed visual presentation, manual verification pending
+## v0.3.0 - high-speed visual presentation, manual verification pending
 
 The developer reports the original visual symptom remained after the contact correction. Retain the shoulder fix and all earlier checklist wording/history. The following checks verify visible presentation, including camera angle and rendered screen position; stable body Y or `Ground true` alone cannot pass them.
 
@@ -88,7 +88,7 @@ The developer reports the original visual symptom remained after the contact cor
 
 See [diagnosis, capture instructions and measured evidence](../presentation-investigation.md). These remain developer acceptance checks, not automated checkboxes.
 
-## v0.4.0 — Racing Competitors, manual verification pending
+## v0.4.0 - Racing Competitors, manual verification pending
 
 - [ ] **50. Seven karts appear on the starting grid.**
 - [ ] **51. All racers respect the countdown.**
@@ -109,7 +109,7 @@ See [diagnosis, capture instructions and measured evidence](../presentation-inve
 
 For 50–57 inspect grid clearance, hold controls before GO, drive/block slowly on a straight, force one AI off-road and compare F3/F8 commands and held passing side. For 58 rerun the same field with Casual/Standard/Challenging; compare braking/drift/traffic competence without changing KartConfig. For 59–62 try legal runoff, missed/reversed gates, AI-first and human-first finishes, plus an idle driver/DNF deadline; compare the live table against actual crossings. For 63 restart during countdown/racing/results and after recovery; verify every competitor. For 64 rerun retained presentation checks 46–49 at 60/120/uncapped where possible in A Normal; stable body Y alone is not acceptance. For 65 exercise drift/mini-turbos, pads, the optional ramp, R and F5 with opponents present. Record real device/feel issues and results separately from automation. See [play and debugging procedures](../racing-competitors.md).
 
-## v0.5.0 — Power-Up Mayhem, manual verification pending
+## v0.5.0 - Power-Up Mayhem, manual verification pending
 
 - [ ] **66. Kart-to-kart collisions no longer cause unjustified full stops.**
 - [ ] **67. Rear-end impacts produce controlled momentum exchange.**
@@ -182,7 +182,7 @@ The application now starts at Main Menu; apply prior READY/startup/controls crit
 
 Record real keyboard/controller, audio/display/DPI and repeated-session results using [Playable Alpha procedures](../playable-alpha.md). Injected events and automated captures are not physical-device or developer acceptance.
 
-## v0.6.1-dev — Circuit Selection & First Testing Grounds
+## v0.6.1-dev - Circuit Selection & First Testing Grounds
 
 **Pending developer acceptance.** Rerun baseline checks 1–119, then check both new circuits below. Automated evidence and private-source comparison procedures: [Testing Grounds](../testing-grounds.md). No physical-device or human-play result is inferred.
 
@@ -219,7 +219,7 @@ Record real keyboard/controller, audio/display/DPI and repeated-session results 
 - [ ] **150. No duplicated audio loops or stale race bindings.**
 - [ ] **151. No critical runtime errors; high-speed visual stability remains intact.**
 
-## v0.6.1-dev — Figure-8 false-wall correction
+## v0.6.1-dev - Figure-8 false-wall correction
 
 Preserve checks 1–151. The [crossing diagnosis and physical regression evidence](../figure-8-crossing-fix.md) records automated results separately; developer acceptance remains pending.
 
@@ -229,7 +229,7 @@ Preserve checks 1–151. The [crossing diagnosis and physical regression evidenc
 - [ ] **155. Rounded lower contacts preserve existing behavior.** Check genuine walls/kart collisions, drifting, shell/banana spins, stable presentation and the original runoff ramp/jump on the reference circuit; repeat ordinary driving on Yoshi.
 - [ ] **156. Recovery and restart remain correct on the crossing.** Recover before/on/after the grade and restart during the race; retain the selected circuit, legal checkpoint progress and clean temporary state.
 
-## v0.6.1-dev — circuit racing performance correction
+## v0.6.1-dev - circuit racing performance correction
 
 Preserve checks 1–156. Automated timing and geometry results are recorded in the [performance investigation](../circuit-performance.md); these manual checks remain pending.
 
@@ -239,7 +239,7 @@ Preserve checks 1–156. Automated timing and geometry results are recorded in t
 - [ ] **160. Optimized road support preserves handling.** Drive Yoshi/reference straights and tight corners, cross asphalt/runoff boundaries, drift, boost and receive spin-outs; retain stable contact and presentation. Recheck the reference ramp and both Figure-8 decks.
 - [ ] **161. Repeated sessions retain performance and clean state.** Switch circuits, restart and return to menu repeatedly; no stale minimap, duplicated markers, runtime errors or progressive slowdown.
 
-## v0.6.1-dev — Bikini Bottom sandbox recovery correction
+## v0.6.1-dev - Bikini Bottom sandbox recovery correction
 
 Preserve checks 1–161. The new scene-specific recovery envelope is described in [validation](../validation.md); this is a sandbox fix, not completed imported-circuit race integration.
 
@@ -247,14 +247,14 @@ Preserve checks 1–161. The new scene-specific recovery envelope is described i
 - [ ] **163. Genuine escape/fall still recovers safely.** Leave the configured safety envelope or fall below the road's fall threshold; return to the authored supported spawn without repeated resets. Shared circuits retain their previous recovery behavior.
 - [ ] **164. Fresh scene starts recalculate imported-road limits.** After owner-authored model changes and reimport, relaunch the scene; check the root's road/kart references still resolve, new road extents are covered and the collision/spawn still match the model. No Blender geometry is automatically modified.
 
-## v0.6.1-dev — Bikini Bottom test_v2 recovery wiring
+## v0.6.1-dev - Bikini Bottom test_v2 recovery wiring
 
 Preserve checks 1–164. The same road-derived recovery setup now covers the separate v2 scene.
 
 - [ ] **165. V2 covers the full road without false boundary/fall resets.** Stop/relaunch `Bikini_bottom_test_v2.tscn` with F6; drive the lowest descent and outermost road sections, then a full loop. Confirm no unexpected teleportation. Repeat after a reimport and fresh scene start.
 - [ ] **166. V2 retains genuine recovery and its authored spawn.** Exit the safety envelope or fall below its configured threshold; recover to a supported spawn with cooldown intact. Recheck the original Bikini Bottom sandbox.
 
-## v0.6.1-dev — Circuit 8 environment completion
+## v0.6.1-dev - Circuit 8 environment completion
 
 Preserve checks 1–166. Automated and native results are documented separately; environment assembly remains pending developer/artistic acceptance.
 
@@ -269,7 +269,7 @@ Preserve checks 1–166. Automated and native results are documented separately;
 - [ ] **175. Race integration and regressions remain intact.** Quick Race, Time Trial, checkpoints, items, drifting, recovery, restart and menu returns work; the other circuit environments retain prior behavior.
 - [ ] **176. Artistic review against supplied references.** Review overall/bridge/underpass/grandstand captures and in-game views. Accept or adjust original gold bridge treatment, canopy proportions, restrained decoration and two straight stand placements; these intentionally approximate the reference's more extensive stadium.
 
-## v0.6.1-dev — Yoshi coastal environment
+## v0.6.1-dev - Yoshi coastal environment
 
 Preserve checks 1–176; artistic/developer acceptance remains pending.
 
@@ -282,7 +282,7 @@ Preserve checks 1–176; artistic/developer acceptance remains pending.
 - [ ] **183. Verify 1080p performance on the intended GPU.** Compare warmed-up full-field laps with the same settings, overlays off; target 60 FPS and review frame-time spikes, memory and long-session behavior.
 - [ ] **184. Import, session changes and exported builds stay clean.** Reimport changed model copies, switch circuits/restart/menu repeatedly and verify no stale colliders, missing models, duplicate instances or lost placements.
 
-## v0.6.1-dev — banana spin direction correction
+## v0.6.1-dev - banana spin direction correction
 
 Preserve checks 1–184; the new banana behavior supersedes its original half-turn finish.
 
@@ -290,7 +290,7 @@ Preserve checks 1–184; the new banana behavior supersedes its original half-tu
 - [ ] **186. Legitimate steering and other hit reactions remain intact.** Steer during/after a banana; inspect drifting, walls, jumps, shell spins and camera stability. The correction must not teleport heading or force a route direction.
 - [ ] **187. Banana cleanup and repeat-hit protection remain correct.** Recover/restart/finish during the effect and test overlapping hits; regain control normally without a stuck or repeatedly extended spin.
 
-## v0.6.1-dev — Circuit 8 reconstruction, Milestone A
+## v0.6.1-dev - Circuit 8 reconstruction, Milestone A
 
 Preserve checks 1–187. Previous Figure-8 architecture checks 167–176 retain their history against the archived scene; they are not evidence that the reconstructed stadium exists. Final environment acceptance requires them to pass again when B–D are implemented.
 
@@ -300,7 +300,7 @@ Preserve checks 1–187. Previous Figure-8 architecture checks 167–176 retain 
 - [ ] **191. Recovery, restart and circuit switching remain valid.** Recover on each raised approach and lower road; restart and switch to/from other circuits. Confirm safe road placement and no duplicated/archived scenery in the active study.
 - [ ] **192. Accept A before starting B.** Review temporary materials, saved editable curve, preserved old assembly and documented defects. Check 1080p performance in motion on the developer's PC; approve the road before terrain, bridge structure and stadium work.
 
-## v0.6.1-dev — Circuit 8 stadium environment
+## v0.6.1-dev - Circuit 8 stadium environment
 
 Preserve checks 1–192. The developer approved proceeding from the road study via the stadium brief; this does not reconstruct individual historical check results or accept a release. Earlier architecture checks retain their archived evidence; verify the replacement environment below.
 
@@ -315,7 +315,7 @@ Preserve checks 1–192. The developer approved proceeding from the road study v
 - [ ] **201. Verify sustained target-PC performance.** Run warmed-up seven-racer laps at 1080p, overlays off; target 60 FPS and review frame spikes, memory, fence/crowd detail and longer sessions using identical comparison settings.
 - [ ] **202. Approve the stadium presentation.** Review all six kart-camera sites, top/overview and bridge side; report remaining art/visibility issues. Inspect an exported build and broader devices before release acceptance. All architectural systems are implemented, but automated checks alone do not grant artistic acceptance.
 
-## v0.6.1-dev — Circuit 8 final polish
+## v0.6.1-dev - Circuit 8 final polish
 
 Preserve checks 1–202. The developer approved the stadium/environment reconstruction and artistic direction in the final-polish brief; no individual gameplay/device results or release acceptance are inferred.
 
@@ -325,7 +325,7 @@ Preserve checks 1–202. The developer approved the stadium/environment reconstr
 - [ ] **206. Full racing and approved environment remain intact.** Complete Time Trial and item-enabled Quick Race, crossing both decks and all gates; check AI, collisions, laps/results, camera stability and zero scenery changes beyond the logo/pads.
 - [ ] **207. Final performance and build review.** Run sustained seven-racer 1080p laps on the target PC, compare identical settings, inspect texture/fence aliasing and test an exported build. Approve final pad feel and logo visibility before release acceptance.
 
-## v0.6.1-dev — visual circuit gallery
+## v0.6.1-dev - visual circuit gallery
 
 Preserve checks 1–207 and their recorded history. Circuit display names are metadata; existing IDs and geometry remain unchanged.
 
@@ -336,7 +336,7 @@ Preserve checks 1–207 and their recorded history. Circuit display names are me
 - [ ] **212. Layout adapts to the intended displays.** Inspect 1080p, 720p, 960×540 and 4:3/125% UI: all three cards and footer visible, readable names/description, no overlap/clipping or vertical scroll. Verify more cards scroll horizontally to follow focus when added.
 - [ ] **213. Existing races and remembered choices work.** Launch every playable circuit through Quick Race and Time Trial; confirm the correct unchanged scene, items/opponents and race flow. Return/reopen/restart and check per-mode selection/configuration persistence. Review an exported build before acceptance.
 
-## v0.6.1-dev — City Square initial construction
+## v0.6.1-dev - City Square initial construction
 
 Preserve checks 1–213 and their history. City Square now supersedes the deferred Sunhaven Square catalog status in check 208; the gallery contains four circuits and scrolls horizontally as already covered by 212. Automated results do not mark these checks accepted. [Authoring/evidence and known limits](../city-square.md).
 
@@ -349,7 +349,7 @@ Preserve checks 1–213 and their history. City Square now supersedes the deferr
 - [ ] **220. Terrain and existing mechanics remain correct.** Garden grass applies existing off-road handling; stone and wood are drivable. Check drift, items, mushroom, landing, collisions and high-speed presentation. Recheck the other three circuits, all modes, gallery focus/outline/selection persistence and restart/menu navigation.
 - [ ] **221. Performance and construction acceptance.** Compare warmed 1080p seven-racer item laps with Circuit 8 at identical settings; target sustained 60 FPS and inspect spikes, memory and longer sessions. Inspect every sector, both stairs, an exported build and controller hardware. Excluded decorative scenery stays deferred; approve this construction separately from release acceptance.
 
-## v0.6.1-dev — City Square feedback corrections
+## v0.6.1-dev - City Square feedback corrections
 
 Preserve 1–221. The developer approved the house designs; this does not accept the whole circuit or these corrections. The initial timing difference recorded in 215 is superseded by the current 224 fixture; manual balance approval remains pending. [Diagnosis and procedures](../city-square-feedback.md).
 
@@ -361,14 +361,14 @@ Preserve 1–221. The developer approved the house designs; this does not accept
 - [ ] **227. Garden grass remains a valid route.** Cross both garden checkpoint planes on connected grass to either side where available, rejoin the road and finish a lap. Retain normal grass handling, ordered gates, lap timing and live ranking; jumping into water or skipping checkpoint order must not award progress.
 - [ ] **228. Rerun circuit and application regressions.** Complete multi-lap item races and Time Trials, including both stair routes; inspect camera, collisions, drift, water recovery, menu/restart and the other circuits. Confirm sustained target-PC performance and approve the corrected assembly separately from release status.
 
-## v0.6.1-dev — City Square race/camera launch correction
+## v0.6.1-dev - City Square race/camera launch correction
 
 Preserve 1–228. A saved environment-only translation was removed; use F5 and the application menus to play, F6 on the track scene only for environment authoring.
 
 - [ ] **229. Launch and drive both City Square race modes.** From the normal application, select Time Trial and Quick Race separately, start the countdown and accelerate/steer. The kart starts on the paved avenue, stays grounded and remains clearly framed by its active chase camera. No falling/reset loop or view compressed into scenery. Recheck after restart and returning from another circuit.
 - [ ] **230. Keep authored geometry aligned with gameplay data.** Open the City track scene and inspect Ground's local transform: identity relative to Track. Its road, grid, checkpoint helpers, item rows and outline align. If relocating the circuit, move the complete assembly and update any world-space safety bounds; do not independently shift only the environment. Other local authoring metadata remains intact.
 
-## v0.6.1-dev — City Square annotated structural refinements
+## v0.6.1-dev - City Square annotated structural refinements
 
 Preserve 1–230 and all history. Use [the structural guide](../city-square-structure.md) and the supplied black/red/purple/orange annotations. Automatic results do not accept architectural appearance or release status.
 
@@ -510,8 +510,8 @@ Preserve checks 1-312. The historical v0.7.2 temporary-kart criteria record the 
 | Build | Date/tester | Controls/hardware/resolution | Checks/results | Acceptance |
 | --- | --- | --- | --- | --- |
 | v0.2.0 | Developer, confirmed 2026-11-08 | Original device details not recorded | Original 1–10 reported passed | Accepted baseline |
-| v0.3.0-dev — Arcade Handling | Pending | Pending | Handling 1–26, retained corrections/regressions and vertical checks 37–45 and presentation checks 46–49 pending | Not accepted/released |
-| v0.3.1 — Corrective Patch | Pending | Pending | 1–36 plus retained runoff regressions pending; runtime identity currently 0.3.0-dev | Not accepted/released |
+| v0.3.0-dev - Arcade Handling | Pending | Pending | Handling 1–26, retained corrections/regressions and vertical checks 37–45 and presentation checks 46–49 pending | Not accepted/released |
+| v0.3.1 - Corrective Patch | Pending | Pending | 1–36 plus retained runoff regressions pending; runtime identity currently 0.3.0-dev | Not accepted/released |
 | v0.3.2 | Developer-reported released baseline | Historical device details not supplied | Prior detailed checkbox results not reconstructed | Released baseline per developer |
 | v0.4.0-dev | Pending | Pending | Retained 1–49 plus new 50–65 pending | Unreleased / not accepted |
 | v0.5.0-dev | Pending | Pending | Retained 1-65 plus new 66-90 pending | Unreleased / not accepted |
@@ -547,7 +547,7 @@ Automation is documented separately in [validation](../validation.md). A checkbo
 
 Phase 2 integration acceptance remains pending; prototype art acceptance alone does not mark a release.
 
-## v0.7.3 — Race Interface - manual acceptance pending
+## v0.7.3 - Race Interface - manual acceptance pending
 
 Preserve checks 1-320 and their recorded history. Automated checks do not imply developer acceptance or release.
 
@@ -565,9 +565,31 @@ Preserve checks 1-320 and their recorded history. Automated checks do not imply 
 - [ ] **332. Independent overlays.** F2 toggles testing telemetry and F3 independently retains existing checkpoint/AI/presentation diagnostics. Test all four combinations and F4/F6/F7/F8; neither key affects driving.
 - [ ] **333. Six main-menu actions.** Inspect the original logo and left-aligned Quick Race, Time Trial, Choose Racer, Settings, Credits and Exit Game; verify every original destination with mouse, keyboard and controller.
 - [ ] **334. Showcase mapping.** Verify Vandal, Stardust, Grand Prix, Deep Sea, Spark and Wildfire in that menu order. Only one driver-free kart renders in one shared viewport, transitions smoothly and never changes saved player identity.
-- [ ] **335. Exact version identity.** Main menu displays v0.7.3 — Race Interface from authoritative project settings. Development/export metadata and the four agreed historical titles match VERSIONING.md and CHANGELOG.md; no release is implied.
+- [ ] **335. Exact version identity.** Main menu displays v0.7.3 - Race Interface from authoritative project settings. Development/export metadata and the four agreed historical titles match VERSIONING.md and CHANGELOG.md; no release is implied.
 - [ ] **336. Responsive layout.** Review windowed/fullscreen, 960x540, 1024x768, 1080p and UI scales 0.85-1.25. No clipping, corner overlaps, blocked focus or panel collisions; debug content remains scrollable.
 - [ ] **337. Music continuity.** Menu focus/showcase changes do not restart menu music. Preserve race/final-lap/pause/resume/restart/results behaviour and existing volume settings.
 - [ ] **338. Gameplay regression.** Verify races, all six AI, roster assignments, checkpoints/results, drifting, items and collisions. Reuse event lineups across circuits through the existing API; no playable Grand Prix mode is claimed.
 - [ ] **339. Device performance.** Profile a full active grid on each circuit at 1080p on the target PC, including exported builds, and compare player/testing/debug layers. Confirm no significant HUD/minimap cost; native development samples are not a universal 60 FPS guarantee.
 - [ ] **340. Developer acceptance.** Review final framing, typography, roulette rhythm, input-device behaviour and all previous regressions; record explicit acceptance and outstanding limitations before release.
+
+
+## v0.7.4 - Sound of Speed - manual acceptance pending
+
+Preserve checks 1-340 and their original version/history. Inherited check 335 describes the v0.7.3 milestone; check 355 verifies the current development identity. Audio automation does not establish listening or release acceptance.
+
+- [ ] **341. Continuous engine.** With music playing, listen at idle, acceleration, braking, reverse, cruise and maximum speed. Pitch/gain change smoothly and remain playful; the engine does not restart with speed changes.
+- [ ] **342. Loop quality.** Listen through several engine and sliding loops with music muted and enabled; no audible click, silence or disruptive repeating seam. Compare headphones and speakers.
+- [ ] **343. Drift entry.** A real valid drift plays one ignition and one friction loop. Small steering changes and sustained drift never replay entry or stack sliding loops.
+- [ ] **344. Charge progression.** Listen across all four charge stages: about 400/250/180/140 ms cadence, three sparkle variations, no immediate repetition and subtle pitch/gain changes. Maximum charge remains readable rather than an overpowering alarm.
+- [ ] **345. Successful release.** Release a valid charged drift at each tier: one existing exit burst and brief engine accent, friction/sparks stop, normal engine returns smoothly and the original boost strength/duration is preserved.
+- [ ] **346. Aborted drift.** Uncharged/low-speed release, falling, severe impact and item hits cancel feedback without a success burst; sparks stop immediately and friction fades away.
+- [ ] **347. Consecutive events.** Rapid consecutive drifts and accepted same-source mini-turbos each produce one appropriate cue. Weaker rejected boost requests do not sound successful; no accumulated sliding or spark voices remain.
+- [ ] **348. Boost accents.** Mushroom and track pads retain existing feedback and briefly accent the engine, then settle without perpetual rising pitch or changed driving behaviour.
+- [ ] **349. Recovery/reset.** Recover during drifting, charge, release and boosting; transient sounds clear, engine remains continuous and no obsolete cue follows the reset.
+- [ ] **350. Pause/resume.** Pause during engine, friction, sparks and release; loops and cadence freeze, then resume without engine restart or duplicated ignition/reward. Pause/settings navigation remains functional.
+- [ ] **351. Race cleanup.** Finish, restart from driving and pause, return to menu and start another race repeatedly. Old loops/sparks stop, one new engine starts, and no stale signal/cue follows an old kart.
+- [ ] **352. Existing audio settings.** Effects and Master volume/mute affect all recorded kart sounds; Music remains independent. Changes persist through the existing Apply/settings system.
+- [ ] **353. Music balance.** Engine, ignition, sliding, maximum spark charge and release remain audible without overwhelming normal/final-lap music. Menu music, final-lap switching and decoder-preserving pause/resume remain correct.
+- [ ] **354. Standalone and local ownership.** Test F5 application and F6 on main.tscn. Both have local kart audio without duplicated item/drift cues; six AI opponents do not produce an excessive non-spatial engine stack.
+- [ ] **355. Current identity and regressions.** Menu shows v0.7.4 - Sound of Speed; development/Windows metadata match. Confirm checkpoints/races/results, items, AI identities, drifting/jumps, collisions and stable high-speed presentation remain intact on all playable circuits.
+- [ ] **356. Device/listening acceptance.** Test a 1080p full grid and an exported build with real headphones/speakers and controller. Record subjective loop/mix/latency issues and all inherited regressions before explicitly accepting this unreleased patch.

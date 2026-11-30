@@ -1,16 +1,14 @@
-# Turbo Riot - v0.7.3-dev - Race Interface
+# Turbo Riot - v0.7.4-dev - Sound of Speed
 
-A Godot 4 Windows arcade racer with a complete single-player application flow: main menu, Quick Race, Time Trial, pause, settings, sound and results. **v0.7.3 is Unreleased and pending developer acceptance.** The [Race Interface](docs/race-interface.md) adds a clean corner HUD, item roulette, independent testing/debug layers and a logo-led main menu with six actual kart showcases. Choose Racer selects from eight fixed identities, saves your choice, and assigns up to six unique AI opponents with the correct signature karts. [Roster, asset status, screenshots and event API](docs/racer-selection.md). Circuit selection includes the preserved reference circuit and **two new beta test circuits: Figure-8 Circuit and GCN Yoshi Circuit (DS)**. Both began as greybox layouts without finished environments. Figure-8 now has a [complete stadium assembly](docs/figure8-stadium.md) around its reconstructed road: supported bridge and approaches, curved tiered stands, garage/control complex, rails, catch fencing and perimeter architecture. Both the [road study](docs/figure8-road-reconstruction.md) and [earlier environment](docs/figure8-environment.md) remain archived; its environment artistic direction is developer-approved, with [official arch branding and two speed pads](docs/figure8-final-polish.md) added in the final pass pending acceptance; Yoshi now also has an [editable coastal garden environment](docs/yoshi-environment.md), pending developer/artistic acceptance. These are private educational testing grounds. This version also corrects racing FPS drops. See [circuit architecture, tracing and validation](docs/testing-grounds.md).
+A Godot 4 Windows arcade kart racer. **Current development is v0.7.4 - Sound of Speed (`0.7.4-dev`), Unreleased pending developer acceptance.** The latest developer-reported released baseline remains v0.3.2; implementation and automated tests do not establish release acceptance.
 
-The [circuit gallery](docs/circuit-gallery.md) now shows **Desert Run**, **Circuit 8**, **Serpent Coast** and **City Square** with actual cached outlines. Select a card, then choose Start Race; arrows/D-pad/stick browse, Enter/A confirms and Esc/B returns. Legend Park and Riot Arena stay hidden until race-ready. City Square uses the reserved `delfino_square_ds` ID, superseding its provisional Sunhaven Square name.
+Quick Race supports one human and up to six AI; Time Trial uses one human without competitive items. Choose Racer saves one of **eight fixed identities**, each with its signature kart. All eight kart models exist; character artwork still reuses the Rivet prototype. The corner HUD, predetermined item roulette, independent F2/F3 telemetry and official-logo/six-kart home showcase are described in [Race Interface](docs/race-interface.md).
 
-[City Square initial construction](docs/city-square.md) adds a coastal town, fountain plaza, two downhill stair streets, supported open docks, gardens and six reusable house types. The [feedback correction](docs/city-square-feedback.md) widens city streets to 20 m, joins terrace houses, corrects finish/plaza contact and expands checkpoints onto garden grass. It remains a v0.6.1-dev beta pending manual acceptance, including confirmation of editor stability. No release or manual acceptance is implied. The [annotated structural pass](docs/city-square-structure.md) adds 19.5 m open docks, removes the harbour island and redundant rear houses, extends urban frontages, straightens stair flights and makes garden road edges accessible. The [final architectural correction](docs/city-square-architecture.md) closes the six modular roofs and twelve connector volumes, and opens the garden-to-avenue entrance through local building setbacks. That pass preserved the road and gameplay. The subsequent [local transition fixes](docs/city-square-transitions.md) close the fountain frontage gaps and replace the malformed garden corners, widening and paving only that entrance. All six house masters and the rest of the circuit remain preserved; manual acceptance is pending.
+The playable gallery currently contains **Desert Run, Circuit 8, Serpent Coast and City Square**. City Square remains beta; environmental and device acceptance are recorded separately from playability. Legend Park and the Anemone Rift working-title underwater prototype remain authoring/integration work, not additional selectable races. See [circuit readiness and authoring evidence](docs/README.md#circuits-and-authoring).
 
-See [Playable Alpha play/configuration/architecture](docs/playable-alpha.md), [controls](docs/controls.md) and [validation](docs/validation.md). Earlier v0.4/v0.5 history and pending acceptance remain preserved. Only Mushroom (5A), Red Shell (5B), Green Shell (5C) and Banana (5D) are active in Quick Race; 5E remains reserved.
+**Grand Prix is the next priority; it is not yet a playable mode.** Existing event-lineup snapshots are groundwork, not a championship sequence or points/standings system. Validate Classic before the deferred Deluxe expansion; multiplayer now follows Grand Prix. See [the roadmap](ROADMAP.md#grand-prix-first).
 
-The Figure-8 upper-road stop is addressed by a rounded kart collision underside; see [diagnosis, fix and regressions](docs/figure-8-crossing-fix.md). This correction stays within v0.6.1-dev.
-
-The racing-performance correction optimizes flat-road collision and caches minimap routes. Its controlled native benchmark measured Yoshi at 10.5 → 77.4 FPS; see [results, limitations and retesting](docs/circuit-performance.md). Stop and relaunch the game to initialize the updated generated scene.
+Start with the [documentation index](docs/README.md), [first-person development history](VERSIONING.md), [technical changelog](CHANGELOG.md), [version conventions](docs/versioning-policy.md) and [controls](docs/controls.md). The documentation distinguishes verified implementation, developer-reported authoring/testing, pending acceptance and future scope.
 
 ## Open and play
 
@@ -40,33 +38,18 @@ The inherited [balancing correction](docs/power-up-balancing.md) adds mushroom-o
 
 ## Included
 
-- Corner race HUD: square item slot, ordinal position, official millisecond timer/laps and live roster-coloured minimap. F2 enables testing telemetry; F3 independently enables existing debug tools.
-- Official-logo home menu with the same six destinations and one driver-free, cached kart showcase viewport; decorative previews preserve saved selection and music.
-- Eight fixed racer identities with signature karts, saved Choose Racer selection, unique AI lineups and identity-aware HUD/results. All eight kart models are present; character models still reuse the Rivet prototype, with further character artwork deferred to v0.8. Grand Prix sequencing/points UI is not implemented.
-- Main menu, validated Quick Race/Time Trial setup, responsive keyboard/mouse/controller UI, pause and fresh-scene restart/results flow.
-- ConfigFile settings, display/UI controls, independent audio buses, project-provided menu/race music and synthesized engine/cues.
-- Weighted one-slot inventories, four original item models/icons, homing/ricocheting shells, banana traps and 3 x 4 editor-visible loot boxes.
-- Mass-based kart contact impulses and controllable one-entry boost pads.
-- One human/six configurable AI competitors using the same kart scene/config, staggered coloured grid, cached pursuit and braking, stable passing targets and shared recovery.
-- Live route-validated positions, independent per-racer clocks/checkpoints, persistent finish order and grace/timeout DNF.
-- CharacterBody3D arcade controller: acceleration, brake/reverse, coast, speed-sensitive steering, lateral grip, gravity, ground snapping, static collisions, and safe reset.
-- Separate normalized input provider, reusable handling resource and kart scene.
-- Independent smooth chase camera with immediate reset snapping.
-- Editor-visible procedural circuit: saved Curve3D, asphalt mesh/collision, red-and-white kerbs, coloured collidable barriers and a checkered start line.
-- Seeded low-poly trees, reference-shaped grass infield, sandy ground, distant green hills, sky and lighting.
-- Speed in km/h, movement direction, controls, and optional debug HUD.
-- READY/countdown/racing/finished lifecycle, ordered directional checkpoint validation, configurable multi-kart three-lap race and active-race-only timing.
-- Recovery from falls or a sustained grounded wall jam; cooldown and teleport-safe progression. Restart Race, Return to Ready and Exit result buttons.
-- Shared faceted red/blue/yellow/green barrier mesh, grid markings, reference-shaped grass infield, rounded trees and low-poly hills.
-- Reference-traced stepped outer fence and T-shaped infield fence, with two explicit grass access openings and collidable shoulders for road re-entry.
-- Configurable barrier colour groups (five red, five blue, five yellow, five green), continuous through corners; shared trunk collision without solid foliage.
-- SurfaceConfig resources, smoothed terrain response, DriftController and BoostController models, reusable BoostPad/Ramp scenes and visible steering/lean/dust/exhaust feedback.
+- Main menu, Quick Race/Time Trial configuration, pause/settings/results and fresh-scene restart, with keyboard/mouse/controller navigation and safe focus-loss pausing.
+- Eight data-driven racer identities and signature karts, persistent player selection, unique AI fields, roster-aware names/colours/results and reusable event-lineup snapshots.
+- Shared CharacterBody3D handling: brake/reverse, speed-sensitive steering, terrain response, drifting/mini-turbos, boosts/pads, ramp/airborne behaviour and checkpoint-safe recovery.
+- Six configurable AI opponents using the same kart physics, cached navigation/braking/passing, ordered checkpoints, live positions, finish order and DNF handling.
+- Four existing competitive items: Mushroom, Red Shell, Green Shell and Banana; one-slot inventories, loot boxes, physical hit reactions, boost feedback and local icon roulette. Item 5E remains reserved.
+- Player HUD with item slot, ordinal position, official millisecond timing/laps and a cached live minimap; F2 enables testing telemetry and F3 independently retains debug tools.
+- Recorded local engine and drift feedback: continuous speed-responsive engine, one drift ignition, fading tyre friction, three progressive sparkle variations and accepted mini-turbo release. Uses the seven existing WAVs through a reusable [audio profile/component](docs/sound-of-speed.md), preserving music and handling.
+- Persistent display/UI/audio settings and [centralized music](docs/music.md) with continuous menus, race/final-lap themes and decoder-preserving pause/resume. Human listening/exported-device acceptance remains separate.
+- Four selectable circuits, editable environments and Blender driving sandboxes. The initial v0.6.1 delivery added two beta layouts without environments; subsequent environment/performance/crossing corrections are preserved in the [history](CHANGELOG.md#development-history).
+- Reusable Blender/GLB character/kart [asset contracts](docs/asset-contract.md), the original [six-kart production record](docs/kart-collection.md) and later [Alleycat/Sovereign assets](docs/additional-karts.md). These do not imply final character-art approval.
 
-The initial layout follows the supplied Mario Circuit 1 overhead as an educational reference. Its diagonal straight, left straight, central return and lower hairpin are represented with editable Bézier geometry; the corrective pass uses 0.18 m per overhead pixel and a 14.4 m asphalt ribbon. Physical fences follow independently traced polylines, rather than road offsets. Curved corners remain an approximation; manual reference comparison is pending. The supplied perspective reference guides the grey road, sandy ground, green scenery, coloured barriers and start gantry, with original primitive geometry and materials throughout.
-
-The [centralized music system](docs/music.md) keeps menu navigation continuous, selects racing/final-lap themes from validated local progression, and preserves race playback across pause/resume. Existing Music volume settings apply throughout. Manual listening acceptance remains pending.
-
-The development [kart collection](docs/kart-collection.md) adds Stardust, Grand Prix, Deep Sea, Spark and Wildfire alongside unchanged Vandal. Open `scenes/roster/kart_collection.tscn` with F6 for a seated/empty, eight-kart comparison. The models retain the v0.7.2 identity roster assignments; Alleycat and Sovereign now have their own [editable kart assets](docs/additional-karts.md), completing all eight vehicle models. The collection remains a development inspection tool.
+Open `scenes/roster/kart_collection.tscn` with F6 for the eight-kart seated/empty development comparison. This workshop is separate from the production Choose Racer screen. Its original source/reference evidence and limitations remain documented in the linked guides.
 
 ## Project structure
 
@@ -75,11 +58,13 @@ project.godot                 Engine configuration and main scene
 scenes/                      Main, kart, camera, HUD and editable track
 resources/                   KartConfig, surface resources and boundary data
 scripts/app/                 Application flow, session setup and settings
-scripts/audio/               Buses, loops and synthesized cue library
+scripts/audio/               Music, recorded kart loops/profile and existing UI/item cues
 scripts/input/               Device input and normalized driving commands
 scripts/kart/                Dynamics, controller, surfaces, drift/boost and visuals
 scripts/race/                Per-competitor state, field manager and directed gates
 scripts/roster/              Shared asset contract, identity registry and event lineups
+resources/audio/             Reusable recorded engine/drift audio profile
+resources/sfx/               Existing engine, sliding, ignition, release and sparkle WAVs
 resources/racers/            Eight fixed identity resources and central catalog
 scripts/ai/                  Cached racing line and AI DrivingInput provider
 scripts/items/               Inventory, catalog, models, actors, rows and feedback
@@ -89,10 +74,12 @@ scripts/world/               Primitive helpers and seeded environment
 scripts/ui/                  Player/testing/debug HUD, item slot, menus and shared kart showcase
 scripts/main.gd              Managed race wrapper / standalone legacy actions
 tests/                       Headless tests and optional screenshot helper
-docs/                        Architecture, controls, validation and audit
+docs/README.md               Documentation index and readiness/evidence boundaries
+docs/                        Architecture, controls, validation and archived evidence
 ROADMAP.md                   Preserved milestones and current scope
-CHANGELOG.md                 Actual additions/changes/fixes under Unreleased
-VERSIONING.md                Development version and acceptance conventions
+CHANGELOG.md                 Detailed technical change ledger and Unreleased changes
+VERSIONING.md                Full chronological development/release history
+docs/versioning-policy.md    Version metadata, naming and maintenance rules
 references/                  Supplied reference, excluded by .gdignore
 artifacts/                   Rendered review images, excluded by .gdignore
 ```
@@ -119,6 +106,8 @@ The inherited [presentation correction and investigation](docs/presentation-inve
 
 ## Tests
 
+The [v0.7.4 audio guide](docs/sound-of-speed.md) documents the existing WAV dependencies, loop points, pitch/gain tuning and native mixer checks. Effects volume controls all kart recordings; Music volume remains independent. Run `godot --headless --path . --fixed-fps 60 --script tests/validate_kart_audio.gd` for the focused suite and `godot --path . --audio-driver Dummy --script tests/validate_kart_audio_playback.gd` for real-time playback validation. Do not use fixed FPS for the native mixer probe. Final listening balance and loop quality require developer acceptance.
+
 The [v0.7.3 interface suite](docs/race-interface.md) covers inventory roulette/use gating, independent overlays, official timing, minimap projections, menu showcases and responsive layouts. Run `godot --headless --path . --fixed-fps 60 --script tests/validate_race_interface.gd` for the focused checks; native captures and performance/mixer procedures are documented in the guide.
 
 From this directory, substituting your Godot executable:
@@ -139,14 +128,16 @@ The runner also includes `tests/runoff_tests.gd`, with real kart exits/rejoins o
 
 `tests/corrective_tests.gd` adds reference landmarks, grouped colour continuity, bounded gate coverage, continuous off-road laps, reverse/wrong-heading pad entries and real trunk/foliage collision checks. `godot --path . --script tests/capture_corrective_preview.gd` saves the overhead review to `artifacts/corrective_layout.png`.
 
-See [validation](docs/validation.md) for actual results and limits, the [cumulative manual checklist](docs/testing/ACCEPTANCE_CHECKLIST.md) for checks 1-340, and the [handling audit](docs/v0.3.0-audit.md) for baseline/reference inspection. The [earlier runoff procedures](docs/acceptance.md) are retained. See [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md) and [VERSIONING.md](VERSIONING.md) for scope, actual changes and development status. Each patch must rerun the accepted baseline and append its own manual criteria; v0.6.1 acceptance remains pending (earlier v0.4/v0.5 acceptance is not inferred); earlier history is retained.
+See [validation](docs/validation.md) for actual results and limits, the [cumulative manual checklist](docs/testing/ACCEPTANCE_CHECKLIST.md) for checks 1-356, and the [handling audit](docs/v0.3.0-audit.md) for baseline/reference inspection. The [earlier runoff procedures](docs/acceptance.md) are retained. See [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md) and [VERSIONING.md](VERSIONING.md) for scope, actual changes and historical development; [version policy](docs/versioning-policy.md) records current metadata and maintenance conventions. Each behavioural patch must rerun the accepted baseline and append its own manual criteria; v0.7.4 remains Unreleased, and earlier acceptance history is retained without inference. Documentation-only audits validate links, metadata and preservation instead of claiming old gameplay runs as new tests.
 
 For real physical AI-only validation, run `godot --headless --fixed-fps 60 --path . --script tests/run_ai_race.gd`. Append `-- --difficulty=casual`, `-- --difficulty=challenging` or `-- --idle-human`; reports go to `artifacts/ai_race_*.json`. For an interactive AI-only game use `godot --path . -- --ai-only --auto-start`. The renderer preview is `tests/capture_competitor_preview.gd`; benchmark one/seven karts with `tests/benchmark_competitors.gd` **without** `--fixed-fps`. See [full instructions and limits](docs/racing-competitors.md).
 
-Maintenance follows [VERSIONING.md](VERSIONING.md) and [AGENTS.md](AGENTS.md): update the README and current Unreleased changelog after each task, preserve historical records, and leave all version-control operations to the developer.
+Maintenance follows [the version policy](docs/versioning-policy.md) and [AGENTS.md](AGENTS.md): update the README and current Unreleased changelog after each task, preserve historical records, and leave all version-control operations to the developer.
 
 ## Reference and distribution
 
-The three supplied images are in `references/` for private educational review only. The brief's suggested `docs/references/circuit_01/` path is absent in this checkout; references were inspected at their actual location. `references/` is ignored by Git and Godot; no game resource loads its images. All game geometry/materials are original. The Windows export preset excludes documentation, tests, references and review artifacts. Install matching export templates before exporting; no exported executable is included or validated. This patch performs no Git mutations or GitHub actions.
+Project documents and proposed commit titles use plain ASCII hyphens. The punctuation convention is recorded in [AGENTS.md](AGENTS.md) and [the version policy](docs/versioning-policy.md).
+
+The three supplied images are in `references/` for private educational review only. The brief's suggested `docs/references/circuit_01/` path is absent in this checkout; references were inspected at their actual location. `references/` is ignored by Git and Godot; no game resource loads its images. All game geometry/materials are original. The Windows export preset excludes documentation, tests, references and review artifacts. Install matching export templates before exporting; no exported executable is included or validated. All Git commands and GitHub operations remain under the developer's manual control.
 
 Run an item-enabled race with `godot --headless --fixed-fps 60 --path . --script tests/run_ai_race.gd -- --items --laps=3`. Native model/row/HUD captures: `godot --path . --fixed-fps 60 --script tests/capture_items_preview.gd`. Performance: `godot --path . --script tests/benchmark_items.gd` (no fixed FPS). See [validation](docs/validation.md).

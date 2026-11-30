@@ -1,0 +1,843 @@
+{
+  "date": "2026-11-30",
+  "version": "0.7.3-dev",
+  "task": "First-person game-development history editorial review",
+  "checks": 204,
+  "failures": 0,
+  "results": [
+    {
+      "pass": true,
+      "label": "No em dashes"
+    },
+    {
+      "pass": true,
+      "label": "Dash separators and ranges use regular hyphens"
+    },
+    {
+      "pass": true,
+      "label": "No citation/source links in public history"
+    },
+    {
+      "pass": true,
+      "label": "No source-list paragraphs"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: supplied briefs"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: development discussion"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: history draft"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: supplied history"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: original selection attachment"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: the developer"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: assistant"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: ChatGPT"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: OpenAI"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: Codex"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: history reconstruction"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: writing style"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: document production"
+    },
+    {
+      "pass": true,
+      "label": "No editorial/collaboration reference: the agreed title"
+    },
+    {
+      "pass": true,
+      "label": "Preserved milestone family v0.1"
+    },
+    {
+      "pass": true,
+      "label": "Preserved milestone family v0.2"
+    },
+    {
+      "pass": true,
+      "label": "Preserved milestone family v0.3"
+    },
+    {
+      "pass": true,
+      "label": "Preserved milestone family v0.4"
+    },
+    {
+      "pass": true,
+      "label": "Preserved milestone family v0.5"
+    },
+    {
+      "pass": true,
+      "label": "Preserved milestone family v0.6"
+    },
+    {
+      "pass": true,
+      "label": "Preserved milestone family v0.7"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.1.0"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.2.0"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.2.1"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.3.0-dev"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.3.1"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.3.2"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.4.0"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.5.0"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.5.1"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.6.0"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.6.1"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.6.2"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.7.0"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.7.1"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.7.2"
+    },
+    {
+      "pass": true,
+      "label": "Preserved patch 0.7.3"
+    },
+    {
+      "pass": true,
+      "label": "Exact version title 0.7.0"
+    },
+    {
+      "pass": true,
+      "label": "Exact version title 0.7.1"
+    },
+    {
+      "pass": true,
+      "label": "Exact version title 0.7.2"
+    },
+    {
+      "pass": true,
+      "label": "Exact version title 0.7.3"
+    },
+    {
+      "pass": true,
+      "label": "Preserved and clarified user v0.2.1 correction"
+    },
+    {
+      "pass": true,
+      "label": "First-person narrative"
+    },
+    {
+      "pass": true,
+      "label": "Actual computer-controlled racing features retained"
+    },
+    {
+      "pass": true,
+      "label": "Technical narrative not reduced to a short summary"
+    },
+    {
+      "pass": true,
+      "label": "Kart, character, colour and menu mapping tables unchanged"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 6,000"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 56 airborne"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 203 checks"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 3.332"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 0.211"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 6.465"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 0.218"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 8,927"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 596"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 10.5"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 77.4"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 6.738"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 9.768"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 1.16"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 5.4"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 206"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 135"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 128"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 67.18084"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 1,683"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 20-bone"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 2,765"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 3,165"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 3,523"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 3,985"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 462"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 2,140"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 171.1"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 150.9"
+    },
+    {
+      "pass": true,
+      "label": "Retained technical measurement 138.3"
+    },
+    {
+      "pass": true,
+      "label": "Unchanged metadata/checklist project.godot"
+    },
+    {
+      "pass": true,
+      "label": "Unchanged metadata/checklist export_presets.cfg"
+    },
+    {
+      "pass": true,
+      "label": "Unchanged metadata/checklist scenes/hud.tscn"
+    },
+    {
+      "pass": true,
+      "label": "Unchanged metadata/checklist scripts/app/project_version.gd"
+    },
+    {
+      "pass": true,
+      "label": "Unchanged metadata/checklist docs/testing/ACCEPTANCE_CHECKLIST.md"
+    },
+    {
+      "pass": true,
+      "label": "ASCII dash convention VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "label": "ASCII dash convention AGENTS.md"
+    },
+    {
+      "pass": true,
+      "label": "ASCII dash convention README.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/race-interface.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/README.md#circuits-and-authoring"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> ROADMAP.md#grand-prix-first"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/README.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/controls.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/blender-circuit-workflow.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/playable-alpha.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/controls.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/power-up-mayhem.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/power-up-balancing.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/music.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> CHANGELOG.md#development-history"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/asset-contract.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/kart-collection.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/additional-karts.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/architecture.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/track-reference.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/vertical-stability.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/presentation-investigation.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/race-interface.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/testing/ACCEPTANCE_CHECKLIST.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/v0.3.0-audit.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/acceptance.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> ROADMAP.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/racing-competitors.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> AGENTS.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> AGENTS.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link README.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "label": "ASCII dash convention CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/race-interface.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/version-maintenance.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/additional-karts.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/racer-selection.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/kart-collection.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/roster-integration.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/asset-contract.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/music.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/city-square-transitions.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/city-square-architecture.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/city-square-structure.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/city-square-feedback.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/city-square.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/circuit-gallery.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/figure8-final-polish.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/figure8-stadium.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/figure8-road-reconstruction.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/yoshi-environment.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/figure8-environment.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/blender-road-export.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/circuit-performance.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/figure-8-crossing-fix.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/testing-grounds.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link CHANGELOG.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "label": "ASCII dash convention docs/README.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> ../README.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> ../VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> ../CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> ../ROADMAP.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> validation.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> testing/ACCEPTANCE_CHECKLIST.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> ../AGENTS.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> controls.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> playable-alpha.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> race-interface.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> music.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> racer-selection.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> kart-collection.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> additional-karts.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> asset-contract.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> roster-integration.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> racing-competitors.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> power-up-mayhem.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> power-up-balancing.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> v0.3.0-audit.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> ../ROADMAP.md#grand-prix-first"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> circuit-gallery.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> testing-grounds.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> circuit-performance.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> figure8-stadium.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> figure8-final-polish.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> yoshi-environment.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> city-square.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> blender-circuit-workflow.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> bikini-bottom-workflow-review.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> archive/versioning-through-v0.7.3.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> vertical-stability.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> v0.4.0-audit.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> v0.5.0-audit.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> version-maintenance.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/README.md -> ../VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "label": "ASCII dash convention docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/versioning-policy.md -> ../VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/versioning-policy.md -> ../CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/versioning-policy.md -> ../ROADMAP.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/versioning-policy.md -> ../README.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/versioning-policy.md -> ../docs/README.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/versioning-policy.md -> ../docs/archive/versioning-through-v0.7.3.md"
+    },
+    {
+      "pass": true,
+      "label": "Local link docs/versioning-policy.md -> ../AGENTS.md"
+    }
+  ],
+  "history_words": 5489,
+  "files": {
+    "modified": [
+      "VERSIONING.md",
+      "AGENTS.md",
+      "README.md",
+      "CHANGELOG.md",
+      "docs/README.md",
+      "docs/versioning-policy.md"
+    ],
+    "created": [
+      "artifacts/v073_history_voice_20261130.json"
+    ]
+  },
+  "metadata_changed": false,
+  "gameplay_tests_rerun": false,
+  "git_operations": false,
+  "remaining_issues": []
+}

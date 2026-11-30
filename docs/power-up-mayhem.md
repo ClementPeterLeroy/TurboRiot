@@ -1,4 +1,4 @@
-# v0.5.0-dev — Power-Up Mayhem
+# v0.5.0-dev - Power-Up Mayhem
 
 Unreleased; developer acceptance pending. This milestone preserves the v0.4 racing field and v0.3 ground/presentation fixes. No item 5E, extra circuit, multiplayer, selection screen or persistent item statistics is implemented.
 

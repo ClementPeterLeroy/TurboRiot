@@ -1,0 +1,2452 @@
+{
+  "documents": [
+    {
+      "path": "AGENTS.md",
+      "replacements": 5
+    },
+    {
+      "path": "CHANGELOG.md",
+      "replacements": 42
+    },
+    {
+      "path": "README.md",
+      "replacements": 1
+    },
+    {
+      "path": "ROADMAP.md",
+      "replacements": 14
+    },
+    {
+      "path": "VERSIONING.md",
+      "replacements": 26
+    },
+    {
+      "path": "docs/acceptance.md",
+      "replacements": 4
+    },
+    {
+      "path": "docs/architecture.md",
+      "replacements": 2
+    },
+    {
+      "path": "docs/bikini-bottom-workflow-review.md",
+      "replacements": 10
+    },
+    {
+      "path": "docs/circuit-gallery.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/circuit-performance.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/city-square-feedback.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/city-square-structure.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/city-square.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/controls.md",
+      "replacements": 2
+    },
+    {
+      "path": "docs/figure-8-crossing-fix.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/figure8-environment.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/figure8-final-polish.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/figure8-road-reconstruction.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/figure8-stadium.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/history-sources.md",
+      "replacements": 60
+    },
+    {
+      "path": "docs/kart-collection.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/playable-alpha.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/power-up-balancing.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/power-up-mayhem.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/presentation-investigation.md",
+      "replacements": 5
+    },
+    {
+      "path": "docs/race-interface.md",
+      "replacements": 3
+    },
+    {
+      "path": "docs/racer-selection.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/racing-competitors.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/README.md",
+      "replacements": 2
+    },
+    {
+      "path": "docs/roadmap.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/testing-grounds.md",
+      "replacements": 2
+    },
+    {
+      "path": "docs/track-reference.md",
+      "replacements": 2
+    },
+    {
+      "path": "docs/v0.2.0-audit.md",
+      "replacements": 2
+    },
+    {
+      "path": "docs/v0.3.0-audit.md",
+      "replacements": 3
+    },
+    {
+      "path": "docs/v0.4.0-audit.md",
+      "replacements": 2
+    },
+    {
+      "path": "docs/v0.5.0-audit.md",
+      "replacements": 1
+    },
+    {
+      "path": "docs/validation.md",
+      "replacements": 27
+    },
+    {
+      "path": "docs/version-maintenance.md",
+      "replacements": 2
+    },
+    {
+      "path": "docs/versioning-policy.md",
+      "replacements": 3
+    },
+    {
+      "path": "docs/vertical-stability.md",
+      "replacements": 3
+    },
+    {
+      "path": "docs/yoshi-environment.md",
+      "replacements": 4
+    },
+    {
+      "path": "docs/archive/versioning-through-v0.7.3.md",
+      "replacements": 7
+    },
+    {
+      "path": "docs/testing/ACCEPTANCE_CHECKLIST.md",
+      "replacements": 31
+    }
+  ],
+  "document_count": 43,
+  "replacements": 282,
+  "heading_links_updated": 0,
+  "runtime_label_files": [
+    "scripts/app/project_version.gd",
+    "tests/race_interface_tests.gd"
+  ],
+  "date": "2026-11-30",
+  "version": "0.7.3-dev",
+  "documents_scanned": 52,
+  "remaining_em_dash_documents": [],
+  "current_commit_draft_em_dashes": 0,
+  "commit_history_rewritten": false,
+  "git_commands_used": false,
+  "focused_tests": {
+    "checks": 462,
+    "failures": 0
+  },
+  "validation": {
+    "checks": 548,
+    "failures": 0,
+    "results": [
+      {
+        "pass": true,
+        "label": "No U+2014 remains in maintained documents"
+      },
+      {
+        "pass": true,
+        "label": "Current commit-message draft is clean"
+      },
+      {
+        "pass": true,
+        "label": "Existing interface suite passed"
+      },
+      {
+        "pass": true,
+        "label": "Acceptance content/status changed only in requested punctuation"
+      },
+      {
+        "pass": true,
+        "label": "Development version unchanged"
+      },
+      {
+        "pass": true,
+        "label": "Windows file_version unchanged"
+      },
+      {
+        "pass": true,
+        "label": "Windows product_version unchanged"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/race-interface.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/version-maintenance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/roster-integration.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/music.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/yoshi-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/blender-road-export.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: CHANGELOG.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/race-interface.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/README.md#circuits-and-authoring"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> ROADMAP.md#grand-prix-first"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/README.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/controls.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/blender-circuit-workflow.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/controls.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/music.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> CHANGELOG.md#development-history"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/track-reference.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/race-interface.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/v0.3.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/acceptance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: README.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> docs/versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> docs/testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> docs/README.md#circuits-and-authoring"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> docs/versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: ROADMAP.md -> AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/v0.3.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/track-reference.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/acceptance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/v0.4.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/v0.5.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/yoshi-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/blender-circuit-workflow.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/bikini-bottom-workflow-review.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/blender-road-export.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/music.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/roster-integration.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/race-interface.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/history-sources.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: VERSIONING.md -> docs/testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/acceptance.md -> track-reference.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/acceptance.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/acceptance.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> track-reference.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> v0.5.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/architecture.md -> playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/bikini-bottom-workflow-review.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/bikini-bottom-workflow-review.md -> blender-circuit-workflow.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/circuit-gallery.md -> city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/circuit-gallery.md -> ../artifacts/v061_gallery_1920_1080_1.0.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/circuit-gallery.md -> ../artifacts/v061_gallery_1280_720_1.0.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/circuit-gallery.md -> ../artifacts/v061_gallery_960_540_1.0.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/circuit-gallery.md -> ../artifacts/v061_gallery_1024_768_1.25.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/circuit-gallery.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/circuit-performance.md -> ../artifacts/v061_circuit_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/circuit-performance.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_feedback_house_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_feedback_contact.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_feedback_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_stair_times.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_initial_stair_times.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_avenue.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_fountain.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_city.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-feedback.md -> ../artifacts/v061_city_overview.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-structure.md -> ../artifacts/v061_city_structural_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-structure.md -> ../artifacts/v061_city_structural_diagnosis.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-structure.md -> ../artifacts/v061_city_structure_physics.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square-structure.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_avenue.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_fountain.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_city.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_outer_stairs.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_docks.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_gardens.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_overview.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_top.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_dock_side.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_left_long_stairs.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> ../artifacts/v061_city_right_short_stairs.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/city-square.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/controls.md -> testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/controls.md -> presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/controls.md -> racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/controls.md -> power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/controls.md -> power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/controls.md -> playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure-8-crossing-fix.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure-8-crossing-fix.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure-8-crossing-fix.md -> circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> ../artifacts/v061_figure8_environment_comparison.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> ../artifacts/v061_figure8_environment_baseline.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> ../artifacts/v061_figure8_environment_overview.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> ../artifacts/v061_figure8_environment_bridge.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> ../artifacts/v061_figure8_environment_underpass.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> ../artifacts/v061_figure8_environment_grandstand.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-environment.md -> ../artifacts/v061_figure8_environment_top.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> ../artifacts/v061_final_polish_arch_front.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> ../artifacts/v061_final_polish_arch_back.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> ../artifacts/v061_final_polish_pad_approach.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> ../artifacts/v061_final_polish_pad_exit.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> ../artifacts/v061_final_polish_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> ../artifacts/v061_final_polish_pad_ai.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> ../artifacts/v061_final_polish_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> ../artifacts/v061_final_polish_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-final-polish.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> ../artifacts/figure8_road_before.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> ../artifacts/figure8_road_milestone_a.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> ../artifacts/v061_figure8_milestone_a_top.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> ../artifacts/v061_figure8_milestone_a_overview.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> ../artifacts/v061_figure8_milestone_a_chase.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> ../artifacts/v061_milestone_a_native_figure_8_minimap.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> ../artifacts/v061_figure8_milestone_a_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> ../artifacts/v061_figure8_milestone_a_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-road-reconstruction.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_grid.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_sweeping_corner.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_bridge_approach.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_bridge_deck.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_underpass.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_final_corner.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_overview.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_top.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_bridge_side.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_native_lap.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/figure8-stadium.md -> ../artifacts/v061_stadium_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/acceptance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/archive/versioning-through-v0.7.3.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/bikini-bottom-workflow-review.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/blender-circuit-workflow.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/blender-road-export.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/controls.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/music.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/race-interface.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/README.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/roadmap.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/roster-integration.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/track-reference.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/v0.2.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/v0.3.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/v0.4.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/v0.5.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/version-maintenance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../docs/yoshi-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/history-sources.md -> ../ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/kart-collection.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/kart-collection.md -> ../artifacts/kart_collection_all.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/kart-collection.md -> asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/kart-collection.md -> ../artifacts/kart_collection_metrics.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/kart-collection.md -> ../artifacts/kart_collection_validation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/kart-collection.md -> ../artifacts/kart_collection_clearance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/playable-alpha.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/playable-alpha.md -> ../ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/power-up-balancing.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/power-up-balancing.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/power-up-mayhem.md -> power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/power-up-mayhem.md -> power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/power-up-mayhem.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/presentation-investigation.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/presentation-investigation.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_main_menu_1080.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_main_menu_deep_sea.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_main_menu_540.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_player_hud_1080.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_player_hud_540.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_item_held.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_testing_hud.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_testing_and_debug.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_debug_only.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_overlays_540.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_roulette_fast.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_roulette_slow.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_hud_figure_8.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_hud_yoshi_ds.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_hud_delfino_square_ds.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/race-interface.md -> ../artifacts/v073_validation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_racer_selection_1080.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_racer_selection_540.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_gameplay.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_seven_racers.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_selection_tests.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_capture_lineup.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_music_playback.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_locality_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racer-selection.md -> ../artifacts/v071_roof_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racing-competitors.md -> v0.4.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/racing-competitors.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> ../README.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> history-sources.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> ../ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> ../AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> controls.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> race-interface.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> music.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> roster-integration.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> v0.3.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> ../ROADMAP.md#grand-prix-first"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> yoshi-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> blender-circuit-workflow.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> bikini-bottom-workflow-review.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> archive/versioning-through-v0.7.3.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> v0.4.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> v0.5.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> version-maintenance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/README.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/roadmap.md -> ../ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/roadmap.md -> versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/roadmap.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/roadmap.md -> README.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> blender-circuit-workflow.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing-grounds.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/track-reference.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/v0.2.0-audit.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/v0.2.0-audit.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/v0.3.0-audit.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/v0.3.0-audit.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/v0.4.0-audit.md -> racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/v0.4.0-audit.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/v0.5.0-audit.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/v0.5.0-audit.md -> power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> versioning-policy.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> history-sources.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v073_history_reconstruction_20261130.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v073_documentation_audit_20261130.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> README.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../ROADMAP.md#grand-prix-first"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> race-interface.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> version-maintenance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> additional-karts.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> racer-selection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> kart-collection.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/kart_collection_metrics.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/kart_collection_validation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/kart_collection_clearance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/kart_collection_all.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> roster-integration.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/roster_integration_perf_before_matched.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/roster_integration_perf_after_batched.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/roster_integration_after_batched.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> asset-contract.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> music.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_roof_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_driving.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_structure_physics.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_ai_race_2_7_1_all_ai_baseline.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_before_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_transitions_after_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_architecture_audit.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_architecture_clearance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_architecture_entry_1105.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_architecture_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_architecture_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_architecture_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_architecture_before_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_architecture_after_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_structure_physics.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_structural_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_structural_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_structural_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_structural_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_structural_before_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_structural_after_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_player_launch_0.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_player_launch_1.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_feedback_contact.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_feedback_editor.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_feedback_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_feedback_house_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_stair_times.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_initial_stair_times.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_feedback_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_initial_native_lap.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_diag_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_ai_race_2_7_3_all_ai_items.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_initial_stair_times.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_city_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_final_polish_preservation.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_final_polish_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/v061_stadium_performance.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> yoshi-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> figure8-environment.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> v0.5.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> v0.4.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/competitors_grid.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/competitors_racing.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/competitors_debug.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/competitors_results.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> ../artifacts/corrective_layout.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> v0.3.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> acceptance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/validation.md -> v0.2.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/version-maintenance.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/version-maintenance.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/versioning-policy.md -> ../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/versioning-policy.md -> ../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/versioning-policy.md -> ../ROADMAP.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/versioning-policy.md -> ../README.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/versioning-policy.md -> ../docs/README.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/versioning-policy.md -> ../docs/archive/versioning-through-v0.7.3.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/versioning-policy.md -> ../AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/vertical-stability.md -> figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/vertical-stability.md -> presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/vertical-stability.md -> testing/ACCEPTANCE_CHECKLIST.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/vertical-stability.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/yoshi-environment.md -> ../artifacts/v061_yoshi_environment_comparison.json"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/yoshi-environment.md -> validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/yoshi-environment.md -> ../artifacts/v061_yoshi_environment_overview.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/yoshi-environment.md -> ../artifacts/v061_yoshi_environment_top.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/yoshi-environment.md -> ../artifacts/v061_yoshi_environment_paddock.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/yoshi-environment.md -> ../artifacts/v061_yoshi_environment_tunnel.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/yoshi-environment.md -> ../artifacts/v061_yoshi_environment_gardens.png"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/race-interface.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../CHANGELOG.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../AGENTS.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/figure8-road-reconstruction.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/figure8-stadium.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/figure8-final-polish.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/v0.4.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/v0.5.0-audit.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/archive/versioning-through-v0.7.3.md -> ../../docs/circuit-gallery.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../../VERSIONING.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../acceptance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../track-reference.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../vertical-stability.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../presentation-investigation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../racing-competitors.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../power-up-mayhem.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../power-up-balancing.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../playable-alpha.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../testing-grounds.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../figure-8-crossing-fix.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../circuit-performance.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../validation.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../city-square.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../city-square-feedback.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../city-square-structure.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../city-square-architecture.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../city-square-transitions.md"
+      },
+      {
+        "pass": true,
+        "label": "Current document link valid: docs/testing/ACCEPTANCE_CHECKLIST.md -> ../validation.md"
+      }
+    ]
+  },
+  "created": [
+    "artifacts/v073_punctuation_20261130.json"
+  ],
+  "modified": [
+    "AGENTS.md",
+    "CHANGELOG.md",
+    "README.md",
+    "ROADMAP.md",
+    "VERSIONING.md",
+    "docs/acceptance.md",
+    "docs/architecture.md",
+    "docs/bikini-bottom-workflow-review.md",
+    "docs/circuit-gallery.md",
+    "docs/circuit-performance.md",
+    "docs/city-square-feedback.md",
+    "docs/city-square-structure.md",
+    "docs/city-square.md",
+    "docs/controls.md",
+    "docs/figure-8-crossing-fix.md",
+    "docs/figure8-environment.md",
+    "docs/figure8-final-polish.md",
+    "docs/figure8-road-reconstruction.md",
+    "docs/figure8-stadium.md",
+    "docs/history-sources.md",
+    "docs/kart-collection.md",
+    "docs/playable-alpha.md",
+    "docs/power-up-balancing.md",
+    "docs/power-up-mayhem.md",
+    "docs/presentation-investigation.md",
+    "docs/race-interface.md",
+    "docs/racer-selection.md",
+    "docs/racing-competitors.md",
+    "docs/README.md",
+    "docs/roadmap.md",
+    "docs/testing-grounds.md",
+    "docs/track-reference.md",
+    "docs/v0.2.0-audit.md",
+    "docs/v0.3.0-audit.md",
+    "docs/v0.4.0-audit.md",
+    "docs/v0.5.0-audit.md",
+    "docs/validation.md",
+    "docs/version-maintenance.md",
+    "docs/versioning-policy.md",
+    "docs/vertical-stability.md",
+    "docs/yoshi-environment.md",
+    "docs/archive/versioning-through-v0.7.3.md",
+    "docs/testing/ACCEPTANCE_CHECKLIST.md",
+    "scripts/app/project_version.gd",
+    "tests/race_interface_tests.gd"
+  ],
+  "metadata_checked": [
+    "project.godot",
+    "export_presets.cfg",
+    "scenes/hud.tscn",
+    "scripts/app/project_version.gd"
+  ],
+  "other_current_document_edits_preserved": [
+    "VERSIONING.md"
+  ],
+  "preexisting_missing_links": []
+}

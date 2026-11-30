@@ -1,6 +1,6 @@
-# v0.6.1-dev — Circuit Selection & First Testing Grounds
+# v0.6.1-dev - Circuit Selection & First Testing Grounds
 
-## City Square extension — 2026-11-27
+## City Square extension - 2026-11-27
 
 The initial delivery/audit below retains its historical three-circuit scope. There are now **four playable definitions**, including City Square under the existing reserved `delfino_square_ds` ID. AuthoredCircuit preserves native imported surfaces rather than rebuilding a road ribbon; shared branch station mapping supports the two stair streets and both fountain approaches. [Authoring assets, scene hierarchy, recovery, tests and limitations](city-square.md). City Square remains Unreleased pending acceptance, with route-time balance and traffic reliability outstanding. Legend Park and Riot Arena remain deferred.
 

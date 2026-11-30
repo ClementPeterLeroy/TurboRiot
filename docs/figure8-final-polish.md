@@ -1,4 +1,4 @@
-# Circuit 8 — final branding and two speed pads
+# Circuit 8 - final branding and two speed pads
 
 2026-11-26. The developer approved the stadium/environment reconstruction and artistic direction, then requested only these two improvements. **Version remains 0.6.1-dev, Unreleased.** This approval is not a release or a reconstruction of individual manual/device test results.
 

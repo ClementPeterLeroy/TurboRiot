@@ -1,4 +1,4 @@
-# Bikini Bottom Grand Prix — workflow review
+# Bikini Bottom Grand Prix - workflow review
 
 2026-11-12. Repository and import-configuration inspection only. No Blender files, model placement, scene, collision, import settings or gameplay code changed. This report does not claim a fresh reimport, race validation or 1080p benchmark. Version remains v0.6.1-dev, Unreleased.
 
@@ -54,16 +54,16 @@ Use one reusable circuit wrapper plus a separate shared test/race host:
 
 ```text
 SharedRaceOrTestHost
-  Circuit — native reusable wrapper
+  Circuit - native reusable wrapper
     Environment
-      BlenderEnvironment — exactly one imported source instance
-    TrackPhysics — bindings and generated/simplified collision as appropriate
-    RaceData — Route, StartingGrid, Checkpoints, Recovery, Bounds
-    Features — item rows, pads, launch bindings
-    Lighting — optional circuit-specific configuration
-  Kart / AI field       — existing shared systems
-  RaceManager           — existing shared system
-  ChaseCamera / HUD     — existing shared systems
+      BlenderEnvironment - exactly one imported source instance
+    TrackPhysics - bindings and generated/simplified collision as appropriate
+    RaceData - Route, StartingGrid, Checkpoints, Recovery, Bounds
+    Features - item rows, pads, launch bindings
+    Lighting - optional circuit-specific configuration
+  Kart / AI field       - existing shared systems
+  RaceManager           - existing shared system
+  ChaseCamera / HUD     - existing shared systems
 ```
 
 The supplied conceptual hierarchy places KartInstances and LapDetection inside the circuit. Make clear that lap detection delegates to the existing race system and that the reusable circuit does not create its own kart field. Otherwise loading it into the shared race host risks duplicate racers/managers. Keep a single effective WorldEnvironment/sun configuration; avoid importing Blender lights on top of shared and circuit lighting.

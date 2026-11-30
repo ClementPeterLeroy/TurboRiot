@@ -1,6 +1,6 @@
 # Circuit 01: corrected geometry and corridor authoring
 
-This documents **v0.3.1 — Corrective Patch**, following **v0.3.0-dev — Arcade Handling**. Both remain Unreleased, pending developer acceptance. Runtime build identifiers remain unchanged; see [versioning](../VERSIONING.md). All three supplied images were inspected at their actual private `references/` location: `Mario_circuit_1_overhead.png`, `Mario_circuit_1_visual_aid1.png` and `reference_sheet.jpeg`. The suggested `docs/references/circuit_01/` directory is absent. The overhead governs placement; the other two guide primitive appearance/materials. No game resource loads a reference image.
+This documents **v0.3.1 - Corrective Patch**, following **v0.3.0-dev - Arcade Handling**. Both remain Unreleased, pending developer acceptance. Runtime build identifiers remain unchanged; see [versioning](../VERSIONING.md). All three supplied images were inspected at their actual private `references/` location: `Mario_circuit_1_overhead.png`, `Mario_circuit_1_visual_aid1.png` and `reference_sheet.jpeg`. The suggested `docs/references/circuit_01/` directory is absent. The overhead governs placement; the other two guide primitive appearance/materials. No game resource loads a reference image.
 
 ## Coordinate mapping and source files
 

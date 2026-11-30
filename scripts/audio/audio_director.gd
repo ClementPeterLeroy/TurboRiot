@@ -3,8 +3,9 @@ extends Node
 const EVENTS := [&"navigate", &"confirm", &"back", &"countdown", &"go", &"engine", &"drift", &"drift_loop",
 	&"mini_turbo", &"boost_pad", &"mushroom", &"collision", &"pickup", &"item_use", &"item_hit", &"lap", &"finish"]
 var race: RaceManager
-var engine := AudioStreamPlayer.new()
-var drift_loop := AudioStreamPlayer.new()
+var kart_audio := KartAudio.new()
+var engine: AudioStreamPlayer = kart_audio.engine
+var drift_loop: AudioStreamPlayer = kart_audio.sliding
 var events := {} # Transient diagnostics, never persisted.
 var _voices: Array[AudioStreamPlayer] = []
 var _ui_voices: Array[AudioStreamPlayer] = []
@@ -14,17 +15,13 @@ var _clock := 0.0
 var _voice := 0
 var _ui_voice := 0
 var _countdown := -1
-var _boost_source: StringName = &""
-var _boost_serial := 0
-var _drifting := false
 var _paused := false
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	MusicController.ensure_buses()
-	for player in [engine, drift_loop]: add_child(player)
-	engine.bus = "Effects"
-	drift_loop.bus = "Effects"
+	add_child(kart_audio)
+	kart_audio.cue_triggered.connect(_on_kart_cue)
 	for i in 12:
 		var player := AudioStreamPlayer.new()
 		player.bus = "Effects"
@@ -36,11 +33,9 @@ func _ready() -> void:
 		player.bus = "Effects"
 		add_child(player)
 		_ui_voices.append(player)
-	if DisplayServer.get_name() != "headless":
-		engine.stream = RiotSounds.sound(&"engine")
-		drift_loop.stream = RiotSounds.sound(&"drift_loop")
 
 func play(event: StringName, at: Variant = null) -> void:
+	if event in [&"engine", &"drift_loop", &"drift", &"mini_turbo"]: return # Owned by authoritative kart audio.
 	if _clock < float(_cooldowns.get(event, -1)): return
 	var gain := 1.0
 	if at is Vector3 and is_instance_valid(race):
@@ -66,16 +61,14 @@ func bind_race(value: RaceManager, items: ItemSystem) -> void:
 	unbind_race()
 	race = value
 	_countdown = -1
-	_boost_source = &""
-	_boost_serial = 0
-	_drifting = false
 	_connect_event(race.session.state_changed, _on_state)
 	_connect_event(race.session.lap_completed, func(_lap: int, _time: float) -> void: play(&"lap"))
 	_connect_event(items.sound_requested, func(event: StringName, at: Vector3) -> void: play(event, at))
 	if not items.enabled:
 		_connect_event(race.get_node("KartContacts").impact, func(at: Vector3, _strength: float) -> void: play(&"collision", at))
 	_connect_event(race.kart.wall_impacted, func(_strength: float) -> void: play(&"collision"))
-	if DisplayServer.get_name() != "headless": engine.play()
+	kart_audio.bind(race.kart)
+	kart_audio.set_active(race.session.state != RaceSession.State.FINISHED)
 
 func unbind_race() -> void:
 	for connection in _connections:
@@ -84,25 +77,20 @@ func unbind_race() -> void:
 	_connections.clear()
 	race = null
 	_paused = false
-	engine.stop()
-	drift_loop.stop()
-	engine.stream_paused = false
-	drift_loop.stream_paused = false
+	kart_audio.unbind()
 	for voice in _voices: voice.stop()
 	_cooldowns.clear()
 
 func pause_audio(value: bool) -> void:
 	_paused = value
-	engine.stream_paused = value
-	drift_loop.stream_paused = value
+	kart_audio.pause_audio(value)
 	for voice in _voices: voice.stop()
 
 func _on_state(state: RaceSession.State) -> void:
+	kart_audio.set_active(state != RaceSession.State.FINISHED)
 	if state == RaceSession.State.RACING: play(&"go")
 	if state == RaceSession.State.FINISHED:
 		play(&"finish")
-		engine.stop()
-		drift_loop.stop()
 
 func _process(delta: float) -> void:
 	_clock += delta
@@ -112,20 +100,15 @@ func _process(delta: float) -> void:
 		if count > 0 and count != _countdown:
 			_countdown = count
 			play(&"countdown")
-	var kart := race.kart
-	var speed := Vector2(kart.velocity.x, kart.velocity.z).length()
-	engine.pitch_scale = clampf(0.8 + speed / kart.config.max_forward_speed * 1.4, 0.6, 2.8)
-	engine.volume_db = -28 + clampf(speed / 22, 0, 1) * 10 + kart.current_command.throttle * 3
-	if kart.drift.active and not _drifting: play(&"drift")
-	if kart.drift.active and not drift_loop.playing and DisplayServer.get_name() != "headless": drift_loop.play()
-	if not kart.drift.active: drift_loop.stop()
-	_drifting = kart.drift.active
-	if kart.boost.active() and (kart.boost.source != _boost_source or kart.boost.activation_serial != _boost_serial): play(kart.boost.source)
-	_boost_source = kart.boost.source if kart.boost.active() else &""
-	_boost_serial = kart.boost.activation_serial
+	kart_audio.observe_events()
 
 func _exit_tree() -> void:
 	unbind_race()
-	for player in [engine, drift_loop] + _voices + _ui_voices:
+	for player in _voices + _ui_voices:
 		player.stop()
 		player.stream = null
+
+func _on_kart_cue(event: StringName) -> void:
+	if event in [&"drift", &"mini_turbo"]:
+		events[event] = int(events.get(event, 0)) + 1
+	else: play(event)

@@ -1,4 +1,4 @@
-# Circuit 8 reconstruction — Milestone A
+# Circuit 8 reconstruction - Milestone A
 
 2026-11-26. **v0.6.1-dev, Unreleased; developer visual/driving acceptance pending.** Only the road study is implemented. Terrain/bridge structure (B), stadium architecture (C), and final safety/art polish (D) remain future work, in that order.
 

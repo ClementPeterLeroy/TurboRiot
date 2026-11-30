@@ -1,4 +1,4 @@
-# v0.6.1-dev — Figure-8 false-wall correction
+# v0.6.1-dev - Figure-8 false-wall correction
 
 Unreleased, pending developer acceptance. This fixes the reported sudden stop while driving over the Figure-8 upper crossing, within the existing v0.6.1 patch.
 

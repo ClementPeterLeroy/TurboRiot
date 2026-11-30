@@ -1,4 +1,4 @@
-# City Square — annotated structural refinements
+# City Square - annotated structural refinements
 
 2026-11-27. **v0.6.1-dev, Unreleased, pending developer acceptance.** Implements `feedback_city_square.png` in the private reference layout folder. No decoration pass, circuit redesign or new milestone is introduced.
 

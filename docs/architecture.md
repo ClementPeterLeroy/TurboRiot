@@ -1,6 +1,6 @@
 # Architecture and editing
 
-Applies to **v0.6.1-dev - Circuit Selection & First Testing Grounds**, Unreleased and pending developer acceptance. Earlier implementation/validation records remain preserved.
+Current integration applies to **v0.7.4-dev - Sound of Speed**, Unreleased and pending developer acceptance. Earlier implementation/validation records remain preserved.
 
 ## Scene composition
 
@@ -10,9 +10,9 @@ CircuitMap caches its display-sized route and projection until configuration or 
 
 v0.6.1 introduces TrackDefinition/TrackRegistry at the application loading boundary. RaceSetup carries a validated circuit ID; geometry scenes provide the route/gates/terrain while the same main scene and RaceManager own gameplay. CircuitMap uses that route for previews and live racer markers. See [Testing Grounds architecture and reference audit](testing-grounds.md) for loading order, tracing, elevation assumptions and circuit-specific item placement.
 
-`app.tscn` is the application entry: TurboApplication owns one AlphaMenu, AudioDirector, AppSettings, coherent RaceSetup copies and one disposable PAUSABLE gameplay subtree. UI/audio processing remains ALWAYS so pause freezes world simulation without blocking navigation. No autoload is introduced.
+`app.tscn` is the application entry: TurboApplication owns one AlphaMenu, AudioDirector, AppSettings, coherent RaceSetup copies and one disposable PAUSABLE gameplay subtree. UI processing and AudioDirector remain ALWAYS so pause freezes world simulation without blocking navigation. KartAudio is PAUSABLE, observes authoritative state after movement/race/items at physics priority 30 and also accepts event-only observation without advancing clocks twice. MusicManager is the existing persistent music autoload. See [Sound of Speed](sound-of-speed.md).
 
-The reusable `main.tscn` composes Track, Environment, TrackFeatures, Kart, RaceManager, Items, ChaseCamera, HUD, sky and sun. `main.gd` routes start/restart/recover/exit actions. RaceManager derives the initial spawn and orchestrates race rules without implementing kart physics or camera math. There are no autoloads. Physics runs at the default 60 Hz; camera, visual feedback and HUD update on rendered frames.
+The reusable `main.tscn` composes Track, Environment, TrackFeatures, Kart, RaceManager, Items, ChaseCamera, HUD, sky and sun. `main.gd` routes start/restart/recover/exit actions. RaceManager derives the initial spawn and orchestrates race rules without implementing kart physics or camera math. Standalone F6 creates one AudioDirector and delegates item cues to it; managed scenes use the application-owned director. MusicManager remains the existing autoload. Physics runs at the default 60 Hz; camera, visual feedback and HUD update on rendered frames.
 
 `kart.tscn` contains a CharacterBody3D, compound collision hull, primitive visual chassis/nose/seat/helmet, four wheel pivots with spinning tyre children, PlayerInput, Recovery and Inventory. The upper box retains broad side contacts; two native spheres form a rounded lower contact surface. Combined bounds remain 1.25 × 0.75 × 2.1 m. This prevents the sharp underside catching Figure-8 incline seams; see [crossing correction](figure-8-crossing-fix.md). The front is local **-Z**; AI chassis/nose materials receive distinct colours without changing meshes or collision. Body layer 2 uses mask 3 to collide with static world layer 1 and other kart bodies. Finished/DNF bodies use world-only collision until restart. Layer 4 (bit mask 8) is reserved for non-solid surface regions/triggers. Wheel animation and body lean/pitch are cosmetic, not suspension or physical body rotation.
 
@@ -124,7 +124,7 @@ Every supported teleport emits `reset_performed`, which also resamples RaceManag
 
 `BarrierMesh` creates one unit mesh with four triangles per faceted face. The raised face centers and vertex shades form an X; no reference texture is used. Blocks share one mesh in four MultiMesh colour batches (plus shadow-pass work). The faceted triangles are never used for collision.
 
-## Outer barriers and runoff — v0.3.1 Corrective Patch
+## Outer barriers and runoff - v0.3.1 Corrective Patch
 
 The source circuit now uses independent `BarrierRun` resources: a stepped outer perimeter and the reference T-shaped infield fence. These are polylines in local metres, not asphalt offsets. The 14.4 m ribbon and smoothed Bézier centerline were re-proportioned from the overhead at 0.18 m/pixel. See [track-reference.md](track-reference.md) for coordinate mapping, landmarks, gaps and constraints.
 
@@ -148,7 +148,7 @@ Ordinary ground movement requests horizontal velocity plus the existing world-do
 
 Godot API reference: [Curve3D](https://docs.godotengine.org/en/stable/classes/class_curve3d.html), [editor tool scripts](https://docs.godotengine.org/en/stable/tutorials/plugins/running_code_in_the_editor.html).
 
-## Racing competitors — v0.4.0
+## Racing competitors - v0.4.0
 
 `AIInput` extends DrivingInput and returns DrivingCommand, sharing unmodified KartController/KartConfig/handling with humans. A cached RacingLine samples world position/tangent/curvature/corridor roughly every 2 m. Bounded-neighborhood continuous projection, speed-based pure-pursuit lookahead, curvature/braking-horizon speed planning and rate-limited steering avoid waypoint zigzags. Three AIDriverProfile resources vary decision competence without physical advantages or rubber-banding. Drift/mini-turbo and recovery use existing eligibility/cooldown rules.
 

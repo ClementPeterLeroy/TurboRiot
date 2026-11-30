@@ -1,4 +1,4 @@
-# City Square — avenue, street and checkpoint corrections
+# City Square - avenue, street and checkpoint corrections
 
 2026-11-27. **0.6.1-dev, Unreleased, pending developer acceptance.** The developer approved the house designs and requested editor stability, avenue access, wider joined street frontages, finish-line contact and broader checkpoints. No milestone or release is advanced.
 

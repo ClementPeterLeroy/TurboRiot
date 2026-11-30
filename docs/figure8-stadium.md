@@ -1,4 +1,4 @@
-# Circuit 8 — stadium environment and immersion
+# Circuit 8 - stadium environment and immersion
 
 2026-11-26. **v0.6.1-dev, Unreleased; developer artistic/driving acceptance pending.** The developer approved continuing beyond the road study. This implements the requested bridge, stands, pit/control complex, safety/perimeter, materials/signage and validation stages. No road reconstruction, kart physics changes, version increment or Git mutations.
 

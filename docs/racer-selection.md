@@ -1,4 +1,4 @@
-# v0.7.2 — Character selection and AI identity implementation
+# v0.7.2 - Character selection and AI identity implementation
 
 **Asset update, 2026-11-29:** [Alleycat and Sovereign are now produced](additional-karts.md) and referenced by the existing Kat/Baron data entries. The temporary kart remains only a safety fallback. The initial v0.7.2 results/Grand Prix limitations below retain their historical context; selection/AI code was not changed for this asset update.
 

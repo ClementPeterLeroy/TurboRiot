@@ -1,4 +1,4 @@
-# v0.7.2 — Character selection and AI identity implementation: maintenance
+# v0.7.2 - Character selection and AI identity implementation: maintenance
 
 2026-11-29. **Historical v0.7.2-dev maintenance record, not a release.** The developer subsequently supplied the exact canonical titles in [VERSIONING.md](../VERSIONING.md); current runtime development is v0.7.3.
 This task corrects development classification and documentation; it changes no
@@ -63,4 +63,4 @@ Grand Prix sequencing/points UI remains absent. The environment's known Windows
 certificate-store warning is unrelated to the metadata change. No Git commands
 or GitHub operations were performed.
 
-Historical proposed title, corrected to the developer's wording: **v0.7.2 — Character selection and AI identity implementation**.
+Historical proposed title, corrected to the developer's wording: **v0.7.2 - Character selection and AI identity implementation**.

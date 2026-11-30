@@ -1,0 +1,79 @@
+{
+	"checks": 59,
+	"failures": 0,
+	"manual_listening_accepted": false,
+	"metrics": [
+		{
+			"frames": 16384,
+			"master_peak": 0.0382365509867668,
+			"master_rms": 0.00673039236141102,
+			"stage": "idle with racing music"
+		},
+		{
+			"frames": 24576,
+			"master_peak": 0.0825251340866089,
+			"master_rms": 0.0186065863032148,
+			"stage": "maximum cruising speed with music"
+		},
+		{
+			"frames": 8192,
+			"master_peak": 0.0741515383124352,
+			"master_rms": 0.0199577023573555,
+			"stage": "drift ignition"
+		},
+		{
+			"frames": 28672,
+			"master_peak": 0.0998257920145988,
+			"master_rms": 0.021227284928339,
+			"stage": "drift charge 0.0"
+		},
+		{
+			"frames": 28672,
+			"master_peak": 0.118235483765602,
+			"master_rms": 0.0220652642004748,
+			"stage": "drift charge 1.0"
+		},
+		{
+			"frames": 28672,
+			"master_peak": 0.095177136361599,
+			"master_rms": 0.022195490353956,
+			"stage": "drift charge 2.0"
+		},
+		{
+			"frames": 28672,
+			"master_peak": 0.0994570180773735,
+			"master_rms": 0.0224076230371079,
+			"stage": "drift charge 3.5"
+		},
+		{
+			"held": 4.5081875,
+			"pause_engine_saved": 4.5081875,
+			"same_decoder": true
+		},
+		{
+			"frames": 8192,
+			"master_peak": 0.0829597264528275,
+			"master_rms": 0.0222863633608298,
+			"stage": "accepted mini-turbo with music"
+		},
+		{
+			"frames": 12288,
+			"master_peak": 0.0139388293027878,
+			"master_rms": 0.00414516976247977,
+			"stage": "effects volume 0.15"
+		},
+		{
+			"frames": 12288,
+			"master_peak": 0.0768505334854126,
+			"master_rms": 0.0199042717497166,
+			"stage": "effects volume 0.7"
+		},
+		{
+			"frames": 8192,
+			"master_peak": 0.0,
+			"master_rms": 0.0,
+			"stage": "muted effects and music"
+		}
+	],
+	"real_time_mixer": true
+}

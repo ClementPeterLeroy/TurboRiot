@@ -1,4 +1,4 @@
-# v0.6.1-dev — circuit racing performance correction
+# v0.6.1-dev - circuit racing performance correction
 
 2026-11-11. Unreleased, pending developer acceptance. Version remains `0.6.1-dev` / Windows `0.6.1.0`.
 

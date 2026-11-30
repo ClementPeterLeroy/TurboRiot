@@ -1,33 +1,57 @@
 # Turbo Riot roadmap
 
-**Current development patch: v0.7.3-dev - Race Interface**, within Brand & Game Identity. Unreleased pending developer acceptance. Clean player HUD, independent F2/F3 telemetry, predetermined item roulette and the official-logo/six-kart home showcase are implemented; validation and manual status are recorded in [Race Interface](docs/race-interface.md). The eight identities/karts and all prior release/acceptance history remain preserved; the latest developer-reported released baseline remains v0.3.2.
+**Current development: v0.7.4-dev - Sound of Speed**, Unreleased pending developer acceptance. The [history](VERSIONING.md) records the complete development chronology; [CHANGELOG.md](CHANGELOG.md) retains technical entries; [version policy](docs/versioning-policy.md) owns metadata conventions and exact titles. This roadmap describes scope and priorities, not releases.
 
-| Milestone | Scope |
+## Established milestone scope
+
+These milestones retain their existing scope and evidence. Detailed implementation and pending acceptance belong to the changelog and [cumulative checklist](docs/testing/ACCEPTANCE_CHECKLIST.md), rather than being duplicated here.
+
+| Milestone | Preserved scope |
 | --- | --- |
-| **v0.1.0 — First Drive** | Existing baseline: arcade kart, independent input/camera, editable reference circuit, environment, HUD, tests and docs. |
-| **v0.2.0 — Race Foundations** | Developer-accepted baseline: single-player time trial, READY/countdown/racing/results, ordered directional checkpoints, three laps, timing, checkpoint-based recovery, restart, reference environment refinement. Preserve its ten manual checks as regression requirements. |
-| **v0.3.0-dev — Arcade Handling** | Implemented in the v0.3.x baseline: independent segment-specific barriers/runoff, optional openings and outer perimeter; surface-dependent acceleration/grip/speed; controlled drifting and three mini-turbo tiers; shared temporary boosts and pads; an optional runoff ramp, airborne momentum/steering and stable landing; feedback, tuning and cumulative regressions. The geometry prerequisite is implemented before physics. Original development/acceptance history is preserved in the changelog and checklist. |
-| **v0.4.0 — Racing Competitors** | Implemented competitor baseline: one human/six configurable AI, shared kart physics, cached racing-line pursuit, curvature braking, three difficulty profiles, traffic passing, independent progress/recovery, staggered grid, live positions/results/DNF and optional AI-only/debug validation. Manual acceptance pending. |
-| **v0.5.0 — Power-Up Mayhem** | Implemented power-up baseline: controlled kart-to-kart momentum exchange; boost-pad initial impulse without control lock; Mushroom (5A), Red Shell (5B), Green Shell (5C), Banana (5D); shared player/AI inventory; exactly three blue-marker rows of four loot boxes. **5E reserved/deferred.** Manual acceptance pending. |
-| **v0.6.0 — Playable Alpha** | Implemented alpha baseline: complete single-player menu/race flow, Quick Race/Time Trial configuration, pause/results/settings, modular audio and broader device/display testing. **No new circuits or track-framework redesign.** Manual acceptance pending. |
-| **v0.6.1 — Circuit Selection & First Testing Grounds** | Initial delivery: circuit selection, shared definitions/loading/minimaps and two new beta test circuits without finished environments: Figure-8 and GCN Yoshi Circuit (DS), with collision/checkpoints/AI and racing FPS-drop/crossing corrections. Subsequent work includes Circuit 8/Serpent Coast environments and City Square initial construction with authored surfaces, reusable houses, two stair streets, docks and branch-aware racing/recovery. City Square time balance and traffic reliability remain beta tuning work. Legend Park/GCN Baby Park and Riot Arena/Wario Stadium remain deferred. Educational reference environments are not distributed original game content. Original circuit development remains required within Testing Grounds; no implementation in v0.6.0. |
-| **v0.7.0 — Menu and Music System Update** | Original characters, karts, visual identity, original environments and audio. Replace the educational reference circuit for distribution. Includes Graffiti Speed logo/TR icon and Graffiti Impact paint-splash startup animation. The broader Game Identity scope is preserved through v0.7.1 — Character Selection & AI Roster System, v0.7.2 — Character selection and AI identity implementation, and v0.7.3 — Race Interface; eight fixed identities, Choose Racer, event lineups and HUD/menu presentation are implemented; final artwork and actual Grand Prix sequencing/points UI are not implied. |
-| **v0.8.0 — Multiplayer Foundations** | Networking approach, synchronization and multiplayer prototype. |
-| **v0.9.0 — Beta & Balancing** | Performance, stability, accessibility, content polish and competitive balance. |
-| **v1.0.0 — First Release** | Release-ready original content, tested builds, onboarding and packaging. |
+| v0.1.0 - First Drive | Basic driving, input/camera, reference circuit, environment, HUD and tests. |
+| v0.2.0 - Race Foundations | Developer-accepted race/countdown/checkpoints/laps/timing/results/recovery baseline; preserve its ten checks. |
+| v0.3.x - Arcade Handling | Separate boundaries/runoff before terrain response; drifting, mini-turbos, boosts/pads, ramps, stable ground/jump/camera presentation and corrections. |
+| v0.4.0 - Racing Competitors | Shared human/AI physics, difficulty, navigation/passing, progress/recovery, positions/results/DNF. |
+| v0.5.0 - Power-Up Mayhem | Momentum exchange, shared inventory, Mushroom/Red Shell/Green Shell/Banana (5A-5D), feedback and balancing; 5E reserved. |
+| v0.6.0 - Playable Alpha | Cohesive Quick Race/Time Trial application, configuration, pause/results/settings/audio. New circuit/framework work belongs to v0.6.1. |
+| v0.6.1 - Circuit Selection & First Testing Grounds | Circuit gallery, two initial beta circuits without finished environments, FPS/crossing corrections, subsequent Circuit 8/Serpent Coast/City Square environments and Blender/imported sandbox work. |
+| v0.7 - Game Identity | Original identity/assets, branding and presentation. v0.7.0 Menu and Music System Update; v0.7.1 Character Selection & AI Roster System; v0.7.2 Character selection and AI identity implementation; v0.7.3 Race Interface; v0.7.4 Sound of Speed (recorded local engine/drift feedback). Original distribution-ready content remains required. |
 
-The approved scope amendment moves all new circuit/framework work from v0.6.0 to v0.6.1. v0.6.0 integrates the existing circuit and preserves handling, ground/presentation fixes, AI, power-ups and race rules. Item 5E, extra power-ups, shields/shockwaves, networking, split-screen, kart selection, persistent records/item statistics and full v0.7 visual branding remain excluded. Unrelated future milestones retain their scope.
+The latest developer-reported released baseline remains v0.3.2. Later implementation does not establish acceptance. Current racing entry points are Quick Race and Time Trial; a complete Grand Prix mode is not implemented in this checkout.
 
-Historical v0.3.0 handling and v0.3.1 reference/corridor/pad/trunk corrections remain recorded in CHANGELOG.md. The developer-reported v0.3.2 baseline is not silently retagged or assigned a new historical build identifier.
+<a id="grand-prix-first"></a>
+## Grand Prix first
 
-Circuit 8 reconstruction within v0.6.1 proceeds through **A: road**, **B: terrain and bridge structure**, **C: curved stadium and pits**, **D: safety and visual polish**. All stages are implemented; the developer approved the stadium/environment reconstruction and artistic direction in the final-polish brief. Only the official arch logo and two speed pads were added in that [final pass](docs/figure8-final-polish.md), pending its acceptance. Both the earlier assembly and road study remain archived. See [road audit](docs/figure8-road-reconstruction.md) and [stadium evidence](docs/figure8-stadium.md). Release acceptance and future milestone numbering/scope remain unchanged.
+**Approved priority change, 2026-11-30:** prioritize Grand Prix and reschedule multiplayer after it. Major new circuit/environment expansion is paused until Classic race/cup readiness is validated. Permit only integration and fixes needed to reach that gate; do not start four additional circuits first.
 
-## Acceptance and regression policy
+| Order | Planned work | Completion gate |
+| --- | --- | --- |
+| 1 | Confirm the four intended Classic circuits and bring their race packages to readiness. | Each has authoritative route/checkpoints, grid/recovery, collision support, usable items and reliable full-grid races. A Blender driving sandbox alone does not pass. |
+| 2 | Complete Classic Grand Prix foundations: explicit cup sequence, points/standings and correct transitions/results using the existing identity/event APIs. | A full championship can actually finish; its lineup persists; restart, abandonment and race/final results behave correctly. |
+| 3 | Validate Classic end to end before content expansion. | Developer accepts all four circuits and the complete championship, with AI, checkpoints/items, high-speed presentation and performance regressions recorded. |
+| 4 | Resume the deferred Deluxe expansion and other planned v0.8 content. | Expansion starts only after the Classic gate; four additional circuit identities and their acceptance scope must be confirmed. |
 
-Keep the exact v0.2.0 ten-check baseline in [docs/testing/ACCEPTANCE_CHECKLIST.md](docs/testing/ACCEPTANCE_CHECKLIST.md) and rerun it for every subsequent patch. The prior [runoff procedures](docs/acceptance.md) are retained. Extend the canonical checklist with stable new criteria for each patch; do not replace or silently delete existing checks. Record developer-reported manual results separately from automated results and Codex inspection. Each subsequent patch requires its baseline regressions plus its new criteria to pass before developer acceptance. Never mark a new patch as released before that acceptance.
+Classic membership is not inferred from the current four-card gallery; it awaits explicit confirmation. Authoring status and current gallery availability are listed in [the documentation index](docs/README.md#circuits-and-authoring).
 
-Actual implementation changes belong in CHANGELOG.md under Unreleased; future work belongs here. Version conventions belong in VERSIONING.md. Change this roadmap only when scope, priorities or testing policy change. All automated version-control operations are prohibited, including Git reads, staging, commits, pushes, tags, branches, releases and GitHub actions. The developer manages version control manually in VS Code; see [AGENTS.md](AGENTS.md).
+The draft calls its earlier intended gate **v0.6.2 - Classic Grand Prix Validation**. No corresponding completed implementation/release was located. Preserve that proposal for traceability, not as a retrospective release or an instruction to downgrade the current runtime. Assign the next implementation patch explicitly when work begins.
 
-## Character-production deferral - 2026-11-29
+## Future milestones and deferrals
 
-The additional-kart brief explicitly defers character modelling to v0.8. All eight karts now exist; the existing temporary driver remains unchanged. This records the user-directed deferral without removing the previously agreed v0.8 networking milestone or claiming that either scope is implemented. Detailed v0.8 sequencing remains future work. See [additional kart delivery](docs/additional-karts.md).
+| Milestone | Scope and dependency |
+| --- | --- |
+| **v0.8.0 - Grand Prix & Deluxe Expansion (planned)** | Grand Prix is the first priority. Validate Classic before the deferred four-circuit Deluxe expansion. The existing character-art deferral to v0.8 remains; all eight kart models exist, but additional character models are not claimed complete. Detailed sequencing is planning work. |
+| **After Grand Prix - Multiplayer Foundations; version unassigned** | Preserve the former v0.8 networking scope: networking approach, synchronization and prototype. Rescheduled by the developer on 2026-11-30; no replacement version number or completed networking implementation is invented. |
+| **v0.9.0 - Beta & Balancing** | Preserve performance, stability, accessibility, polish and competitive balance. Confirm the detailed multiplayer/beta schedule before assigning its rescheduled version. |
+| **v1.0.0 - First Release** | Original distribution-ready content, tested builds, onboarding and packaging. No release implied by this plan. |
+
+Legend Park and the Anemone Rift working-title prototype require catalog/race readiness if chosen for Classic. Riot Arena remains deferred. The draft's carnival/underwater artistic progress and manual lap reports are recorded as developer reports, not discarded or promoted to independent automated acceptance. Internal scene/circuit IDs remain unchanged.
+
+Circuit 8's road/bridge/stadium/polish history and its developer-approved environmental direction remain preserved in the [stadium](docs/figure8-stadium.md) and [final-polish](docs/figure8-final-polish.md) evidence. Subsequent final-pass/release acceptance is not inferred. Grand Prix priority does not revoke previous artistic approvals.
+
+Item 5E, extra items, shields/shockwaves, split-screen, free kart selection, persistent records/statistics and neural-network AI remain outside the current implemented scope. New content, multiplayer and character artwork must be explicitly scoped in future tasks.
+
+## Acceptance and maintenance
+
+Keep all **356** cumulative acceptance checks and their recorded results, including the exact v0.2.0 ten-check baseline. Add stable criteria for each behavioural patch and rerun relevant regressions; do not replace older checks. Separate source inspection, automated results and developer-reported/manual acceptance.
+
+Actual changes belong in CHANGELOG.md; future scope belongs here. Never mark a new patch released before developer acceptance. Review README and version metadata at the end of each task; follow [the version policy](docs/versioning-policy.md) and [AGENTS.md](AGENTS.md). All automated version-control/Git/GitHub operations remain prohibited; the developer manages them manually through VS Code.

@@ -1,4 +1,4 @@
-# City Square — initial construction
+# City Square - initial construction
 
 2026-11-27. **v0.6.1-dev, Unreleased; developer acceptance pending.** City Square is playable through the existing gallery, Quick Race and Time Trial. It promotes the reserved `delfino_square_ds` catalog identifier, replacing the provisional Sunhaven Square display name. Existing circuit IDs, scenes and assets remain intact.
 

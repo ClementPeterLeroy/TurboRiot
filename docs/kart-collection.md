@@ -1,4 +1,4 @@
-# v0.7.1 — Character Selection & AI Roster System: six-kart production
+# v0.7.1 - Character Selection & AI Roster System: six-kart production
 
 **Current preview update:** the collection now contains eight karts; keys 7/8 inspect Alleycat/Sovereign. See [additional sources, counts and validation](additional-karts.md). The original six-asset production record below remains preserved.
 

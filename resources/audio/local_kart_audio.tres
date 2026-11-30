@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="KartAudioProfile" load_steps=9 format=3]
+[ext_resource type="Script" path="res://scripts/audio/kart_audio_profile.gd" id="1"]
+[ext_resource type="AudioStream" path="res://resources/sfx/Engine 5.wav" id="2"]
+[ext_resource type="AudioStream" path="res://resources/sfx/sliding 2.wav" id="3"]
+[ext_resource type="AudioStream" path="res://resources/sfx/drift_ignition.wav" id="4"]
+[ext_resource type="AudioStream" path="res://resources/sfx/drift_exit_brust.wav" id="5"]
+[ext_resource type="AudioStream" path="res://resources/sfx/Spark 1.wav" id="6"]
+[ext_resource type="AudioStream" path="res://resources/sfx/Spark 2.wav" id="7"]
+[ext_resource type="AudioStream" path="res://resources/sfx/Spark 3.wav" id="8"]
+[resource]
+script = ExtResource("1")
+engine = ExtResource("2")
+sliding = ExtResource("3")
+ignition = ExtResource("4")
+release = ExtResource("5")
+sparkles = Array[AudioStream]([ExtResource("6"), ExtResource("7"), ExtResource("8")])

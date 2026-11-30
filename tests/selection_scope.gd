@@ -5,4 +5,5 @@ static func expected_hash(path: String,previous: String) -> String:
   approved=JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/v071_scope.json')).approved_code_hashes
   approved.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/version_maintenance.json')).approved_code_hashes,true)
   approved.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/race_interface_scope.json')).approved_code_hashes,true)
+  approved.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/sound_of_speed_scope.json')).approved_code_hashes,true)
  return approved.get(path,previous)

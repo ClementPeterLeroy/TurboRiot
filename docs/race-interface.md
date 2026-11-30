@@ -1,4 +1,4 @@
-# v0.7.3 — Race Interface
+# v0.7.3 - Race Interface
 
 2026-11-29. **0.7.3-dev, Unreleased, pending developer acceptance.**
 Actual changes belong to [CHANGELOG.md](../CHANGELOG.md); this guide documents
@@ -106,7 +106,7 @@ only while visible; headless runs disable its rendering. No music player or
 character model was added.
 
 ProjectVersion reads `application/config/version` and `config/version_title`.
-Home's bottom-right label is **v0.7.3 — Race Interface**. Metadata retains
+Home's bottom-right label is **v0.7.3 - Race Interface**. Metadata retains
 `0.7.3-dev` / Windows `0.7.3.0`; omitting the suffix in normal presentation does
 not declare a release. The testing footer explicitly says Development build.
 
@@ -182,7 +182,7 @@ event-lineup API is preserved, rather than a new racing mode being invented.
 Character artwork still reuses the Rivet prototype. No Git commands or GitHub
 operations were performed.
 
-Proposed release title: **v0.7.3 — Race Interface**.
+Proposed release title: **v0.7.3 - Race Interface**.
 
 ## Files created and modified
 

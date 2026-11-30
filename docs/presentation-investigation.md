@@ -1,4 +1,4 @@
-# v0.3.0 — persistent visual oscillation, second investigation
+# v0.3.0 - persistent visual oscillation, second investigation
 
 **Unreleased; developer acceptance remains pending.** The developer reports the original high-speed visual porpoising is still present after the first contact correction, at about 80 km/h on ordinary straights with `Ground true`. That report supersedes any suggestion that stable physics Y establishes visual acceptance. The validated shoulder correction remains in place. Project version is still `0.3.0-dev`; the separate v0.3.1 documentation history is preserved.
 
@@ -29,10 +29,10 @@ Focus the game window. **F3** shows diagnostics. **F4** cycles modes and makes t
 
 | Mode | Cosmetics | Camera | Purpose |
 | --- | --- | --- | --- |
-| **A — Normal** | All enabled, including drift lean, pitch and wheels | Smooth corrected chase with obstruction handling | Acceptance mode; stable presentation at about 80 km/h is required here |
-| **B — Static visuals** | Root pitch/roll and wheel spin/particles/exhaust disabled; front-wheel steering retained | Same chase as A | Isolate cosmetic animation while preserving driving |
-| **C — Fixed camera orientation** | All enabled | Position still follows; world rotation frozen at mode entry | Isolate rotational smoothing/look effects; use on a straight, since turns can leave the frame |
-| **D — Minimal rendering** | Same static visuals as B | Direct follow of the shared interpolated physics-body pose; no chase smoothing or obstruction response | Reference presentation without cosmetic or chase effects; use in clear space |
+| **A - Normal** | All enabled, including drift lean, pitch and wheels | Smooth corrected chase with obstruction handling | Acceptance mode; stable presentation at about 80 km/h is required here |
+| **B - Static visuals** | Root pitch/roll and wheel spin/particles/exhaust disabled; front-wheel steering retained | Same chase as A | Isolate cosmetic animation while preserving driving |
+| **C - Fixed camera orientation** | All enabled | Position still follows; world rotation frozen at mode entry | Isolate rotational smoothing/look effects; use on a straight, since turns can leave the frame |
+| **D - Minimal rendering** | Same static visuals as B | Direct follow of the shared interpolated physics-body pose; no chase smoothing or obstruction response | Reference presentation without cosmetic or chase effects; use in clear space |
 
 No mode changes velocity, handling config, driving inputs or race progress. Diagnostic modes are intentionally not normal camera safety/feel presets.
 

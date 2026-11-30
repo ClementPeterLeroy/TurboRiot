@@ -16,7 +16,7 @@ Quick Race / Time Trial → configuration → Choose Circuit → select a card �
 | Restart entire race | F5 (in game window) | X / left face button |
 | Toggle testing telemetry over the player HUD | F2 | Keyboard F2 |
 | Toggle debug HUD and AI line/targets independently | F3 | Back / Select |
-| Cycle AI telemetry selection | F8 | — |
+| Cycle AI telemetry selection | F8 | - |
 | Pause / resume in gameplay | Esc | Start |
 | Menu confirm / back | Enter or Space / Esc | A / B |
 | Exit application | Main menu Exit Game / window close | Select Exit Game |
@@ -39,7 +39,7 @@ The cyan arrow pads give one arrow-aligned impulse per grounded entry, including
 
 F3 also shows surface, grounded/airborne state, drift/charge level, boost source and remaining duration. Sand and grass restore to asphalt handling gradually on return. R/restart clear drift charge, active boosts and launch state; recovery also handles extreme body tilt and independent world safety bounds.
 
-## Presentation A/B diagnostics — pending acceptance
+## Presentation A/B diagnostics - pending acceptance
 
 Focus the game window. F3 displays the debug panel; F4 cycles **A Normal**, **B Static visuals**, **C Fixed camera orientation** and **D Minimal rendering**. F6 toggles optional per-frame CSV capture (path printed in Godot Output). F7 cycles 60/120/uncapped rendering and disables VSync temporarily; physics stays at 60 Hz. Restart restores the normal render settings and mode A. These controls do not change driving physics or race progress.
 

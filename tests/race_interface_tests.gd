@@ -7,10 +7,11 @@ func run(s: SceneTree) -> void:
 	var start: int = s.checks
 	var failed: int = s.failures
 	var scope: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_interface_scope.json"))
+	var audio_scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/sound_of_speed_scope.json")).approved_code_hashes
 	for path in scope.unchanged_runtime:
-		s.check(FileAccess.get_sha256("res://" + path) == scope.unchanged_runtime[path], "Race interface preserves " + path)
+		s.check(FileAccess.get_sha256("res://" + path) == audio_scope.get(path,scope.unchanged_runtime[path]), "Race interface preserves " + path)
 	for path in scope.approved_code_hashes:
-		s.check(FileAccess.get_sha256("res://" + path) == scope.approved_code_hashes[path], "Explicit UI/inventory scope " + path)
+		s.check(FileAccess.get_sha256("res://" + path) == audio_scope.get(path,scope.approved_code_hashes[path]), "Explicit UI/inventory scope " + path)
 	for pair in [[1,"st"],[2,"nd"],[3,"rd"],[4,"th"],[5,"th"],[6,"th"],[7,"th"],[8,"th"],[11,"th"],[12,"th"],[13,"th"],[21,"st"]]:
 		s.check(RaceHUD.ordinal_suffix(pair[0]) == pair[1], "Ordinal " + str(pair[0]))
 	s.check(RaceHUD.format_time(84.386) == "01:24.386", "Three-digit official timer presentation")
@@ -28,7 +29,7 @@ func run(s: SceneTree) -> void:
 	var showcase := app.menu.home_view.showcase
 	s.check(app.menu.focusables.size() == 6, "Six existing menu destinations preserved")
 	s.check(app.menu.home_view.logo.texture == load("res://assets/brand/turbo_riot_logo.png"), "Official unmodified logo")
-	s.check(app.menu.home_view.version.text == "v0.7.3 — Race Interface", "Centralized public version and exact title")
+	s.check(app.menu.home_view.version.text == ProjectVersion.display(), "Centralized public version and exact title")
 	for index in 6:
 		s.check((app.menu.focusables[index] as Button).text == entries[index], "Existing menu label " + entries[index])
 		app.menu.focusables[index].grab_focus()
