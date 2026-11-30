@@ -1,0 +1,37 @@
+{
+  "version": "0.7.4-dev",
+  "modified": [
+    "CHANGELOG.md",
+    "README.md",
+    "ROADMAP.md",
+    "VERSIONING.md",
+    "artifacts/v074_item_box_collected.png",
+    "artifacts/v074_item_box_revealed.png",
+    "artifacts/v074_item_box_scrolling.png",
+    "docs/README.md",
+    "docs/item-box-audio.md",
+    "docs/sound-of-speed.md",
+    "docs/testing/ACCEPTANCE_CHECKLIST.md",
+    "docs/validation.md",
+    "docs/versioning-policy.md",
+    "scripts/audio/item_box_audio.gd",
+    "scripts/audio/kart_audio.gd",
+    "scripts/audio/kart_audio_profile.gd",
+    "tests/item_box_audio_tests.gd",
+    "tests/kart_audio_tests.gd",
+    "tests/race_interface_tests.gd",
+    "tests/selection_scope.gd"
+  ],
+  "created": [
+    "artifacts/v074_onset_files.json",
+    "artifacts/v074_onset_item_playback.json",
+    "artifacts/v074_onset_kart_playback.json",
+    "artifacts/v074_onset_preservation.json",
+    "artifacts/v074_onset_regression/v061_city_feedback_contact.json",
+    "artifacts/v074_onset_regression/v074_item_box_playback.json",
+    "artifacts/v074_onset_regression/v074_kart_audio_playback.json",
+    "tests/fixtures/audio_feedback_scope.json"
+  ],
+  "source_recordings_modified_by_task": false,
+  "version_control_operations": false
+}

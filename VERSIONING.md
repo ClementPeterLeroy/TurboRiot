@@ -345,3 +345,15 @@ I replaced the local kart's placeholder engine and drift feedback with the seven
 The continuous recordings needed loop boundaries inside their original samples. I selected matching stereo sample boundaries and applied them to local playback-resource copies; the WAV files and their imported PCM stayed unchanged. I also preserved each loop's decoder position through pause/resume instead of restarting it. Recovery cleared transient feedback, and race finish, restart and returning to the menu cleaned up obsolete playback.
 
 My cumulative suite passed **4,455 checks**, including **470 audio and preservation checks**. Real kart simulations exercised charged releases, interrupted and airborne drifts, rapid entries and recovery. A real-time mixer probe passed **59 checks** covering decoded PCM, loop crossings, decoder continuity, pause, volume controls and sampled mix headroom alongside racing music. Final headphone/speaker balance, perceived loop quality and exported-device listening remain pending. This is an unreleased development patch, not a release acceptance.
+
+#### Item box collection and roulette feedback
+
+I continued v0.7.4 by integrating the three prepared item recordings. A successful local collection played a crystalline break at the box's world position. I added the collecting kart's identity to the pickup notification so the six computer-controlled opponents could not trigger my local reward sequence.
+
+I synchronized scrolling audio with the actual item icons displayed by the existing ItemSlot. I tuned only the visual scrolling phases to **90, 150 and 300 ms**; I kept reward selection, the two-second use gate and the final image at 1.9 seconds unchanged. Each displayed scrolling change played one subtly varied tick through a single reusable voice. Skipped rendering frames did not produce a backlog of sounds.
+
+The existing final reveal displayed the predetermined item before playing one musical confirmation. I distinguished cancellation from a naturally completed reveal so recovery, race completion or clearing an inventory could not create a false success sound. Pause preserved playback and reveal timing; restart and menu return stopped obsolete audio. I reused the Effects settings and preserved the engine, drift and music implementation.
+
+My full suite passed **4,906 checks**, including **451 item-audio and preservation checks**, and a native mixer/visual probe passed **14 checks** with the full seven-racer field. I captured the pickup, scrolling and final reward states. Subjective mix quality and exported-device listening remain pending; the patch remains in development.
+
+I then adjusted the box break and drift ignition after finding both too faint and slightly late in play. I raised each by **3 dB** and started playback about **15 ms into the break** and **9 ms into ignition**, skipping the quiet lead-ins near low-amplitude stereo crossings. I kept the original recordings and successful-action triggers intact, with no predictive pickup/drift sounds. Final listening balance remained pending within v0.7.4.

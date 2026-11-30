@@ -119,13 +119,13 @@ func pause_audio(value: bool) -> void:
 	for player in sparkles: player.stop()
 	if not value and active: _start_engine()
 
-func _play_one(player: AudioStreamPlayer, event: StringName, gain: float) -> void:
+func _play_one(player: AudioStreamPlayer, event: StringName, gain: float, start_seconds := 0.0) -> void:
 	player.volume_db = gain
 	player.pitch_scale = 1.0
 	counts[event] = int(counts.get(event, 0)) + 1
 	if output_enabled:
 		player.stop()
-		player.play()
+		player.play(start_seconds)
 	cue_triggered.emit(event)
 
 func observe_events() -> void:
@@ -133,7 +133,7 @@ func observe_events() -> void:
 	if is_inside_tree() and get_tree().paused: return
 	var drifting := kart.driving_enabled and kart.drift.active
 	if drifting and not _drifting:
-		_play_one(ignition, &"drift", profile.ignition_gain_db)
+		_play_one(ignition, &"drift", profile.ignition_gain_db, profile.ignition_start_seconds)
 		sparkle_remaining = profile.sparkle_intervals.x
 		if not sliding_running:
 			sliding_running = true

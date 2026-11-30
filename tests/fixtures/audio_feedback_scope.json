@@ -1,0 +1,23 @@
+{
+  "scope": "v0.7.4 small onset/gain correction; preserve four existing developer-edited WAVs at task start",
+  "previous_code_hashes": {
+    "scripts/audio/item_box_audio.gd": "76df8f52f3a5db1c48b77d973621964914f5aebf092130afbf083e7e90c14657",
+    "scripts/audio/kart_audio.gd": "12df292c2f4a9fb1dfd764e406c8405096c7dd67b32a455124eb94f5b76c02cf",
+    "scripts/audio/kart_audio_profile.gd": "182073019611bdf4b695c9df24135ce5e90a7e78e27e31d1614c6f477c3292f7"
+  },
+  "approved_code_hashes": {
+    "scripts/audio/item_box_audio.gd": "4773d3369ca5c87d635a2cf74258c415aff3215ca7943024ba0aab7ca4a4e40f",
+    "scripts/audio/kart_audio.gd": "b80ca053d956c8ccf2b569cd36c12cd5ed931eebdde4dbfad661d600efae5063",
+    "scripts/audio/kart_audio_profile.gd": "4afc49086cfab3f5babf06d83aaecfcbb9e78a99990a5bf06f8eb6f48f008109",
+    "resources/sfx/drift_exit_brust.wav": "0d0842a316ada2869a141bc32013d84714cfe6e8ac55c0416b80bd883e642f19",
+    "resources/sfx/drift_ignition.wav": "798faeb6546f68cd4fc65ef7bc3b0d1371327371284727eb0088778b98392319",
+    "resources/sfx/item_box_break.wav": "eff1b79fd0a72e0b83d08f79afc527a0b5e8f6d846ae6894a353f1cd5a67ae85",
+    "resources/sfx/item_box_confirmation.wav": "93b396d2621d76061baae04a658f802365e2cee45c9eaf07cd59d4f88402e3cc"
+  },
+  "developer_audio_baseline": {
+    "resources/sfx/drift_exit_brust.wav": "0d0842a316ada2869a141bc32013d84714cfe6e8ac55c0416b80bd883e642f19",
+    "resources/sfx/drift_ignition.wav": "798faeb6546f68cd4fc65ef7bc3b0d1371327371284727eb0088778b98392319",
+    "resources/sfx/item_box_break.wav": "eff1b79fd0a72e0b83d08f79afc527a0b5e8f6d846ae6894a353f1cd5a67ae85",
+    "resources/sfx/item_box_confirmation.wav": "93b396d2621d76061baae04a658f802365e2cee45c9eaf07cd59d4f88402e3cc"
+  }
+}

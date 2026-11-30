@@ -11,6 +11,23 @@ Current development is **v0.7.4-dev - Sound of Speed**, Unreleased pending devel
 
 Pending developer acceptance. Runtime **0.7.4-dev**, Windows numeric metadata **0.7.4.0**, player-facing label **v0.7.4 - Sound of Speed**. Earlier headings, developer-reported releases and exact v0.7.0-v0.7.3 titles are preserved.
 
+### Pickup and drift-entry responsiveness - 2026-12-01
+
+- Raised item-box break gain from -10 to **-7 dB**, and drift ignition from -6 to **-3 dB**. Playback starts about **14.8 ms** into the break and **9.3 ms** into ignition, skipping their quiet lead-ins near low-amplitude stereo crossings. Original WAV data and authoritative pickup/drift triggers are preserved; no event is predicted or played before a valid action.
+- Added configurable start offsets to the existing item audio component and kart audio profile. Tick/confirmation, engine, sliding, sparkles, mini-turbo release, bus levels and gameplay tuning are unchanged.
+- Preserved the developer's four pre-existing local WAV revisions (break, confirmation, ignition and exit burst); recorded their task-start hashes in a later scope fixture instead of reverting them to older test snapshots. Appended manual listening checks 367-368 and updated current guides/README/history within 0.7.4-dev. Listening acceptance remains pending.
+
+- Validation of the onset/gain correction: headless editor import, full suite **4,906/0**, native item playback **14/0** and native engine/drift **59/0**. Sampled combined item mix peak **0.269**, below clipping at test settings; source-file hashes preserved. Manual listening remains pending.
+
+### Item box audio integration - 2026-12-01
+
+- Integrated the existing `item_box_break.wav`, `scrolling_item_box.wav` and `item_box_confirmation.wav` without changing source WAVs/import settings. AudioDirector owns one reusable ItemBoxAudio with three fixed Effects voices: spatial collection burst, non-overlapping tick and confirmation. Removed duplicate generic pickup feedback from its item callback; existing engine/drift, music and other item cues retain their implementation.
+- Added observer-only successful-collection notification carrying kart identity and inventory cancellation notification. Local kart/collection serial gates exclude AI pickups and duplicate contacts. Eligibility, box collision/respawn, reward selection/probabilities, ownership, item use and AI timing remain unchanged.
+- ItemSlot emits after actual displayed icon changes and final predetermined-item assignment. Cosmetic scroll phases use 90/150/300 ms; the existing final visual at 1.9 s and two-second inventory use gate are preserved. One tick per displayed change with pitch 0.985-1.015; skipped renders cannot generate catch-up sounds. Final reveal stops ticks and plays one confirmation; cancelled/cleared/recovered/finished sequences cannot sound successful.
+- Pause preserves active decoder positions and reveal timing. Restart, disposal and menu return stop old audio/disconnect old state. Existing Effects/Master settings control all new playback; no additional save system or gameplay/audio manager is introduced.
+- Full suite **4,906/0**, including **451 item-audio/preservation checks**; native item mixer/visual probe **14/0**, engine/drift **59/0**, music **1,983/0**, Blender roof/locality audits **114/0 and 115/0**. Explicit later fixture authorizes five observer/presentation integration files and preserves **404** existing runtime/resource paths. Native captures and detailed results are in docs/item-box-audio.md and docs/validation.md.
+- README, first-person history, audio/index/version-policy documentation and cumulative acceptance updated; checks **357-366** append to unchanged 1-356. Metadata checked and preserved at **0.7.4-dev / 0.7.4.0**, title **Sound of Speed**. Subjective tick-tail quality, mix/spatial balance, physical-driver latency, exported-device and prolonged full-grid acceptance remain pending. No Git/GitHub operations or release declaration.
+
 ### Recorded engine and drift feedback - 2026-11-30
 
 - Replaced local engine/drift placeholders with the seven existing recordings: Engine 5, sliding 2, drift_ignition, drift_exit_brust and Spark 1/2/3. Source WAV bytes and imported PCM are unchanged; no audio asset was generated or replaced. Selected stereo-matched loop boundaries in per-instance playback metadata.

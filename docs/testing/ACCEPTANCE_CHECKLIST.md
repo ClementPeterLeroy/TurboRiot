@@ -593,3 +593,27 @@ Preserve checks 1-340 and their original version/history. Inherited check 335 de
 - [ ] **354. Standalone and local ownership.** Test F5 application and F6 on main.tscn. Both have local kart audio without duplicated item/drift cues; six AI opponents do not produce an excessive non-spatial engine stack.
 - [ ] **355. Current identity and regressions.** Menu shows v0.7.4 - Sound of Speed; development/Windows metadata match. Confirm checkpoints/races/results, items, AI identities, drifting/jumps, collisions and stable high-speed presentation remain intact on all playable circuits.
 - [ ] **356. Device/listening acceptance.** Test a 1080p full grid and an exported build with real headphones/speakers and controller. Record subjective loop/mix/latency issues and all inherited regressions before explicitly accepting this unreleased patch.
+
+
+## v0.7.4 - Item Box Audio Integration - manual acceptance pending
+
+Preserve checks 1-356 and their original history. Current version remains v0.7.4 - Sound of Speed; automated PCM and visual checks do not establish listening or release acceptance.
+
+- [ ] **357. Successful collection only.** Drive through a real box: one crystalline burst at its position and one roulette. Nearby passes, repeated overlap with the hidden box and attempts while holding/rolling an item produce no additional collection audio or reward.
+- [ ] **358. Visual tick synchronization.** Observe scrolling at normal and low rendered FPS: exactly one tick for each different scrolling icon actually displayed, with no independent ticking or catch-up burst. Intermediate/final phases become less frequent.
+- [ ] **359. Tick mix.** Listen for subtle pitch variation, restrained volume and one tick voice without stacked tails. Review whether stopping the 404 ms source on fast icon changes causes audible cut-off artifacts.
+- [ ] **360. Predetermined reveal.** Final actual-item image and musical confirmation coincide once. The tick stops, inventory retains the same reward and the existing two-second use gate/held-button release rule remains unchanged. A matching icon during scrolling is not a confirmation.
+- [ ] **361. Local-only sequence.** Run with six AI, including near/simultaneous box collections. Only the human's successful pickup triggers their break/tick/confirmation; AI acquisition, item use and probabilities remain unchanged.
+- [ ] **362. Pause/resume.** Pause during destruction, scrolling and confirmation. Audio/reveal timing freeze and resume without a repeated icon tick, break or confirmation; menu navigation and music retain their behaviour.
+- [ ] **363. Cancellation.** Clear inventory, recover, interrupt before the first visual update or finish during roulette. Playback stops and no false final confirmation occurs. Item eligibility/ownership remain governed by existing rules.
+- [ ] **364. Restart/exit and repeat.** Restart during roulette, return to menu, enter another race and acquire/use consecutive items. No old voices/callbacks survive, and each eligible new collection receives exactly one sequence. Check F5 application and F6 main.tscn.
+- [ ] **365. Combined audio/regressions.** Review spatial break clarity, subtle ticks and more prominent confirmation with engine, drift, boosts, item hits and both racing themes. Effects/Master settings apply, Music is independent, and high-speed presentation/race/AI/circuit behaviour remains unchanged.
+- [ ] **366. Device acceptance.** Listen on target-PC headphones/speakers and in an exported full-grid build. Record mix, latency and tick-tail issues alongside all retained regressions before explicitly accepting this unreleased v0.7.4 continuation.
+
+
+## v0.7.4 - Pickup/drift-entry tuning - manual acceptance pending
+
+Checks 1-366 and their history remain unchanged. Current development remains 0.7.4-dev - Sound of Speed.
+
+- [ ] **367. Pickup attack and mix.** Collect a real box while racing with engine/music: the break is slightly louder and its attack more immediate, without a click, harsh transient or predicted/duplicate pickup. Review spatial clarity and existing Effects settings.
+- [ ] **368. Drift ignition attack and mix.** Enter repeated valid drifts: ignition is slightly louder and more immediate, without a start click, repeated entry cue or excessive level. Sliding, sparks, release, pause and recovery retain their existing behaviour.

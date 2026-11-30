@@ -44,7 +44,7 @@ The inherited [balancing correction](docs/power-up-balancing.md) adds mushroom-o
 - Six configurable AI opponents using the same kart physics, cached navigation/braking/passing, ordered checkpoints, live positions, finish order and DNF handling.
 - Four existing competitive items: Mushroom, Red Shell, Green Shell and Banana; one-slot inventories, loot boxes, physical hit reactions, boost feedback and local icon roulette. Item 5E remains reserved.
 - Player HUD with item slot, ordinal position, official millisecond timing/laps and a cached live minimap; F2 enables testing telemetry and F3 independently retains debug tools.
-- Recorded local engine and drift feedback: continuous speed-responsive engine, one drift ignition, fading tyre friction, three progressive sparkle variations and accepted mini-turbo release. Uses the seven existing WAVs through a reusable [audio profile/component](docs/sound-of-speed.md), preserving music and handling.
+- Recorded local engine and drift feedback: continuous speed-responsive engine, one drift ignition, fading tyre friction, three progressive sparkle variations and accepted mini-turbo release. Local item pickups add a spatial crystalline break, icon-synchronized roulette ticks and one musical reward confirmation. Uses the seven existing WAVs through a reusable [audio profile/component](docs/sound-of-speed.md), preserving music and handling.
 - Persistent display/UI/audio settings and [centralized music](docs/music.md) with continuous menus, race/final-lap themes and decoder-preserving pause/resume. Human listening/exported-device acceptance remains separate.
 - Four selectable circuits, editable environments and Blender driving sandboxes. The initial v0.6.1 delivery added two beta layouts without environments; subsequent environment/performance/crossing corrections are preserved in the [history](CHANGELOG.md#development-history).
 - Reusable Blender/GLB character/kart [asset contracts](docs/asset-contract.md), the original [six-kart production record](docs/kart-collection.md) and later [Alleycat/Sovereign assets](docs/additional-karts.md). These do not imply final character-art approval.
@@ -58,13 +58,13 @@ project.godot                 Engine configuration and main scene
 scenes/                      Main, kart, camera, HUD and editable track
 resources/                   KartConfig, surface resources and boundary data
 scripts/app/                 Application flow, session setup and settings
-scripts/audio/               Music, recorded kart loops/profile and existing UI/item cues
+scripts/audio/               Music, recorded kart/item audio and other existing cues
 scripts/input/               Device input and normalized driving commands
 scripts/kart/                Dynamics, controller, surfaces, drift/boost and visuals
 scripts/race/                Per-competitor state, field manager and directed gates
 scripts/roster/              Shared asset contract, identity registry and event lineups
 resources/audio/             Reusable recorded engine/drift audio profile
-resources/sfx/               Existing engine, sliding, ignition, release and sparkle WAVs
+resources/sfx/               Existing engine/drift and item break/tick/confirmation WAVs
 resources/racers/            Eight fixed identity resources and central catalog
 scripts/ai/                  Cached racing line and AI DrivingInput provider
 scripts/items/               Inventory, catalog, models, actors, rows and feedback
@@ -106,7 +106,7 @@ The inherited [presentation correction and investigation](docs/presentation-inve
 
 ## Tests
 
-The [v0.7.4 audio guide](docs/sound-of-speed.md) documents the existing WAV dependencies, loop points, pitch/gain tuning and native mixer checks. Effects volume controls all kart recordings; Music volume remains independent. Run `godot --headless --path . --fixed-fps 60 --script tests/validate_kart_audio.gd` for the focused suite and `godot --path . --audio-driver Dummy --script tests/validate_kart_audio_playback.gd` for real-time playback validation. Do not use fixed FPS for the native mixer probe. Final listening balance and loop quality require developer acceptance.
+The [v0.7.4 audio guide](docs/sound-of-speed.md) documents the existing WAV dependencies, loop points, pitch/gain tuning and native mixer checks. Effects volume controls all kart recordings; Music volume remains independent. Run `godot --headless --path . --fixed-fps 60 --script tests/validate_kart_audio.gd` for the focused suite and `godot --path . --audio-driver Dummy --script tests/validate_kart_audio_playback.gd` for real-time playback validation. Do not use fixed FPS for the native mixer probe. Pickup-break and drift-entry cues use a modest +3 dB adjustment and a short playback lead-in skip; details are in the audio guides. Final listening balance and loop quality require developer acceptance. The [item-box audio guide](docs/item-box-audio.md) covers collection identity, visual synchronization, assets and native captures; run `tests/validate_item_box_audio.gd` headlessly or `tests/validate_item_box_playback.gd` natively for focused checks.
 
 The [v0.7.3 interface suite](docs/race-interface.md) covers inventory roulette/use gating, independent overlays, official timing, minimap projections, menu showcases and responsive layouts. Run `godot --headless --path . --fixed-fps 60 --script tests/validate_race_interface.gd` for the focused checks; native captures and performance/mixer procedures are documented in the guide.
 
@@ -128,7 +128,7 @@ The runner also includes `tests/runoff_tests.gd`, with real kart exits/rejoins o
 
 `tests/corrective_tests.gd` adds reference landmarks, grouped colour continuity, bounded gate coverage, continuous off-road laps, reverse/wrong-heading pad entries and real trunk/foliage collision checks. `godot --path . --script tests/capture_corrective_preview.gd` saves the overhead review to `artifacts/corrective_layout.png`.
 
-See [validation](docs/validation.md) for actual results and limits, the [cumulative manual checklist](docs/testing/ACCEPTANCE_CHECKLIST.md) for checks 1-356, and the [handling audit](docs/v0.3.0-audit.md) for baseline/reference inspection. The [earlier runoff procedures](docs/acceptance.md) are retained. See [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md) and [VERSIONING.md](VERSIONING.md) for scope, actual changes and historical development; [version policy](docs/versioning-policy.md) records current metadata and maintenance conventions. Each behavioural patch must rerun the accepted baseline and append its own manual criteria; v0.7.4 remains Unreleased, and earlier acceptance history is retained without inference. Documentation-only audits validate links, metadata and preservation instead of claiming old gameplay runs as new tests.
+See [validation](docs/validation.md) for actual results and limits, the [cumulative manual checklist](docs/testing/ACCEPTANCE_CHECKLIST.md) for checks 1-368, and the [handling audit](docs/v0.3.0-audit.md) for baseline/reference inspection. The [earlier runoff procedures](docs/acceptance.md) are retained. See [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md) and [VERSIONING.md](VERSIONING.md) for scope, actual changes and historical development; [version policy](docs/versioning-policy.md) records current metadata and maintenance conventions. Each behavioural patch must rerun the accepted baseline and append its own manual criteria; v0.7.4 remains Unreleased, and earlier acceptance history is retained without inference. Documentation-only audits validate links, metadata and preservation instead of claiming old gameplay runs as new tests.
 
 For real physical AI-only validation, run `godot --headless --fixed-fps 60 --path . --script tests/run_ai_race.gd`. Append `-- --difficulty=casual`, `-- --difficulty=challenging` or `-- --idle-human`; reports go to `artifacts/ai_race_*.json`. For an interactive AI-only game use `godot --path . -- --ai-only --auto-start`. The renderer preview is `tests/capture_competitor_preview.gd`; benchmark one/seven karts with `tests/benchmark_competitors.gd` **without** `--fixed-fps`. See [full instructions and limits](docs/racing-competitors.md).
 

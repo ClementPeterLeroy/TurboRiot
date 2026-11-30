@@ -3,6 +3,30 @@
 Current development version: **0.7.3-dev**, Unreleased pending developer acceptance. The developer-confirmed classification is recorded in [CHANGELOG.md](../CHANGELOG.md); dated measurement artifacts retain their original filenames and contents.
 
 
+
+
+## v0.7.4 - Pickup/drift-entry gain and onset - 2026-12-01
+
+Runtime **0.7.4-dev**, Windows **0.7.4.0**, title **Sound of Speed**, Unreleased. Break gain **-7 dB**, start offset **14.8 ms**; drift ignition gain **-3 dB**, start offset **9.3 ms**. Quiet lead-ins are skipped near low-amplitude stereo crossings without changing successful-action trigger timing. The developer's existing four revised WAV files are hash-preserved; the later scope fixture records those task-start revisions rather than rewriting historical fixtures.
+
+Headless editor import and full suite **4,906/0**, native item mixer **14/0**, native kart mixer **59/0**. The item probe measures a combined Master peak **0.269** at isolated test settings; both native probes retain pause/cleanup and transport checks. Reports: `artifacts/v074_onset_item_playback.json`, `v074_onset_kart_playback.json`; fresh old-report reruns are retained under `v074_onset_regression/` and historical JSONs restored. Native acquisition captures were refreshed by the existing probe. The existing Windows certificate-store warning remains unrelated.
+
+Metadata is unchanged. README, current audio guides, first-person history, changelog and cumulative checks **367-368** updated; subjective attack, start-click and mix acceptance remain pending. No new recordings, gameplay changes or Git/GitHub operations. [Complete changed-file list](../artifacts/v074_onset_files.json).
+
+## v0.7.4 - Item Box Audio Integration - 2026-12-01
+
+**0.7.4-dev / Windows 0.7.4.0 / Sound of Speed**, Unreleased pending developer acceptance. [Assets, event flow, tuning, files, commands, captures and limitations](item-box-audio.md).
+
+- Godot headless editor import passes. Full fixed-60-FPS suite: **4,906 checks, zero failures**, including **451 item-audio/preservation checks**. Uses successful real LootBox methods, all six AI pickups, held/duplicate rejection, one tick per real icon change, predetermined reward/unchanged gameplay RNG, cadence deceleration, pause, cancellation, recovery, finish, restart, exit and skipped render updates.
+- Native real-time item mixer/visual probe: **14/0**, full human/six-AI field. Existing break/tick/confirmation actually play, spatial burst shares the camera/kart world, pause retains the tick decoder, final actual icon matches one confirmation, and finish/restart/menu return clean playback. One break, **18 scrolling ticks**, one confirmation; sampled Master peak **0.186**, RMS **0.0143** alongside engine/racing music at isolated default settings. This is sampled headroom, not every possible event/user-volume combination.
+- Existing native engine/drift probe: **59/0**. Existing native music probe: **1,983/0**, with unchanged normal/final-lap/menu loops and decoder-preserving pause/resume. Frame-polled native counts vary with wall-clock scheduling.
+- Final documentation/preservation audit: **750/0**, including unchanged metadata/audio sources, original history, all 366 cumulative criteria, links and restored historical reports.
+- Read-only Blender roof/locality audits: **114/0 and 115/0**. A new explicit later scope authorizes exactly five existing observer/presentation paths, retaining historical fixtures and **404 unchanged runtime/resource files**. All WAVs/import settings, KartAudio/profile, music, physics, AI, circuit data and runtime/Windows metadata are unchanged.
+
+Reports: `artifacts/v074_item_box_audio_tests.json`, `v074_item_box_playback.json`, `v074_items_kart_playback.json`, `v074_items_music_playback.json`, `v074_items_roof_audit.json`, `v074_items_locality_audit.json`. Screenshots cover collection, scrolling and reveal at 1280x720; the native fixture moves one test-instance box beside the stationary kart and invokes the real pickup method. They are scripted evidence rather than manual racing. Fresh regenerated old reports are saved under `artifacts/v074_items_regression/` before restoring historical originals. Logs: ignored `.godot/v074_items/`; the existing certificate-store warning remains unrelated.
+
+Manual checks **357-366** append to unchanged **1-356**. Perceived cut-off tick tails, spatial clarity/music balance, physical audio-driver latency, target-device prolonged play and exported builds remain pending. No source audio is generated/replaced, no release/version advance and no Git/GitHub operations.
+
 ## v0.7.4 - Sound of Speed - 2026-11-30
 
 **0.7.4-dev, Windows 0.7.4.0, Unreleased pending developer acceptance.** [Audio architecture, assets, tuning, commands and listening limits](sound-of-speed.md).

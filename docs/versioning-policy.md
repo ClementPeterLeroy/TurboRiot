@@ -54,7 +54,7 @@ At the end of every task:
 1. Inspect the actual runtime/version sources above. Preserve the version unless explicitly authorized to change it.
 2. Review README sections in place for actual features, installation, execution, configuration and architecture. Remove stale current-state claims; do not append a chronological work diary.
 3. Update VERSIONING.md with the actual chronological milestone/patch account, retaining earlier history. Record technical changes and known limits under the current Unreleased changelog heading. Keep future work in the roadmap and preserve previous history.
-4. Retain all cumulative acceptance checks (currently **1-356**) and their manual status; append stable criteria when behaviour changes. Choose checks appropriate to the task. Documentation-only audits must not present old gameplay tests as newly executed.
+4. Retain all cumulative acceptance checks (currently **1-368**) and their manual status; append stable criteria when behaviour changes. Choose checks appropriate to the task. Documentation-only audits must not present old gameplay tests as newly executed.
 5. Update the documentation index when adding or reclassifying guides. Label authoring prototypes and developer reports independently of gallery/race readiness.
 6. Report current version; metadata checked/modified; README/changelog changes; created/modified files; tests; remaining issues; and a version-first proposed release title.
 

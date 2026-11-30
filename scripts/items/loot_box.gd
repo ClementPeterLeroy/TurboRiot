@@ -46,6 +46,7 @@ func try_collect(kart: KartController) -> bool:
 	available = false
 	remaining = respawn_seconds
 	_visual.visible = false
+	system.box_collected.emit(kart, global_position)
 	system.feedback(global_position, 0)
 	return true
 

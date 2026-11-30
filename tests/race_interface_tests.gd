@@ -8,6 +8,8 @@ func run(s: SceneTree) -> void:
 	var failed: int = s.failures
 	var scope: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_interface_scope.json"))
 	var audio_scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/sound_of_speed_scope.json")).approved_code_hashes
+	audio_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/item_box_audio_scope.json")).approved_code_hashes,true)
+	audio_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/audio_feedback_scope.json")).approved_code_hashes,true)
 	for path in scope.unchanged_runtime:
 		s.check(FileAccess.get_sha256("res://" + path) == audio_scope.get(path,scope.unchanged_runtime[path]), "Race interface preserves " + path)
 	for path in scope.approved_code_hashes:

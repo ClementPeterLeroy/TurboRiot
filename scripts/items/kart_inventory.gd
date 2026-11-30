@@ -1,5 +1,6 @@
 class_name KartInventory
 extends Node
+signal presentation_cancelled
 enum PresentationState { EMPTY, ROLLING, HELD }
 # Zero for AI/default inventory. The local race HUD configures its reveal delay.
 var reveal_duration := 0.0
@@ -14,6 +15,7 @@ func _ready() -> void:
 	get_parent().reset_performed.connect(clear)
 
 func clear() -> void:
+	presentation_cancelled.emit()
 	reveal_remaining = 0.0
 	held = null
 	latched = true
@@ -50,4 +52,5 @@ func presentation_state() -> PresentationState:
 	return PresentationState.ROLLING if is_revealing() else PresentationState.HELD
 
 func cancel_reveal() -> void:
+	if reveal_remaining > 0.0: presentation_cancelled.emit()
 	reveal_remaining = 0.0

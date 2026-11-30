@@ -23,7 +23,8 @@ extends Resource
 @export var boost_accent_seconds := 0.35
 @export var sliding_gain_db := -17.5
 @export var sliding_response := 28.0
-@export var ignition_gain_db := -6.0
+@export var ignition_gain_db := -3.0
+@export var ignition_start_seconds := 0.0093 # Skip quiet lead-in, near a stereo zero crossing.
 @export var release_gain_db := -5.0
 @export var sparkle_gain_db := -7.0
 @export var sparkle_intervals := Vector4(0.4, 0.25, 0.18, 0.14)

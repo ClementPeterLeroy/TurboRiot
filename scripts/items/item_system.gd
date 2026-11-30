@@ -2,6 +2,7 @@
 class_name ItemSystem
 extends Node3D
 signal sound_requested(event: StringName, at: Vector3)
+signal box_collected(kart: KartController, at: Vector3)
 const ROW := preload("res://scenes/items/loot_box_row.tscn")
 const ROW_CONFIGS: Array[LootRowConfig] = [preload("res://resources/items/row_upper.tres"), preload("res://resources/items/row_lower.tres"), preload("res://resources/items/row_central.tres")]
 @export var track: TrackBuilder

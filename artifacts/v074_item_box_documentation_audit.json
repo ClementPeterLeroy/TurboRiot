@@ -1,0 +1,3007 @@
+{
+  "version": "0.7.4-dev",
+  "checks": 750,
+  "failures": 0,
+  "results": [
+    {
+      "pass": true,
+      "check": "Unchanged scripts/main.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/main.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ai/ai_input.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ai/ai_input.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ai/circuit_routes.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ai/circuit_routes.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ai/racing_line.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ai/racing_line.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/app/application.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/app/application.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/app/app_settings.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/app/app_settings.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/app/project_version.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/app/project_version.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/app/race_setup.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/app/race_setup.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/audio_director.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/kart_audio.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/kart_audio.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/kart_audio_profile.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/kart_audio_profile.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/music_controller.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/music_controller.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/riot_sounds.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/audio/riot_sounds.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/camera/chase_camera.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/camera/chase_camera.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/debug/presentation_diagnostics.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/debug/presentation_diagnostics.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/input/driving_command.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/input/driving_command.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/input/driving_input.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/input/driving_input.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/input/player_input.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/input/player_input.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/item_actor.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/item_actor.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/item_catalog.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/item_catalog.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/item_model.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/item_model.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/item_system.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/kart_inventory.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/loot_box.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/loot_box_row.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/loot_box_row.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/powerup_models.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/items/powerup_models.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/boost_controller.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/boost_controller.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/drift_controller.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/drift_controller.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_contact_solver.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_contact_solver.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_controller.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_controller.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_dynamics.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_dynamics.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_effects.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_effects.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_recovery.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_recovery.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_visuals.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/kart_visuals.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/surface_detector.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/kart/surface_detector.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/race/checkpoint_gate.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/race/checkpoint_gate.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/race/competitor_state.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/race/competitor_state.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/race/race_manager.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/race/race_manager.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/race/race_session.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/race/race_session.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/asset_preview.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/asset_preview.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/character_visual.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/character_visual.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/kart_collection_preview.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/kart_collection_preview.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_catalog.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_catalog.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_definition.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_definition.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_event.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_event.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_presentation.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_presentation.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_registry.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_registry.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_visual_profile.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/racer_visual_profile.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/roster_asset.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/roster_asset.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/roster_catalog.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/roster_catalog.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/roster_contract.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/roster/roster_contract.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/authored_circuit.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/authored_circuit.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/boost_pad.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/boost_pad.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/city_materials.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/city_materials.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/greybox_ground.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/greybox_ground.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/imported_test_recovery.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/imported_test_recovery.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/ramp.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/ramp.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/stadium_environment.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/stadium_environment.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/track_builder.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/track_builder.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/track_definition.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/track_definition.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/track_features.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/track_features.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/track_registry.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/track/track_registry.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/alpha_menu.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/alpha_menu.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/boost_speed_lines.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/boost_speed_lines.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/circuit_card.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/circuit_card.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/circuit_gallery.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/circuit_gallery.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/circuit_map.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/circuit_map.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/circuit_outline.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/circuit_outline.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/home_presentation.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/home_presentation.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/hud.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/hud.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/item_slot.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/menu_showcase.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/menu_showcase.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/racer_selection.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/ui/racer_selection.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/world/barrier_mesh.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/world/barrier_mesh.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/world/environment_builder.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/world/environment_builder.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/world/geometry.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scripts/world/geometry.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/app.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/boost_pad.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/chase_camera.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/checkpoint.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/figure8_speed_pad.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/figure8_speed_pad_visual.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/hud.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/kart.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/main.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/ramp.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/track.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/branding/gantry_logo.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/items/banana.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/items/green_shell.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/items/loot_box.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/items/loot_box_row.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/items/mushroom.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/items/red_shell.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/Alleycat.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/asset_preview.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/DeepSea.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/GrandPrix.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/kart_collection.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/Rivet.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/Sovereign.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/Spark.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/Stardust.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/TemporaryKart.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/Vandal.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/roster/Wildfire.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/tracks/Baby_park.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/tracks/Bikini_bottom_test.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/tracks/Bikini_bottom_test_v2.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/tracks/city_square.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/tracks/figure_8.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/tracks/yoshi_ds.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/ui/alpha_menu.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/ui/boost_speed_lines.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/ui/circuit_card.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/ui/item_slot.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/ui/menu_showcase.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/tracks/archive/figure_8_before_reconstruction.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/tracks/archive/figure_8_road_study.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/city_square/corner_house.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/city_square/environment.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/city_square/harbour_house.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/city_square/merchant_house.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/city_square/narrow_house.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/city_square/townhouse.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/city_square/wide_house.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8/figure8_environment.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8/grandstand.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8/race_flag.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8_stadium/control_tower.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8_stadium/curved_grandstand.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8_stadium/floodlight_mast.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8_stadium/garage_bay.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8_stadium/speed_pads.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8_stadium/sponsor_panel.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8_stadium/stadium.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/figure8_stadium/start_gantry.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/yoshi/flowerbed.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/yoshi/garden_tree.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/yoshi/garden_tunnel.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/yoshi/grandstand.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/yoshi/island_ground.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/yoshi/paddock_house.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/yoshi/race_tower.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged scenes/environment/yoshi/yoshi_environment.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/ai_driver_profile.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/ai_driver_profile.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/barrier_run.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/barrier_run.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/barrier_section.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/barrier_section.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/circuit_01_infield_fence.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/circuit_01_left_barriers.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/circuit_01_outer_fence.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/circuit_01_right_barriers.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/default_kart.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/item_definition.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/item_definition.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/kart_config.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/kart_config.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/loot_row_config.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/loot_row_config.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/menu_showcase.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/route_branch.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/route_branch.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/surface_config.gd"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/surface_config.gd.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/ai/casual.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/ai/challenging.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/ai/standard.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/audio/local_kart_audio.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/items/banana.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/items/green_shell.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/items/mushroom.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/items/red_shell.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/items/row_central.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/items/row_lower.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/items/row_upper.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/baron.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/blaze.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/comet.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/dash.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/echo.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/kat.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/rivet.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/roster.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/racers/volt.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/alleycat.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/alleycat_preview.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/catalog.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/deep_sea.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/deep_sea_preview.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/default_racer.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/grand_prix.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/grand_prix_preview.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/kart_collection.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/rivet.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/sovereign.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/sovereign_preview.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/spark.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/spark_preview.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/stardust.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/stardust_preview.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/temporary_kart.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/vandal.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/wildfire.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/roster/wildfire_preview.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/drift_exit_brust.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/drift_exit_brust.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/drift_ignition.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/drift_ignition.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/Engine 5.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/Engine 5.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/item_box_break.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/item_box_break.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/item_box_confirmation.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/item_box_confirmation.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/scrolling_item_box.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/scrolling_item_box.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/sliding 2.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/sliding 2.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/Spark 1.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/Spark 1.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/Spark 2.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/Spark 2.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/Spark 3.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/Spark 3.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/surfaces/asphalt.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/surfaces/boost_pad.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/surfaces/grass.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/surfaces/sand.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/figure_8_environment_profile.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/figure_8_road_reconstruction.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/figure_8_trace.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/yoshi_ds_trace.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/yoshi_environment_layout.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/city_square/centerline.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/city_square/fountain_lane.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/city_square/layout.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/city_square/left_street.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/city_square/structural_plan.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/city_square/structural_report.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/city_square/survey.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/city_square/widths.tres"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Bikini_bottom/Blender/bikini_bottom_elevation_centerline.csv.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Bikini_bottom/Blender/bikini_bottom_test.blend.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Bikini_bottom/Blender/bikini_bottom_track_blockout.blend.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Bikini_bottom/Blender/centerline_export.csv.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Bikini_bottom/Exports/bikini_bottom_environment_v01.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Bikini_bottom/Exports/bikini_bottom_test_track.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Bikini_bottom/Exports/bikini_bottom_test_track_mesh.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Bikini_bottom/Exports/bikini_bottom_track_blockout.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Baby_park/Blender/Baby_park.blend.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/tracks/Baby_park/Export/Baby_park_v1.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/reserve/reserve_not_to_use_drift.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged resources/sfx/reserve/reserve_not_to_use_drift.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/brand/README.md"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/brand/turbo_riot_logo.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/gameplay/circuit8_speed_pad.svg.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/gameplay/city_roof.svg.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/gameplay/city_stone.svg.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/gameplay/city_timber.svg.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/icons/banana.svg.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/icons/green_shell.svg.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/icons/mushroom.svg.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/icons/red_shell.svg.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/main_menu_first.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/main_menu_first.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/main_menu_second.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/main_menu_second.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/main_menu_third.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/main_menu_third.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/racing_final_lap.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/racing_final_lap.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/racing_general.wav"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/music/racing_general.wav.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/baron.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/blaze.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/comet.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/dash.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/echo.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/kat.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/rivet.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/temporary.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/ui/racers/volt.png.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/alleycat/alleycat.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/deep_sea/deep_sea.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/grand_prix/grand_prix.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/shared/kart_template.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/shared/kart_template_metrics.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/sovereign/sovereign.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/spark/spark.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/stardust/stardust.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/vandal/vandal.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/vandal/vandal_metrics.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/karts/wildfire/wildfire.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/architectural_links.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/coast_and_terrain.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/corner_house.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/driving_surfaces.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/fountain.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/harbour_house.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/manifest.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/merchant_house.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/narrow_house.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/stairs_and_dock_structure.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/townhouse.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/city_square/wide_house.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8/approach_verges.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8/bridge_shell.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8/grandstand.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/bridge_infrastructure.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/control_tower.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/curved_grandstand.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/floodlight_mast.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/garage_bay.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/site_finishes.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/sponsor_panel.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/stadium_manifest.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/stadium_perimeter.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/start_gantry.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/figure8_stadium/track_safety.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/yoshi/flowerbed.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/yoshi/garden_tree.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/yoshi/garden_tunnel.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/yoshi/island.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/yoshi/paddock_house.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/yoshi/race_tower.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/environment/yoshi/sea.gdshader.uid"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/characters/rivet/rivet.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/characters/rivet/rivet_metrics.json"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/characters/shared/character_template.glb.import"
+    },
+    {
+      "pass": true,
+      "check": "Unchanged assets/characters/shared/character_template_metrics.json"
+    },
+    {
+      "pass": true,
+      "check": "Reviewed scripts/audio/audio_director.gd"
+    },
+    {
+      "pass": true,
+      "check": "Reviewed scripts/items/item_system.gd"
+    },
+    {
+      "pass": true,
+      "check": "Reviewed scripts/items/loot_box.gd"
+    },
+    {
+      "pass": true,
+      "check": "Reviewed scripts/items/kart_inventory.gd"
+    },
+    {
+      "pass": true,
+      "check": "Reviewed scripts/ui/item_slot.gd"
+    },
+    {
+      "pass": true,
+      "check": "Preserved metadata/engine/drift/music project.godot"
+    },
+    {
+      "pass": true,
+      "check": "Preserved metadata/engine/drift/music export_presets.cfg"
+    },
+    {
+      "pass": true,
+      "check": "Preserved metadata/engine/drift/music scenes/hud.tscn"
+    },
+    {
+      "pass": true,
+      "check": "Preserved metadata/engine/drift/music scripts/audio/kart_audio.gd"
+    },
+    {
+      "pass": true,
+      "check": "Preserved metadata/engine/drift/music scripts/audio/kart_audio_profile.gd"
+    },
+    {
+      "pass": true,
+      "check": "Preserved metadata/engine/drift/music scripts/audio/music_controller.gd"
+    },
+    {
+      "pass": true,
+      "check": "Preserved metadata/engine/drift/music resources/audio/local_kart_audio.tres"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash AGENTS.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash README.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash ROADMAP.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/acceptance.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/additional-karts.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/architecture.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/asset-contract.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/bikini-bottom-workflow-review.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/blender-circuit-workflow.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/blender-road-export.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/circuit-gallery.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/circuit-performance.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/city-square-architecture.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/city-square-feedback.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/city-square-structure.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/city-square-transitions.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/city-square.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/controls.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/figure-8-crossing-fix.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/figure8-environment.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/figure8-final-polish.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/figure8-road-reconstruction.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/figure8-stadium.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/history-sources.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/item-box-audio.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/kart-collection.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/music.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/playable-alpha.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/power-up-balancing.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/power-up-mayhem.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/presentation-investigation.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/race-interface.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/racer-selection.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/racing-competitors.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/README.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/roadmap.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/roster-integration.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/sound-of-speed.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/testing-grounds.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/track-reference.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/v0.2.0-audit.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/v0.3.0-audit.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/v0.4.0-audit.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/v0.5.0-audit.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/validation.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/version-maintenance.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/vertical-stability.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/yoshi-environment.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/archive/versioning-through-v0.7.3.md"
+    },
+    {
+      "pass": true,
+      "check": "ASCII dash docs/testing/ACCEPTANCE_CHECKLIST.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/race-interface.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/README.md#circuits-and-authoring"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> ROADMAP.md#grand-prix-first"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/README.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/controls.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/blender-circuit-workflow.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/playable-alpha.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/controls.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/power-up-mayhem.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/power-up-balancing.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/sound-of-speed.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/music.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> CHANGELOG.md#development-history"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/asset-contract.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/kart-collection.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/additional-karts.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/architecture.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/track-reference.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/vertical-stability.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/presentation-investigation.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/sound-of-speed.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/item-box-audio.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/race-interface.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/testing/ACCEPTANCE_CHECKLIST.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/v0.3.0-audit.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/acceptance.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> ROADMAP.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/racing-competitors.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> AGENTS.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> AGENTS.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "Link README.md -> docs/validation.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> ../README.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> ../VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> ../CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> ../ROADMAP.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> validation.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> testing/ACCEPTANCE_CHECKLIST.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> ../AGENTS.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> controls.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> playable-alpha.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> race-interface.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> sound-of-speed.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> item-box-audio.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> music.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> racer-selection.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> kart-collection.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> additional-karts.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> asset-contract.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> roster-integration.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> racing-competitors.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> power-up-mayhem.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> power-up-balancing.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> v0.3.0-audit.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> ../ROADMAP.md#grand-prix-first"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> circuit-gallery.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> testing-grounds.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> circuit-performance.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> figure8-stadium.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> figure8-final-polish.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> yoshi-environment.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> city-square.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> blender-circuit-workflow.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> bikini-bottom-workflow-review.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> archive/versioning-through-v0.7.3.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> vertical-stability.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> v0.4.0-audit.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> v0.5.0-audit.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> version-maintenance.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/README.md -> ../VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/sound-of-speed.md -> item-box-audio.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/sound-of-speed.md -> validation.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/sound-of-speed.md -> testing/ACCEPTANCE_CHECKLIST.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/sound-of-speed.md -> ../artifacts/v074_files.json"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/item-box-audio.md -> ../artifacts/v074_item_box_collected.png"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/item-box-audio.md -> ../artifacts/v074_item_box_scrolling.png"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/item-box-audio.md -> ../artifacts/v074_item_box_revealed.png"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/item-box-audio.md -> ../artifacts/v074_item_box_files.json"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/versioning-policy.md -> ../VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/versioning-policy.md -> ../CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/versioning-policy.md -> ../ROADMAP.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/versioning-policy.md -> ../README.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/versioning-policy.md -> ../docs/README.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/versioning-policy.md -> ../docs/archive/versioning-through-v0.7.3.md"
+    },
+    {
+      "pass": true,
+      "check": "Link docs/versioning-policy.md -> ../AGENTS.md"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> VERSIONING.md"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> CHANGELOG.md"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> docs/testing/ACCEPTANCE_CHECKLIST.md"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> docs/README.md#circuits-and-authoring"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> docs/figure8-stadium.md"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> docs/figure8-final-polish.md"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> docs/versioning-policy.md"
+    },
+    {
+      "pass": true,
+      "check": "Link ROADMAP.md -> AGENTS.md"
+    },
+    {
+      "pass": true,
+      "check": "All original 356 checks/history preserved verbatim"
+    },
+    {
+      "pass": true,
+      "check": "Cumulative criteria 1-366"
+    },
+    {
+      "pass": true,
+      "check": "User historical narrative preserved verbatim"
+    },
+    {
+      "pass": true,
+      "check": "Previous changelog records preserved verbatim"
+    },
+    {
+      "pass": true,
+      "check": "Historical report additional_karts_contact_regression.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report additional_karts_metrics.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report additional_karts_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report ai_race_0_7_3_all_ai.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report ai_race_1_12_1_all_ai.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report ai_race_1_7_3_all_ai.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report ai_race_1_7_3_idle.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report ai_race_2_7_3_all_ai.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report balance_ai_race_0_7_1_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report balance_ai_race_1_7_1_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report balance_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report competitors_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report eight_kart_clearance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report eight_kart_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report figure8_road_before.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report figure8_road_milestone_a.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report items_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report kart_collection_clearance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report kart_collection_contact_regression.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report kart_collection_metrics.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report kart_collection_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_city_contact_regression.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_city_locality_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_city_roof_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_physical_race_1.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_physical_race_3.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_playback_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_state_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_asset_metrics.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_city_contact_regression.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_city_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_contact_regression.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_export.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_figure8_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_locality_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_local_race.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_music_playback.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_perf_after.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_perf_after_batched.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_perf_after_matched.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_perf_after_unbatched.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_perf_before.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_perf_before_matched.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_reference_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_roof_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_tests.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_integration_yoshi_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report roster_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v05_ai_race_0_7_1_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v05_ai_race_1_7_1_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v05_ai_race_2_7_1_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v05_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_circuit_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_after_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_before_entry.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_before_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_clearance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_editor.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_entry.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_native_lap.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_sources.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_architecture_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_corrected_ai_race_2_7_1_all_ai_baseline.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_diag_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_feedback_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_feedback_contact.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_feedback_editor.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_feedback_house_preservation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_feedback_native_lap.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_feedback_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_gate_probe_ai_race_2_7_1_all_ai_baseline.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_initial_ai_race_2_7_1_all_ai_baseline.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_initial_native_lap.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_initial_stair_times.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_native_lap.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_player_launch.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_probe2_ai_race_2_7_1_all_ai_baseline.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_probe_ai_race_2_7_1_all_ai_baseline.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_roof_diagnosis.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_stair_times.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_structural_after_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_structural_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_structural_before_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_structural_diagnosis.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_structural_editor.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_structural_native_lap.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_structural_preservation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_structure_physics.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_after_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_ai_race_2_7_1_all_ai_baseline.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_before_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_changes.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_clearance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_driving.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_editor.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_feedback_contact.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_native_lap.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_roof_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_structure_physics.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_transitions_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_crossing_fix_figure_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_crossing_fix_reference_ai_race_2_7_1_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_crossing_fix_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_crossing_fix_yoshi_ds_ai_race_2_7_1_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_figure8_environment_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_figure8_environment_baseline.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_figure8_environment_comparison.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_figure8_environment_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_figure8_milestone_a_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_figure8_milestone_a_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_figure_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_figure_final_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_final_polish_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_final_polish_native_lap.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_final_polish_pad_ai.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_final_polish_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_final_polish_preservation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_performance_reference_ai_race_2_7_1_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_performance_yoshi_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_stadium_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_stadium_native_lap.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_stadium_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_trace_comparison.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_yoshi_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_yoshi_environment_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_yoshi_environment_baseline.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_yoshi_environment_comparison.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_yoshi_environment_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_capture_lineup.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_city_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_contact_regression.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_figure8_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_integration_regressions.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_locality_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_music_playback.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_reference_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_roof_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_selection_tests.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v071_yoshi_ai_race_2_7_3_all_ai_items.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v072_version_maintenance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_documentation_audit_20261130.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_history_reconstruction_20261130.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_history_voice_20261130.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_interface_locality_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_interface_performance.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_interface_roof_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_interface_tests.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_music_playback.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_punctuation_20261130.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v073_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v074_audio_locality_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v074_audio_roof_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v074_documentation_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v074_files.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v074_kart_audio_playback.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v074_kart_audio_tests.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v074_music_playback.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_playback_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_feedback_contact.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report music_playback_validation.json"
+    },
+    {
+      "pass": true,
+      "check": "Historical report v061_city_feedback_contact.json"
+    },
+    {
+      "pass": true,
+      "check": "Passing current result v074_item_box_audio_tests.json"
+    },
+    {
+      "pass": true,
+      "check": "Passing current result v074_item_box_playback.json"
+    },
+    {
+      "pass": true,
+      "check": "Passing current result v074_items_kart_playback.json"
+    },
+    {
+      "pass": true,
+      "check": "Passing current result v074_items_music_playback.json"
+    },
+    {
+      "pass": true,
+      "check": "Passing current result v074_items_roof_audit.json"
+    },
+    {
+      "pass": true,
+      "check": "Passing current result v074_items_locality_audit.json"
+    }
+  ]
+}

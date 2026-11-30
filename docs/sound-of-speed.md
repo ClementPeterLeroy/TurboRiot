@@ -2,6 +2,8 @@
 
 Runtime **0.7.4-dev**, Windows **0.7.4.0**, Unreleased pending developer acceptance. This patch integrates existing local-player engine/drift recordings. Music, physics, charge thresholds, boosts, items, AI, roster and circuits retain their existing implementation.
 
+The continued v0.7.4 [item-box audio integration](item-box-audio.md) adds spatial collection, visual-driven roulette ticks and reward confirmation. Engine/drift sources and tuning remain unchanged. The initial delivery measurements and file manifest below retain their original context.
+
 ## Recording dependencies
 
 All recordings are the existing stereo, 48 kHz, 16-bit PCM WAVs in `resources/sfx/`. No new recordings, synthesis, normalization, trimming or replacement of these files is performed.
@@ -39,6 +41,8 @@ Pitch uses actual horizontal speed normalized against the existing base maximum,
 
 All values are on KartAudioProfile. Change sound tuning there, not KartConfig. Effects bus volume/mute and Master settings apply; Music remains independently controlled.
 
+Current drift ignition tuning is **-3 dB** (3 dB above the initial -6 dB), starting **9.3 ms** into its recording near a low-amplitude stereo crossing. `ignition_start_seconds` and `ignition_gain_db` are on KartAudioProfile. The authoritative drift-entry event is unchanged; this only brings the recorded attack forward. Local developer WAV revisions are preserved; initial source-format/validation measurements above retain their historical context.
+
 ## Drift, charge and release
 
 Only an authoritative inactive-to-active drift edge plays ignition. Friction starts once per entry, varies subtly with existing lateral velocity and fades exponentially after an abort. It is stopped immediately on accepted mini-turbo release. No duplicate sliding instances accumulate during rapid drift changes.
@@ -70,7 +74,7 @@ godot --path . --audio-driver Dummy --script tests/validate_music_playback.gd
 
 Never use `--fixed-fps` for native mixer probes. They require real wall-clock playback and use a temporary isolated settings path. Dummy is sufficient for decoder/PCM assertions; run the game normally with speakers/headphones for listening.
 
-2026-11-30: full headless suite **4,455 checks, zero failures**, including **470 audio/scope checks**. Real controller tests reach maximum charge, release into one actual mini-turbo, interrupt through an item hit, recover and cancel a new drift while airborne. Four deterministic two-second stage samples produce **4 / 7 / 11 / 14** spark events. Scope hashes preserve 371 existing runtime/resource files, including every source recording and music implementation; exactly five existing integration/metadata files are authorized to change.
+2026-11-30, initial engine/drift delivery: full headless suite **4,455 checks, zero failures**, including **470 audio/scope checks**. Real controller tests reach maximum charge, release into one actual mini-turbo, interrupt through an item hit, recover and cancel a new drift while airborne. Four deterministic two-second stage samples produce **4 / 7 / 11 / 14** spark events. Scope hashes preserve 371 existing runtime/resource files, including every source recording and music implementation; exactly five existing integration/metadata files are authorized to change.
 
 Native kart audio probe: **59 checks, zero failures**. Measures nonzero decoded Effects PCM; crosses both loop seams; checks retained transports during speed changes and pause/resume; tests mute/volume, finish/restart/menu cleanup and sampled Master peaks. With existing racing music at the isolated default settings, sampled peak stays below **0.12** during engine/ignition/maximum-charge/release stages. This is sampled headroom, not a guarantee for every combination or user gain setting. The unchanged native music probe also passes; detailed dated results are in [validation](validation.md).
 

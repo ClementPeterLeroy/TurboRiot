@@ -14,7 +14,7 @@ implementation evidence and future work; it is not another release history.
 | [Version policy](versioning-policy.md) | Current metadata, exact titles, naming, acceptance and maintenance rules. |
 | [ROADMAP.md](../ROADMAP.md) | Future scope, priorities, dependencies and deferred work. |
 | [Validation](validation.md) | Dated automated results and their practical limits. |
-| [Cumulative acceptance checklist](testing/ACCEPTANCE_CHECKLIST.md) | All 356 permanent checks and developer-reported manual status. |
+| [Cumulative acceptance checklist](testing/ACCEPTANCE_CHECKLIST.md) | All 368 permanent checks and developer-reported manual status. |
 | [Maintenance policy](../AGENTS.md) | Required end-of-task documentation/delivery and manual-only version control. |
 
 Do not infer a release from an implementation entry, version label, test pass or
@@ -25,7 +25,7 @@ its existing pending-acceptance status.
 ## Current systems
 
 - [Controls](controls.md), [application/configuration](playable-alpha.md),
-  [Race Interface](race-interface.md), [recorded kart SFX](sound-of-speed.md) and [music](music.md).
+  [Race Interface](race-interface.md), [recorded kart SFX](sound-of-speed.md), [item-box audio](item-box-audio.md) and [music](music.md).
 - [Racer identities, selection and event lineups](racer-selection.md),
   [kart collection](kart-collection.md), [Alleycat/Sovereign](additional-karts.md),
   [asset contract](asset-contract.md) and [runtime visual integration](roster-integration.md).

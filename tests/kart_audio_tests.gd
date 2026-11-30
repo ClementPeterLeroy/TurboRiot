@@ -7,10 +7,12 @@ func run(s: SceneTree) -> void:
 	var start: int=s.checks
 	var failed: int=s.failures
 	var scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/sound_of_speed_scope.json"))
+	var item_scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/item_box_audio_scope.json")).approved_code_hashes
+	item_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/audio_feedback_scope.json")).approved_code_hashes,true)
 	for path in scope.unchanged_runtime:
-		s.check(FileAccess.get_sha256("res://"+path)==scope.unchanged_runtime[path],"Audio patch preserves "+path)
+		s.check(FileAccess.get_sha256("res://"+path)==item_scope.get(path,scope.unchanged_runtime[path]),"Audio patch preserves "+path)
 	for path in scope.approved_code_hashes:
-		s.check(FileAccess.get_sha256("res://"+path)==scope.approved_code_hashes[path],"Explicit audio/version scope "+path)
+		s.check(FileAccess.get_sha256("res://"+path)==item_scope.get(path,scope.approved_code_hashes[path]),"Explicit audio/version scope "+path)
 	var invalid := KartAudioProfile.new()
 	s.check(not invalid.issues().is_empty(),"Missing recordings produce compatibility diagnostics")
 	var profile := preload("res://resources/audio/local_kart_audio.tres") as KartAudioProfile
