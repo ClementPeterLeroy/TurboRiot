@@ -13,6 +13,7 @@ var racer_selection: RacerSelection
 var gallery: CircuitGallery
 var home_view: HomePresentation
 var credits_view: CreditsPresentation
+var settings_view: SettingsPresentation
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -72,6 +73,8 @@ func _resize() -> void:
 	_column.custom_minimum_size.x = minf(640, maxf(260, size.x - 48))
 
 func page(title: String, detail: String, overlay := false) -> void:
+	if is_instance_valid(settings_view):
+		remove_child(settings_view);settings_view.queue_free();settings_view=null
 	if is_instance_valid(credits_view):
 		remove_child(credits_view);credits_view.queue_free();credits_view=null
 	if is_instance_valid(home_view):
@@ -193,3 +196,7 @@ func show_credits() -> void:
 	_column.visible = false
 	credits_view = CreditsPresentation.new()
 	add_child(credits_view)
+
+func show_settings(view: SettingsPresentation) -> void:
+	_column.visible=false;settings_view=view;add_child(view)
+	focusables.assign(view.focusables)

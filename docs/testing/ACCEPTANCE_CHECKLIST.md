@@ -692,3 +692,62 @@ Checks 1-401 and their recorded status remain unchanged. Current version stays 0
 - [ ] **411. Failure recovery.** Missing/incompatible video, stopped playback and a stalled decoder produce a diagnostic warning and safely open the menu. Failure cannot block the game indefinitely.
 - [ ] **412. Windows package.** Export includes the playable OGV and duration metadata, excludes the source MP4, plays without external codecs/programs and reaches the normal menu. Test a complete executable on the target PC.
 - [ ] **413. Lifecycle/regression.** Video/audio resources are released after transition. Credits, menu music, racer/circuit selection, pause, racing and all retained mechanics remain correct; close the window safely during movie/transition/menu.
+
+
+## v0.7.5 - Race introduction and post-race driving - manual acceptance pending
+
+Checks 1-413 and their status remain unchanged. Runtime stays 0.7.5-dev - Race Day.
+
+- [ ] **414. Launch recording.** Start Race plays the supplied confirmation once; rapid repeated confirmation launches one race and does not restart/cut its audio.
+- [ ] **415. Four circuit introductions.** Desert Run, Circuit 8, Serpent Coast and City Square automatically show their authored paths with the complete initialized field.
+- [ ] **416. Grid lock.** All seven karts remain stationary throughout the introduction/settling/countdown; timing, checkpoints and item interactions remain inactive.
+- [ ] **417. Flyover presentation.** Review the five-second movement, camera framing and environment clearance; racing HUD and debug overlays stay hidden.
+- [ ] **418. Fanfare.** The supplied trumpet recording begins with the flyover, resolves naturally and never overlaps countdown audio.
+- [ ] **419. Camera settling.** Chase camera and normal HUD return for two seconds with no READY card, extra prompt or input needed.
+- [ ] **420. Countdown.** One unchanged continuous recording accompanies 3,2,1 at one-second intervals, then START.
+- [ ] **421. Simultaneous release.** At the fourth horn, human/AI control, official timing, competition and existing race music start together.
+- [ ] **422. Final horn.** The final horn continues naturally during racing; START disappears one second after release.
+- [ ] **423. Pause and cleanup.** Pause/resume preserves both phase clock and audio transport. Restart/abandon cancels stale sequences without duplicate signals.
+- [ ] **424. Post-race continuity.** Finishing preserves the same kart, character, velocity, transform and chase camera; safe AI takes over without stopping or teleporting.
+- [ ] **425. Ghost competition.** Finished karts cannot block rivals, influence traffic, collect/use items or leave active owned projectiles.
+- [ ] **426. Official records.** Additional post-race laps/recovery cannot change official time, lap records or finish position.
+- [ ] **427. Live classification.** Unfinished opponents keep racing under existing grace/timeout rules; results update as they finish rather than prematurely assigning DNF.
+- [ ] **428. Results input.** Keyboard/mouse/controller navigation works over moving scenery and never controls the finished kart.
+- [ ] **429. Post-race recovery.** Cruising follows the racing line at safe speed and recovers if genuinely stuck; restart/menu disposes its controller.
+- [ ] **430. Fallbacks.** Missing shot/audio still allows an automatic race start using the grid view; future circuits can supply metadata without controller changes.
+- [ ] **431. Modes and lineup.** Quick Race, Time Trial, normal restart and fewer opponents work; restart preserves selected circuit and racer lineup.
+- [ ] **432. Device regression.** Review 1080p target-PC frame pacing, high-speed camera stability, audio balance, physical input and all retained racing/item/physics checks.
+- [ ] **433. Package and future events.** Validate a full Windows executable. Grand Prix progression/points remain unavailable and must be tested when that mode is implemented; no championship completion is claimed here.
+
+
+## v0.7.5 - Fixed Settings page - manual acceptance pending
+
+Checks 1-433 and their status remain unchanged. Runtime stays 0.7.5-dev - Race Day.
+
+- [ ] **434. Fixed layout.** All supported resolutions and UI scales show equal VIDEO/AUDIO columns and BACK/APPLY on one page, without scrolling, clipping or overlap.
+- [ ] **435. Actual values.** Display Mode, Resolution, continuous 85-125% UI Scale and VSync initialize from the real saved configuration; no Controls paragraph remains.
+- [ ] **436. Volume preview.** Master, Music and Sound Effects independently preview slider changes immediately on existing audio buses.
+- [ ] **437. Mute state.** Each channel independently toggles its icon/state, dims its slider and keeps the selected volume; unmute restores that value.
+- [ ] **438. Effective output.** Master mute silences everything; Music mute affects music only; Effects mute affects SFX only. Test actual headphones/speakers.
+- [ ] **439. Apply.** Apply saves values/mutes, stays on Settings and shows subtle success feedback; restarting restores them.
+- [ ] **440. Display Keep.** Changing mode/resolution previews the display; Keep within ten seconds persists it.
+- [ ] **441. Display rollback.** Revert, Escape or waiting ten seconds restores the working mode/resolution without saving the unsafe preview.
+- [ ] **442. Dirty Back.** Back/Escape/B with unsaved changes asks to discard; cancel stays on Settings with edits; discard restores saved audio and returns.
+- [ ] **443. Navigation.** Mouse, keyboard and controller operate every selector, slider, mute, footer button and confirmation dialog with visible focus.
+- [ ] **444. Pause route.** Settings from Pause preserves the frozen race and returns to Pause; audio previews and rollback timers remain functional while paused.
+- [ ] **445. Failure/regression.** Saving failures report failure and retain the prior saved configuration. Check existing music, startup/race presentation, selection, races and target-device display recovery before acceptance.
+
+
+## v0.7.5 - City Square and item contact corrections - manual acceptance pending
+
+Checks 1-445 and their recorded status remain unchanged.
+
+- [ ] **446. Human transition.** Drive garden to avenue at low, medium and high speed; no false braking, impact or near-stop. Verify both sides of the full paved passage.
+- [ ] **447. AI transition.** Review all AI through the same bend at each difficulty, including traffic, without stalls or forced recovery.
+- [ ] **448. Road preservation.** Verify road height/clearance, grass edges, scenery and camera remain correct at the contact patch and its boundaries.
+- [ ] **449. Stationary pickup.** An eligible stationary human or AI overlapping a box breaks it and receives exactly one item.
+- [ ] **450. Rejected overlap retry.** Overlap with a full slot, consume/clear that item while stationary, then collect the still-available box without needing to exit/reenter.
+- [ ] **451. Duplicate prevention.** Remain in contact through respawn after a successful pickup: no repeated award until exit/reentry; competing human/AI contacts receive one award per box activation.
+- [ ] **452. Feedback and respawn.** Existing break effect/sound and five-second timer remain intact; movement, empty/full inventory and existing cooldown behaviour remain correct.
+- [ ] **453. Lifecycle.** Recovery, restart, pre-race locks and finished ghosts retain item restrictions; no extra awards or stuck contact latches.
+- [ ] **454. Circuit/device regression.** Regress other circuits, checkpoints, normal momentum/drifting, target-PC frame pacing and sustained seven-racer City play before accepting this patch.

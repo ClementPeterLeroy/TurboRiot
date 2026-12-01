@@ -1,0 +1,26 @@
+{
+  "version": "0.7.5-dev",
+  "windows": "0.7.5.0",
+  "title": "Race Day",
+  "status": "Unreleased",
+  "full_suite": {
+    "checks": 7240,
+    "failures": 0
+  },
+  "native": {
+    "checks": 55,
+    "failures": 0
+  },
+  "preserved_source_paths": 415,
+  "actual_native_timeout_test_seconds": 10.2,
+  "manual_acceptance": false,
+  "git_operations": false,
+  "headless_editor_import": {
+    "exit_code": 1,
+    "new_script_errors": 0,
+    "remaining_diagnostics": [
+      "Existing unsupported reserved Race_Selection_Validation.wav import",
+      "Existing Windows certificate-store warning"
+    ]
+  }
+}

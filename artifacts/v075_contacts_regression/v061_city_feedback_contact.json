@@ -1,0 +1,38 @@
+[
+	{
+		"lane": -8.0,
+		"largest_step": 0.366723120212555,
+		"lateral_shift": 0.0,
+		"sector": "finish"
+	},
+	{
+		"lane": 0.0,
+		"largest_step": 0.366722911596298,
+		"lateral_shift": 0.0,
+		"sector": "finish"
+	},
+	{
+		"lane": 8.0,
+		"largest_step": 0.366723150014877,
+		"lateral_shift": 0.0,
+		"sector": "finish"
+	},
+	{
+		"lane": -8.0,
+		"largest_step": 0.366676330566406,
+		"lateral_shift": -0.00000762939453125,
+		"sector": "plaza"
+	},
+	{
+		"lane": 0.0,
+		"largest_step": 0.366668701171875,
+		"lateral_shift": 0.000030517578125,
+		"sector": "plaza"
+	},
+	{
+		"lane": 8.0,
+		"largest_step": 0.366695404052734,
+		"lateral_shift": -0.00177764892578125,
+		"sector": "plaza"
+	}
+]

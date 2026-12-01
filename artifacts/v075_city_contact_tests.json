@@ -1,0 +1,75 @@
+{
+	"checks": 12,
+	"failures": 0,
+	"observations": [
+		{
+			"completed": true,
+			"human_initial_speed": 4.0,
+			"minimum_speed": 4.0
+		},
+		{
+			"completed": true,
+			"human_initial_speed": 12.0,
+			"minimum_speed": 12.0
+		},
+		{
+			"completed": true,
+			"human_initial_speed": 22.0,
+			"minimum_speed": 18.1015510559082
+		},
+		{
+			"ai_lane": -6.0,
+			"completed": true,
+			"fraction": 0.3,
+			"minimum_speed": 7.05450105667114
+		},
+		{
+			"ai_lane": -6.0,
+			"completed": true,
+			"fraction": 0.7,
+			"minimum_speed": 7.29857730865479
+		},
+		{
+			"ai_lane": -6.0,
+			"completed": true,
+			"fraction": 1.0,
+			"minimum_speed": 7.29829692840576
+		},
+		{
+			"ai_lane": 0.0,
+			"completed": true,
+			"fraction": 0.3,
+			"minimum_speed": 6.94795417785645
+		},
+		{
+			"ai_lane": 0.0,
+			"completed": true,
+			"fraction": 0.7,
+			"minimum_speed": 7.18313121795654
+		},
+		{
+			"ai_lane": 0.0,
+			"completed": true,
+			"fraction": 1.0,
+			"minimum_speed": 7.18151187896729
+		},
+		{
+			"ai_lane": 6.0,
+			"completed": true,
+			"fraction": 0.3,
+			"minimum_speed": 6.73306179046631
+		},
+		{
+			"ai_lane": 6.0,
+			"completed": true,
+			"fraction": 0.7,
+			"minimum_speed": 7.92435073852539
+		},
+		{
+			"ai_lane": 6.0,
+			"completed": true,
+			"fraction": 1.0,
+			"minimum_speed": 7.90476655960083
+		}
+	]
+}

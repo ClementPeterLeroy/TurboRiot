@@ -183,3 +183,19 @@ RaceSetup validates mode, 0-6 menu opponents, difficulty, 1-20 laps and driving 
 RaceManager field_completed seals overall results exactly once. Managed sessions clear actors/inventories and stop item/race timers while HUD/camera remain live; player-first finish still permits remaining AI/DNF policy. PlayerInput assignment and resume release protection prevent menu/gameplay overlap. Managed HUD routes Restart/Main Menu to the application and offers focusable result scrolling.
 
 ConfigFile settings validate type/range/defaults and persist locally. AudioDirector owns Music/Effects buses into Master, one modulated engine loop, drift/music loops and a bounded effect pool. ItemSystem delegates managed cues through a signal; wall/contact/lap/state/accepted-boost events supply remaining hooks. An activation serial tracks repeated accepted mini-turbos without altering boost physics or speed-line eligibility. The v0.6.0 alpha integration introduced no track/camera/handling framework; v0.6.1 adds the circuit layer described above. See [alpha architecture, file map and procedures](playable-alpha.md).
+
+
+## Race Day presentation lifecycle
+
+RaceManager extends the existing RaceSession states with INTRODUCTION and GRID_SETTLING; COUNTDOWN/RACING/FINISHED retain their competition meanings. Normal application launches and restarts initialize ground contact behind loading, then run the automatic sequence. RaceSession owns the countdown/racing clock. The existing explicit countdown-only tooling API remains for isolated regression fixtures, without a player-facing bypass.
+
+RaceDayConfig centralizes flyover/settling timing, recorded cues and the separate safe post-race decision profile. TrackDefinition supplies a RaceIntroShot containing camera/look-at curves; the reusable camera scene also exposes editable Path3D nodes. Missing paths use a grid establishing shot. The existing chase-camera implementation is unchanged.
+
+AudioDirector owns RacePresentationAudio's three bounded transports. The launch recording survives race rebinding; pause preserves intro/countdown decoder positions. MusicManager silences its transports through presentation and starts existing racing music at START.
+
+Finishers keep their physical kart/velocity and receive PostRaceInput, derived from the same AI pursuit controller. They become world-only collision ghosts; inventories, owned/targeting projectiles and competitive effects are retired. Active drivers ignore ghosts in traffic decisions. Official sessions remain FINISHED, so continuing laps cannot alter results. The manager stays simulated after final classification and restores/releases post-race input on reset or scene disposal. No Grand Prix scoring/progression is implemented by these presentation changes.
+
+
+## Fixed settings presentation
+
+AlphaMenu owns one SettingsPresentation component per settings visit and hides its generic scrolling column. The component edits the application's existing draft AppSettings directly. Audio preview uses the same three buses; the application owns persistence, dirty-discard dialogs and the ten-second display confirmation timer. The timer runs with the existing ALWAYS application while a race is paused. Pending display changes save only after Keep; rollback preserves unrelated draft edits. No second settings store or global scaling system is introduced.

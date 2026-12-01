@@ -2,8 +2,8 @@
 	"checks": 11,
 	"failures": 0,
 	"metrics": {
-		"countdown_to_go_ms": 2994,
+		"countdown_to_go_ms": 3002,
 		"go_audio_position": 2.97505664825439,
-		"intro_pcm_peak": 0.122405618429184
+		"intro_pcm_peak": 0.0419020168483257
 	}
 }

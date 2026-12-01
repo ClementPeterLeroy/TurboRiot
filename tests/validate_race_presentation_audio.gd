@@ -16,15 +16,18 @@ func run() -> void:
 	app.settings.path="res://.godot/v075_race_sequence/mixer_settings.cfg";app.auto_pause_on_focus_loss=false
 	root.add_child(app)
 	var sound:=app.audio.presentation_audio
+	var resolved:={"finished":false}
+	sound.confirmation.finished.connect(func()->void:resolved.finished=true)
 	var setup:=RaceSetup.new();setup.opponents=6;setup.laps=3
 	app.show_circuits(setup)
-	app.menu.gallery._start.pressed.emit()
+	var launch:=app.menu.gallery._start
+	launch.pressed.emit()
 	var confirmation_decoder:=sound.confirmation.get_stream_playback()
-	app.menu.gallery._start.pressed.emit()
+	launch.pressed.emit()
 	check(sound.counts.confirmation==1 and sound.confirmation.bus==&"Effects","Repeated launch confirmation produces one race and one recorded cue")
 	while app.transitioning:await process_frame
 	var race:=app.game.get_node("RaceManager") as RaceManager
-	check(sound.confirmation.get_stream_playback()==confirmation_decoder,"Scene loading/rebinding preserves confirmation decoder")
+	check(sound.confirmation.get_stream_playback()==confirmation_decoder if sound.confirmation.playing else resolved.finished,"Loading preserves confirmation decoder or permits its natural completion")
 	check(sound.fanfare.playing and not sound.countdown.playing,"Fanfare starts with loaded-grid introduction")
 	var capture:=AudioEffectCapture.new();capture.buffer_length=0.5
 	var bus:=AudioServer.get_bus_index("Master");var index:=AudioServer.get_bus_effect_count(bus)

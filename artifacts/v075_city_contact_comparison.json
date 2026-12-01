@@ -1,0 +1,142 @@
+{
+  "original_collision": [
+    {
+      "initial_lane": -6.0,
+      "ai_speed_fraction": 0.3,
+      "minimum_speed": 0.0,
+      "near_stop_samples": 17,
+      "downward_contact_samples": 2
+    },
+    {
+      "initial_lane": -6.0,
+      "ai_speed_fraction": 0.7,
+      "minimum_speed": 0.0,
+      "near_stop_samples": 13,
+      "downward_contact_samples": 2
+    },
+    {
+      "initial_lane": -6.0,
+      "ai_speed_fraction": 1.0,
+      "minimum_speed": 0.0,
+      "near_stop_samples": 14,
+      "downward_contact_samples": 5
+    },
+    {
+      "initial_lane": 0.0,
+      "ai_speed_fraction": 0.3,
+      "minimum_speed": 0.266665041446686,
+      "near_stop_samples": 13,
+      "downward_contact_samples": 0
+    },
+    {
+      "initial_lane": 0.0,
+      "ai_speed_fraction": 0.7,
+      "minimum_speed": 0.0,
+      "near_stop_samples": 6,
+      "downward_contact_samples": 2
+    },
+    {
+      "initial_lane": 0.0,
+      "ai_speed_fraction": 1.0,
+      "minimum_speed": 0.266666531562805,
+      "near_stop_samples": 2,
+      "downward_contact_samples": 0
+    },
+    {
+      "initial_lane": 6.0,
+      "ai_speed_fraction": 0.3,
+      "minimum_speed": 0.0,
+      "near_stop_samples": 13,
+      "downward_contact_samples": 2
+    },
+    {
+      "initial_lane": 6.0,
+      "ai_speed_fraction": 0.7,
+      "minimum_speed": 1.33332622051239,
+      "near_stop_samples": 2,
+      "downward_contact_samples": 1
+    },
+    {
+      "initial_lane": 6.0,
+      "ai_speed_fraction": 1.0,
+      "minimum_speed": 0.533332228660584,
+      "near_stop_samples": 2,
+      "downward_contact_samples": 1
+    }
+  ],
+  "corrected_regressions": {
+    "checks": 12,
+    "failures": 0,
+    "observations": [
+      {
+        "completed": true,
+        "human_initial_speed": 4.0,
+        "minimum_speed": 4.0
+      },
+      {
+        "completed": true,
+        "human_initial_speed": 12.0,
+        "minimum_speed": 12.0
+      },
+      {
+        "completed": true,
+        "human_initial_speed": 22.0,
+        "minimum_speed": 18.1015510559082
+      },
+      {
+        "ai_lane": -6.0,
+        "completed": true,
+        "fraction": 0.3,
+        "minimum_speed": 7.05447101593018
+      },
+      {
+        "ai_lane": -6.0,
+        "completed": true,
+        "fraction": 0.7,
+        "minimum_speed": 7.29857730865479
+      },
+      {
+        "ai_lane": -6.0,
+        "completed": true,
+        "fraction": 1.0,
+        "minimum_speed": 7.29829692840576
+      },
+      {
+        "ai_lane": 0.0,
+        "completed": true,
+        "fraction": 0.3,
+        "minimum_speed": 6.94796943664551
+      },
+      {
+        "ai_lane": 0.0,
+        "completed": true,
+        "fraction": 0.7,
+        "minimum_speed": 7.18316602706909
+      },
+      {
+        "ai_lane": 0.0,
+        "completed": true,
+        "fraction": 1.0,
+        "minimum_speed": 7.1815505027771
+      },
+      {
+        "ai_lane": 6.0,
+        "completed": true,
+        "fraction": 0.3,
+        "minimum_speed": 6.73306751251221
+      },
+      {
+        "ai_lane": 6.0,
+        "completed": true,
+        "fraction": 0.7,
+        "minimum_speed": 7.92369747161865
+      },
+      {
+        "ai_lane": 6.0,
+        "completed": true,
+        "fraction": 1.0,
+        "minimum_speed": 7.90477752685547
+      }
+    ]
+  }
+}

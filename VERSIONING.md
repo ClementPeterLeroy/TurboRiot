@@ -400,3 +400,34 @@ I kept the official logo independent of the movie. It stays invisible initially,
 I used the player's finished signal for a short fade to black and menu reveal. I stopped and released the cinematic audio before starting the existing menu music. The same saved display and volume settings carry into the application; held input cannot accidentally launch a menu action during the transition. A session guard prevents replay on menu returns, and missing, incompatible or stalled video safely falls back to the menu.
 
 I verified native playback, decoded audio, logo timing, windowed/fullscreen layout and the roughly 0.6-second handoff, alongside the existing menu, music and circuit regressions. The startup remains within 0.7.5-dev - Race Day. Target-device presentation review and full exported executable acceptance remain pending; this does not complete or release the broader patch.
+
+
+#### Circuit introductions, synchronized start and continuing results
+
+I replaced the normal READY confirmation with an automatic sporting-event introduction. After initializing the loaded field on the grid, I run a five-second circuit flyover with the prepared trumpet fanfare, return to the normal chase camera for two seconds, then play the supplied countdown as one continuous recording. The same race clock releases every driver and starts official timing at the fourth horn, three seconds into the countdown. START remains for one second while the horn finishes naturally.
+
+I measured the recordings rather than relying on their descriptions: the fanfare is 4.83 seconds and the countdown 3.80 seconds, with horn attacks close to 0, 1, 2 and 3 seconds. I preserved those source files. I prepared a standard PCM runtime copy of the selection confirmation because its original extensible WAV header was unsupported, and kept that protected voice alive through loading.
+
+I created editable camera/look-at paths for all four playable circuits and a shared grid fallback. Their metadata configures a reusable camera scene; roads, terrain, scenery and the validated chase-camera calculations stay unchanged.
+
+I also transferred finished karts to the existing AI pursuit system using a separate conservative cruising profile. The same kart keeps its physical state and camera, while world-only collision, retired items and traffic filtering remove it from competition. Results remain visible over the moving circuit; unfinished opponents continue under the established classification rules. Official finish times, laps and positions stay locked. Restart restores original input ownership and retains the lineup.
+
+This work remains within 0.7.5-dev - Race Day. Grand Prix points and progression are still planned rather than implemented. Automated/native checks and source preservation are recorded separately from target-device presentation review and developer acceptance.
+
+
+#### Fixed Settings page and display safety
+
+I replaced the scrolling settings form with one balanced page: video on the left, audio on the right and Back/Apply permanently visible. I kept the existing supported resolutions, continuous UI scale and VSync options. The page uses the existing viewport scaling and adapts spacing/type without adding another scaling system or a Controls section.
+
+I kept Master, Music and Effects on their existing buses and save schema. Each volume previews immediately, with a percentage and independent mute button. Muting changes the icon/state and dims the slider without changing its stored value. Apply saves while staying on the page; Back asks before discarding unapplied edits and restores the saved audio only after confirmation.
+
+I found no existing display-confirmation mechanism in the current application code, so I added the requested ten-second safety transaction. Mode/resolution changes preview first; Keep saves them, while Revert or timeout restores the working display. Failed writes do not replace the saved settings object. This stays within 0.7.5-dev - Race Day, with physical-controller and target-device acceptance still pending.
+
+
+#### City Square contact and stationary item pickup
+
+I reproduced the garden-to-avenue speed loss without braking or off-road handling: the old road collision could report a downward ceiling contact while the kart was resting on its asphalt floor, collapsing its forward motion. I tested back-face settings, mesh cleanup and alternative contact representations before changing the production circuit. I replaced only the local collision tessellation with a regular sampled surface, retaining the old collision outside accepted cells and preserving the visible road, buildings, route and kart settings. Cells whose center height could not match the original within 5 mm were left on the original collision. Low, medium and high human-command and AI driving regressions passed through the corrected transition.
+
+For item boxes I found that overlap polling already existed and had no speed requirement. The failed case was a full inventory marking the kart as handled before any award. Emptying that inventory while remaining stationary could never retry. I moved the contact latch after successful pickup, keeping one award per contact, the five-second respawn, existing feedback and item selection. Real stationary human/AI overlap tests reproduced the failure before the change and passed afterward.
+
+These corrections remain within 0.7.5-dev - Race Day, pending manual acceptance. They do not rebalance acceleration/friction or change other circuits.

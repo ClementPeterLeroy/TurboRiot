@@ -1,0 +1,35 @@
+{
+  "version": "0.7.5-dev",
+  "windows_version": "0.7.5.0",
+  "title": "Race Day",
+  "status": "Unreleased",
+  "full_suite": {
+    "checks": 7262,
+    "failures": 0
+  },
+  "targeted": {
+    "checks": 22,
+    "failures": 0
+  },
+  "source_architecture": {
+    "checks": 114,
+    "failures": 0
+  },
+  "source_locality": {
+    "checks": 115,
+    "failures": 0
+  },
+  "preserved_runtime_paths": 418,
+  "external_changes": {
+    "project.godot": "Editor reordered the version_title key during work; settings values unchanged. Left untouched."
+  },
+  "manual_acceptance": false,
+  "git_operations": false,
+  "editor_import": {
+    "new_script_errors": 0,
+    "remaining_diagnostics": [
+      "Existing unsupported reserved WAV import",
+      "Existing Windows certificate store warning"
+    ]
+  }
+}

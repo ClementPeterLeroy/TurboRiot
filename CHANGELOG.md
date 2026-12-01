@@ -11,6 +11,27 @@ Current development is **v0.7.5-dev - Race Day**, Unreleased pending developer a
 
 Menu/credits and startup cinematic implementations added; remaining Race Day work and developer acceptance are pending. Runtime **0.7.5-dev**, Windows **0.7.5.0**, player-facing **v0.7.5 - Race Day**. No earlier development patch is marked released by this version advance.
 
+### City Square and item contact corrections - 2026-12-01
+
+- Reproduced City garden/avenue speed collapses to zero during asphalt travel with no brake input, with erroneous downward contact normals from the old native road trimesh. A local regular contact patch replaces the problematic collision tessellation; exact rectangle clipping preserves original collision outside accepted cells. Center-height agreement is checked within 5 mm; discontinuous/border cells keep their original collision. Visible road/source meshes, route, scenery, physics constants and AI difficulty are unchanged.
+- Loot boxes already poll existing overlaps without a speed condition. Moved the contact latch after successful inventory pickup, allowing stationary retry after a full-inventory rejection while retaining one successful award per contact, respawn, feedback/audio routing and selection rules.
+- Added 22 targeted checks: three human-command speeds, nine fixed-lane AI cases, stationary human/AI pickups, full-slot rejection/retry, simultaneous contact, respawn and duplicate prevention. Full verification and caveats are recorded in [contact corrections](docs/contact-corrections.md). Manual checks 446-454 extend unchanged 1-445. Runtime remains 0.7.5-dev / Windows 0.7.5.0 / Race Day, Unreleased.
+
+### Fixed Settings page - 2026-12-01
+
+- Replaced the scrolling form with a reusable single-page navy VIDEO/AUDIO component, equal panels, visible BACK/APPLY, electric-blue sliders, percentages and independent volume/muted icons. Removed the Controls paragraph; retained five resolutions, continuous 0.85-1.25 UI scale and VSync.
+- Reused AppSettings/ConfigFile and existing Master/Music/Effects buses. Audio previews immediately; mute preserves volume and other channels. Apply stays on the page and reports save success/failure. Dirty Back asks before discard and restores saved audio only on confirmation.
+- Added the requested ten-second mode/resolution preview, Keep/Revert and automatic rollback. This safeguard was not present in the inspected application. Saving follows confirmation; failed saves retain the prior saved object and restore the working display.
+- Layout/transaction validation and limitations: [Settings guide](docs/settings-page.md). Manual checks 434-445 append to unchanged 1-433. Runtime/version metadata remains 0.7.5-dev / Windows 0.7.5.0 / Race Day, Unreleased. No sound assets, racing mechanics or circuit geometry changes.
+
+### Race introductions, countdown and post-race driving - 2026-12-01
+
+- I added a dedicated recorded race-launch confirmation that survives loading and rejects duplicate launches. Its source remains untouched; a standard PCM16 runtime copy preserves the original stereo/96 kHz recording. The unsupported authoring original is excluded from Windows export.
+- I added a reusable editable cinematic camera with independent position/look-at paths for all four playable circuits and a safe grid fallback. Central configuration defaults to five-second flyover and two-second chase settling. Normal launches/restarts remove READY interaction and begin automatically after loaded grid support initializes.
+- I integrated the actual fanfare (4.8305 seconds) and unchanged countdown (3.8026 seconds). Horn onsets measure about 0.012, 1.008, 2.004 and 3.000 seconds. RaceSession releases human/AI controls and timing at three seconds; START clears one second later. Existing music starts through its original architecture; pause holds presentation decoders and clock.
+- I reused AI pursuit for conservative post-race driving on the same physical kart, preserving pose/velocity/model/camera. Finished ghosts cannot interfere through collisions, traffic, loot or owned/targeting projectiles. Results and remaining competitors continue without pausing or changing official finished records. Reset restores input ownership and cleanup removes obsolete controllers.
+- Full/native results and remaining diagnostics are recorded in [race sequence validation](docs/race-day-sequence.md). Manual criteria 414-433 extend unchanged 1-413. Version remains 0.7.5-dev / Windows 0.7.5.0 / Race Day, Unreleased; no Grand Prix scoring/progression, handling rebalance or circuit geometry change is claimed.
+
 ### Startup cinematic - 2026-12-01
 
 - Added independent native VideoStreamPlayer launch scene, played once per application session without skip controls or underlying menu/HUD. The actual `finished` signal begins a 0.3-second fade to black and 0.3-second existing-menu reveal; cinematic audio/resources stop before menu music starts.

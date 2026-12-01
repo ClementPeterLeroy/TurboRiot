@@ -27,6 +27,8 @@ func run(s: SceneTree) -> void:
 	var menu_scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_day_menu_scope.json")).approved_code_hashes
 	menu_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/startup_cinematic_scope.json")).approved_code_hashes,true)
 	menu_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_sequence_scope.json")).approved_code_hashes,true)
+	menu_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/settings_page_scope.json")).approved_code_hashes,true)
+	menu_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/contact_corrections_scope.json")).approved_code_hashes,true)
 	for path in scope.unchanged_runtime:s.check(FileAccess.get_sha256("res://"+path)==menu_scope.get(path,scope.unchanged_runtime[path]),"Consolidated audio preserves "+path)
 	for path in scope.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==menu_scope.get(path,scope.approved_code_hashes[path]),"Explicit audio/observer scope "+path)
 	var app:=load("res://scenes/app.tscn").instantiate() as TurboApplication

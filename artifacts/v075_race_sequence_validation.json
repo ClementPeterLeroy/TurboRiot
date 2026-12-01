@@ -1,0 +1,44 @@
+{
+  "version": "0.7.5-dev",
+  "windows_version": "0.7.5.0",
+  "title": "Race Day",
+  "status": "Unreleased",
+  "full_suite": {
+    "checks": 7185,
+    "failures": 0
+  },
+  "native_four_circuits": {
+    "checks": 113,
+    "failures": 0
+  },
+  "native_audio": {
+    "checks": 11,
+    "failures": 0,
+    "metrics": {
+      "countdown_to_go_ms": 3002,
+      "go_audio_position": 2.97505664825439,
+      "intro_pcm_peak": 0.0419020168483257
+    }
+  },
+  "isolated_pack": {
+    "checks": 11,
+    "failures": 0
+  },
+  "roof_audit": {
+    "checks": 114,
+    "failures": 0
+  },
+  "locality_audit": {
+    "checks": 115,
+    "failures": 0
+  },
+  "scope_preserved_paths": 386,
+  "scope_changed_paths": 16,
+  "limitations": [
+    "Grand Prix progression/points not implemented.",
+    "Original reserved extensible WAV import fails; runtime PCM copy is valid. Export writes a playable pack but command exits nonzero because source import fails.",
+    "Native multi-circuit shutdown reports two OpenGL texture cleanup warnings.",
+    "Physical device acceptance, sustained performance and complete Windows executable pending."
+  ],
+  "git_operations": false
+}

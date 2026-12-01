@@ -1,3 +1,5 @@
+Current race-start behaviour is superseded by [Race Day introductions](race-day-sequence.md): normal launches/restarts automatically fly over the circuit, settle on the grid and count down. Historical READY procedures below describe the earlier baseline.
+
 # v0.6.0-dev - Playable Alpha
 
 Unreleased, pending developer acceptance. Launch the project with **F5** to play the once-per-session [startup cinematic](startup-cinematic.md), then open the existing `scenes/app.tscn` menu. F6 on `app.tscn` still opens the menu directly. The existing `scenes/main.tscn` remains a standalone race/authoring fixture; its direct-run shortcuts are retained for earlier tests. v0.4/v0.5 are not retrospectively accepted or released.

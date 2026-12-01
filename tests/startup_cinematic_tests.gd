@@ -5,6 +5,8 @@ func run(s: SceneTree) -> void:
 	var first: int=s.checks;var failed: int=s.failures
 	var scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/startup_cinematic_scope.json"))
 	var later: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_sequence_scope.json")).approved_code_hashes
+	later.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/settings_page_scope.json")).approved_code_hashes,true)
+	later.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/contact_corrections_scope.json")).approved_code_hashes,true)
 	for path in scope.unchanged_runtime:s.check(FileAccess.get_sha256("res://"+path)==later.get(path,scope.unchanged_runtime[path]),"Startup preserves "+path)
 	for path in scope.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==later.get(path,scope.approved_code_hashes[path]),"Explicit startup scope "+path)
 	var data: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://resources/px/intro_turbo_riot.json"))

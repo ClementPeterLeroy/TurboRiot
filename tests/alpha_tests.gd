@@ -125,13 +125,8 @@ func _application(s: SceneTree) -> void:
 	s.check(app.screen == "config", "Mouse click reaches Quick Race through actual GUI routing")
 	app.show_home()
 	app.show_settings("home")
-	var sliders: Array[HSlider] = []
-	var toggles: Array[CheckBox] = []
-	for child in app.menu.body.get_children():
-		if child is HSlider: sliders.append(child)
-		if child is CheckBox: toggles.append(child)
-	sliders[2].value = 0.19 # UI scale, Master, then Music.
-	toggles[4].button_pressed = true # Fullscreen, VSync, then three mutes.
+	app.menu.settings_view.volumes.Music.value=0.19
+	app.menu.settings_view.mutes.Effects.button_pressed=true
 	s.check(app._draft.volumes.Music == 0.19 and app._draft.volumes.Master == 0.8 and app._draft.volumes.Effects == 0.7, "Audio slider callbacks update only their own category")
 	s.check(app._draft.muted.Effects and not app._draft.muted.Music, "Mute UI callbacks stay category-local")
 	app.apply_settings()
@@ -140,6 +135,7 @@ func _application(s: SceneTree) -> void:
 	app._draft.volumes.Music = 0.9
 	app._draft.apply_audio()
 	app.close_settings()
+	app._discard_dialog.confirmed.emit()
 	s.check(app.screen == "home" and app.settings.volumes.Music == 0.19, "Back cancels unsaved audio edits")
 	app.settings.muted.Effects = false
 	app.settings.apply_audio()

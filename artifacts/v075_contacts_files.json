@@ -1,0 +1,61 @@
+{
+  "version": "0.7.5-dev",
+  "modified": [
+    "CHANGELOG.md",
+    "README.md",
+    "ROADMAP.md",
+    "VERSIONING.md",
+    "docs/README.md",
+    "docs/testing/ACCEPTANCE_CHECKLIST.md",
+    "docs/validation.md",
+    "docs/versioning-policy.md",
+    "scenes/environment/city_square/environment.tscn",
+    "scripts/items/loot_box.gd",
+    "tests/additional_karts_tests.gd",
+    "tests/audit_city_architecture.py",
+    "tests/audit_city_transitions.py",
+    "tests/city_square_transition_tests.gd",
+    "tests/item_box_audio_tests.gd",
+    "tests/kart_audio_tests.gd",
+    "tests/menu_artwork_tests.gd",
+    "tests/race_effects_audio_tests.gd",
+    "tests/race_interface_tests.gd",
+    "tests/run_tests.gd",
+    "tests/selection_scope.gd",
+    "tests/startup_cinematic_tests.gd",
+    "tests/wall_threat_audio_tests.gd"
+  ],
+  "external_changes": {
+    "project.godot": "Editor reordered the version_title key during work; settings values unchanged. Left untouched."
+  },
+  "created": [
+    "resources/tracks/city_square/garden_avenue_contact.tres",
+    "resources/tracks/city_square/paved_contact_outside.tres",
+    "tests/city_contact_tests.gd",
+    "tests/city_contact_tests.gd.uid",
+    "tests/contact_corrections_tests.gd",
+    "tests/contact_corrections_tests.gd.uid",
+    "tests/validate_contact_corrections.gd",
+    "tests/validate_contact_corrections.gd.uid",
+    "tests/fixtures/contact_corrections_scope.json",
+    "tools/build_city_contact_patch.py",
+    "tools/sample_city_contact_patch.gd",
+    "tools/sample_city_contact_patch.gd.uid",
+    "docs/contact-corrections.md"
+  ],
+  "fresh_regression_reports": [
+    "v061_city_feedback_contact.json",
+    "v061_city_transitions_driving.json",
+    "v061_city_transitions_structure_physics.json",
+    "v074_consolidated_audio_tests.json",
+    "v074_wall_threat_tests.json"
+  ],
+  "metadata_checked": [
+    "project.godot",
+    "export_presets.cfg",
+    "scenes/hud.tscn",
+    "VERSIONING.md",
+    "docs/versioning-policy.md"
+  ],
+  "git_operations": false
+}

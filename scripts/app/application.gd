@@ -250,46 +250,84 @@ func resume_session() -> void:
 	_music().resume_race()
 	get_tree().paused = false
 
+var _display_dialog: ConfirmationDialog
+var _discard_dialog: ConfirmationDialog
+var _display_timer: Timer
+var _pending_display := false
+
 func show_settings(back: String) -> void:
-	_settings_back = back
-	_draft = settings.copy()
-	screen = "settings"
-	menu.page("SETTINGS", "Apply to save. Back cancels unsaved changes.", back == "pause")
-	var fullscreen := menu.toggle("Fullscreen", _draft.fullscreen)
-	fullscreen.toggled.connect(func(value: bool) -> void: _draft.fullscreen = value)
-	var sizes: Array = []
-	for resolution: Vector2i in AppSettings.RESOLUTIONS: sizes.append("%d x %d" % [resolution.x, resolution.y])
-	var resolution := menu.option("Window resolution", sizes, AppSettings.RESOLUTIONS.find(_draft.resolution))
-	resolution.item_selected.connect(func(index: int) -> void: _draft.resolution = AppSettings.RESOLUTIONS[index])
-	var vsync := menu.toggle("VSync", _draft.vsync)
-	vsync.toggled.connect(func(value: bool) -> void: _draft.vsync = value)
-	var scale := menu.slider("UI scale", _draft.ui_scale, 0.85, 1.25)
-	scale.value_changed.connect(func(value: float) -> void: _draft.ui_scale = value)
-	for bus: String in _draft.volumes:
-		var volume := menu.slider(bus + " volume", _draft.volumes[bus])
-		volume.value_changed.connect(func(value: float) -> void:
-			_draft.volumes[bus] = value
-			_draft.apply_audio())
-		var mute := menu.toggle("Mute " + bus, _draft.muted[bus])
-		mute.toggled.connect(func(value: bool) -> void:
-			_draft.muted[bus] = value
-			_draft.apply_audio())
-	menu.text("CONTROLS\nWASD / arrows: drive  |  Triggers + left stick: drive\nShift / LB: drift  |  Space / B: item\nAutomatic race start  |  R / Y: recover\nF5 / X: restart  |  Esc / Start: pause\nMenus: arrows / D-pad, Enter / A, Esc / B back\nF3 debug; F4 presentation; F6 CSV; F7 FPS; F8 AI")
-	menu.button("Apply", apply_settings)
-	menu.button("Back", close_settings, true)
-	menu.finish()
+	_settings_back=back
+	_draft=settings.copy()
+	_render_settings()
+
+func _render_settings() -> void:
+	screen="settings"
+	menu.page("", "", _settings_back=="pause")
+	var view:=SettingsPresentation.new();view.draft=_draft
+	view.apply_requested.connect(apply_settings);view.back_requested.connect(close_settings)
+	menu.show_settings(view)
+
+func _settings_dirty() -> bool:
+	return settings.fullscreen!=_draft.fullscreen or settings.resolution!=_draft.resolution or settings.vsync!=_draft.vsync or not is_equal_approx(settings.ui_scale,_draft.ui_scale) or settings.volumes!=_draft.volumes or settings.muted!=_draft.muted
 
 func apply_settings() -> void:
-	var display_changed := settings.fullscreen != _draft.fullscreen or settings.resolution != _draft.resolution or settings.vsync != _draft.vsync or settings.ui_scale != _draft.ui_scale
-	settings = _draft.copy()
-	settings.apply_audio()
-	if display_changed: settings.apply_display(get_window())
-	menu.message.text = "Settings saved." if settings.save_settings() == OK else "Settings applied, but could not be saved."
+	if _pending_display:return
+	if settings.fullscreen!=_draft.fullscreen or settings.resolution!=_draft.resolution:
+		_pending_display=true
+		_draft.apply_display(get_window())
+		if not is_instance_valid(_display_dialog):
+			_display_dialog=ConfirmationDialog.new();add_child(_display_dialog)
+			_display_dialog.title="Keep display settings?"
+			_display_dialog.dialog_text="Keep this display mode and resolution? Reverting automatically in 10 seconds."
+			_display_dialog.get_ok_button().text="Keep"
+			_display_dialog.get_cancel_button().text="Revert"
+			_display_dialog.confirmed.connect(_confirm_display)
+			_display_dialog.canceled.connect(_reject_display)
+			_display_timer=Timer.new();_display_timer.one_shot=true;add_child(_display_timer)
+			_display_timer.timeout.connect(_reject_display)
+		_display_dialog.popup_centered(Vector2i(440,150));_display_timer.start(10)
+	else:_save_draft()
+
+func _confirm_display() -> void:
+	if not _pending_display:return
+	_pending_display=false;_display_timer.stop()
+	_save_draft()
+
+func _reject_display() -> void:
+	if not _pending_display:return
+	_pending_display=false;_display_timer.stop();_display_dialog.hide()
+	settings.apply_display(get_window())
+	_draft.fullscreen=settings.fullscreen;_draft.resolution=settings.resolution
+	_render_settings();menu.settings_view.status.text="Display change reverted."
+
+func _save_draft() -> void:
+	var candidate:=_draft.copy()
+	if candidate.save_settings()!=OK:
+		settings.apply_display(get_window())
+		menu.settings_view.status.text="Could not save settings. Try again."
+		return
+	settings=candidate
+	settings.apply_audio();settings.apply_display(get_window())
+	menu.settings_view.status.text="Settings applied."
 
 func close_settings() -> void:
+	if _pending_display:return
+	if _settings_dirty():
+		if not is_instance_valid(_discard_dialog):
+			_discard_dialog=ConfirmationDialog.new();add_child(_discard_dialog)
+			_discard_dialog.title="Discard changes?"
+			_discard_dialog.dialog_text="Discard unapplied settings and return?"
+			_discard_dialog.get_ok_button().text="Discard"
+			_discard_dialog.confirmed.connect(_leave_settings)
+		_discard_dialog.popup_centered(Vector2i(400,140))
+		return
+	_leave_settings()
+
+func _leave_settings() -> void:
+	if is_instance_valid(_discard_dialog):_discard_dialog.hide()
 	settings.apply_audio()
-	if _settings_back == "pause": pause_session()
-	else: show_home()
+	if _settings_back=="pause":pause_session()
+	else:show_home()
 
 func show_credits() -> void:
 	screen = "credits"

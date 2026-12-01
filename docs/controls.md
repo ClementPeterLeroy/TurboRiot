@@ -11,7 +11,7 @@ Quick Race / Time Trial → configuration → Choose Circuit → select a card �
 | Steer | A/D or Left/Right | Left stick X |
 | Hold drift while steering | Left Shift | Left shoulder / LB |
 | Use held item during racing | Space (new press) | B / right face button |
-| Start race from READY | Enter / Space | A / bottom face button |
+| Start race | Automatic flyover, settling and countdown | Automatic |
 | Recover at latest valid checkpoint | R | Y / top face button |
 | Restart entire race | F5 (in game window) | X / left face button |
 | Toggle testing telemetry over the player HUD | F2 | Keyboard F2 |
@@ -29,7 +29,7 @@ Start Race runs a three-second countdown. All racers remain locked until one sha
 
 R clears velocity, restores the latest validated checkpoint's safe location/orientation and immediately resets the camera. It **preserves all race timing and checkpoint/lap progress**; the clock keeps running. Until the first numbered checkpoint, recovery uses the starting grid. Falling below the configured threshold also recovers. Sustained grounded wall contact under throttle with no steering/braking attempt triggers recovery after 5 seconds by default; this is not a universal stuck detector. A one-second cooldown prevents repeated resets.
 
-F5/Pad X **restarts the whole field**: all grid poses, empty results, zero clocks, checkpoint/AI state reset and a fresh countdown. It works during countdown, racing and results. In the editor F5 runs the project; the restart binding applies to the focused game window. Enter/Pad A starts only from READY. Results buttons can be clicked with the mouse or reached by keyboard/controller focus. The application provides Restart Race and Main Menu.
+F5/Pad X **restarts the whole field**: all grid poses, empty results, zero clocks, checkpoint/AI state reset and a fresh cinematic introduction and countdown. It works during countdown, racing and results. In the editor F5 runs the project; the restart binding applies to the focused game window. No READY confirmation is required. Results buttons can be clicked with the mouse or reached by keyboard/controller focus. The application provides Restart Race and Main Menu.
 
 F2 (`testing_hud`) toggles the testing layer over the always-visible player HUD, including speed, estimated acceleration, inputs, handling and checkpoint information. F3 (`debug_hud`, also Pad Back) independently toggles the existing debug layer. Both overlays start disabled. F3 shows checkpoint planes plus floor contact, coordinates, FPS, normalized inputs and expected checkpoint in a separate debug panel. Speed uses actual horizontal velocity in km/h; direction is FORWARD, REVERSE or STOPPED based on longitudinal movement. Esc/Pad Start pauses in the application; direct raw-scene fixtures retain their earlier exit action. No timings or records are saved between runs.
 
@@ -49,7 +49,7 @@ RaceManager in `main.tscn` configures opponents, difficulty and race limits befo
 
 ## Items
 
-Drive through a floating question-mark box while your single inventory slot is empty. Full inventory leaves the box available. Press Space / Pad B once to use; release before another use. Space starts only from READY and does not auto-use an item held through countdown. Mushroom boosts for 1.8 seconds and ignores sand/grass acceleration, speed and grip penalties without changing the displayed terrain. Red shells seek an eligible opponent ahead with bounded turning and otherwise fly straight; green shells fly straight and ricochet up to four times. Shell hits cause a physical 360° / 1.35-second spin. Bananas drop behind, settle and cause a 540° / 1.65-second spin. Shell owner grace is 0.6 seconds; banana grace is 1 second. Owners can subsequently hit their own returning items. 5E is excluded.
+Drive through a floating question-mark box while your single inventory slot is empty. Full inventory leaves the box available. Press Space / Pad B once to use; release before another use. Race start is automatic; Space/Pad B remains the item-use action. Mushroom boosts for 1.8 seconds and ignores sand/grass acceleration, speed and grip penalties without changing the displayed terrain. Red shells seek an eligible opponent ahead with bounded turning and otherwise fly straight; green shells fly straight and ricochet up to four times. Shell hits cause a physical 360° / 1.35-second spin. Bananas drop behind, settle and cause a 540° / 1.65-second spin. Shell owner grace is 0.6 seconds; banana grace is 1 second. Owners can subsequently hit their own returning items. 5E is excluded.
 
 A local pickup reveals its already-owned reward through approximately two seconds of icon roulette before use is allowed. Pause freezes the reveal; release and press again after it ends if the use button was held. AI timing is unchanged. Boxes respawn after 5 seconds. Boosts never add their multipliers; pads/mushrooms retain the stronger cap and longer timer under the default policy, while weaker mini-turbos are ignored. Mushroom immunity has its own timer and fades back to normal terrain behavior; pads/mini-turbos retain normal terrain penalties. Mushroom and pad activations produce radial edge speed lines with a brief burst and smooth fade.
 

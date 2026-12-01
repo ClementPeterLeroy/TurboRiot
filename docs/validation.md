@@ -9,6 +9,18 @@ Current development version: **0.7.5-dev - Race Day**, Unreleased pending develo
 
 
 
+## v0.7.5 - City Square and stationary loot contacts - 2026-12-01
+
+Full suite **7,262/0**, including **22** contact regressions. City supports three human-command initial speeds and nine fixed-lane AI cases without reproduced false ceiling contacts/near-stops. Stationary human/AI inventory-rejection cases fail before the latch change and pass afterward; moving collection, respawn, competing pickups and source-preservation regressions remain covered. Blender audits **114/0 and 115/0**. See [diagnosis, collision bake and limits](contact-corrections.md). Existing reserved-WAV/certificate import diagnostics persist. Version **0.7.5-dev / 0.7.5.0 / Race Day** remains Unreleased; manual checks **446-454** append to 1-445. No Git operations.
+
+## v0.7.5 - Fixed Settings page - 2026-12-01
+
+Full suite **7,240/0**, native Settings **55/0** including real ten-second display rollback. All five supported resolutions and three UI scales pass layout/transaction checks. Existing buses/save schema and source gameplay assets remain preserved. See [Settings architecture, evidence and limits](settings-page.md). Manual criteria **434-445** append to unchanged 1-433. Version remains **0.7.5-dev / 0.7.5.0 / Race Day**, Unreleased; target-device/controller acceptance remains pending. Existing reserved-WAV and certificate-store diagnostics remain unchanged. No Git operations.
+
+## v0.7.5 - Automatic race introduction and post-race AI - 2026-12-01
+
+Full suite **7,185/0**; native four-circuit lifecycle **113/0**; native accepted-launch/audio/mute/pause probe **11/0**; isolated packaged race **11/0**; circuit source audits **114/0 and 115/0**. See [race sequence implementation and diagnostics](race-day-sequence.md) and [actual results](../artifacts/v075_race_sequence_validation.json). Version remains **0.7.5-dev / 0.7.5.0**, Unreleased. Checks **414-433** extend unchanged 1-413. The preserved original reserved confirmation WAV still fails editor import, causing a nonzero export command despite writing a pack that passes runtime checks. Native shutdown emits two GL texture cleanup warnings. Full executable/device acceptance and Grand Prix progression remain pending. No Git operations.
+
 ## v0.7.5 - Startup cinematic - 2026-12-01
 
 Native Theora/Vorbis playback, separate final-two-second logo and finished-signal 0.3/0.3-second menu handoff are implemented within **0.7.5-dev / 0.7.5.0 / Race Day**, Unreleased. Full suite **7,072/0**, including **297** startup/scope/failure checks; actual native playback **3,434/0**, existing menu **943/0**, music **1,944/0**, Blender audits **114/0 and 115/0**, isolated exported-pack playback **9/0**. All 190 frames decode at original 1280x720/24 FPS; measured duration **7.930 seconds**; native handoff **601.265 ms**.
