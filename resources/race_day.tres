@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="RaceDayConfig" load_steps=6 format=3]
+[ext_resource type="Script" path="res://scripts/race/race_day_config.gd" id="1"]
+[ext_resource type="AudioStream" path="res://resources/audio/race_selection_validation.wav" id="2"]
+[ext_resource type="AudioStream" path="res://resources/sfx/Race_Introduction_Fanfare.wav" id="3"]
+[ext_resource type="AudioStream" path="res://resources/sfx/race_countdown.wav" id="4"]
+[ext_resource type="Resource" path="res://resources/ai/post_race.tres" id="5"]
+[resource]
+script = ExtResource("1")
+confirmation = ExtResource("2")
+fanfare = ExtResource("3")
+countdown = ExtResource("4")
+post_race_profile = ExtResource("5")

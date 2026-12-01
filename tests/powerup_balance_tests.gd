@@ -277,4 +277,4 @@ func _wall_and_cleanup(s: SceneTree, main: Node3D, kart: KartController, race: R
 	race.session.advance(3)
 	kart.receive_item_hit(Vector3.RIGHT, 1.35, 0.55, 0.24, 0.55, 360)
 	race._on_competitor_state(RaceSession.State.FINISHED, race.competitors[0])
-	s.check(not kart.effects.active() and kart.effects.total_rotation == 0 and not kart.driving_enabled, "Race completion clears spin state and locks item effects")
+	s.check(not kart.effects.active() and kart.effects.total_rotation == 0 and kart.collision_layer == 0, "Race completion clears spin state and excludes competitive item effects")

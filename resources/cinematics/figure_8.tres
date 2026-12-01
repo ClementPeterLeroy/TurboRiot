@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="RaceIntroShot" format=3]
+
+[ext_resource type="Script" path="res://scripts/camera/race_intro_shot.gd" id="1_omolv"]
+
+[sub_resource type="Curve3D" id="Curve3D_omolv"]
+bake_interval = 0.25
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -108.00529, 40.04, -25.285254, 0, 0, 0, 0, 0, 0, -83.126816, 36.54, -21.740849, 0, 0, 0, 0, 0, 0, -58.260696, 33.04, -18.252115, 0, 0, 0, 0, 0, 0, -33.37734, 29.54, -14.74969, 0, 0, 0, 0, 0, 0, 17.499802, 28.04, -25.249369),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0)
+}
+point_count = 5
+
+[sub_resource type="Curve3D" id="Curve3D_lceid"]
+bake_interval = 0.25
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -116.0138, 1.04, -1.2880901, 0, 0, 0, 0, 0, 0, -91.135345, 1.04, -1.244176, 0, 0, 0, 0, 0, 0, -66.256905, 1.04, -1.2503314, 0, 0, 0, 0, 0, 0, -41.378452, 1.04, -1.2503488, 0, 0, 0, 0, 0, 0, 3.4998186, 1.04, -1.2493594),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0)
+}
+point_count = 5
+
+[resource]
+script = ExtResource("1_omolv")
+camera_path = SubResource("Curve3D_omolv")
+target_path = SubResource("Curve3D_lceid")

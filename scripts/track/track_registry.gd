@@ -53,4 +53,6 @@ static func _definition(id: StringName) -> TrackDefinition:
 			definition.category = "Development / debugging"
 			definition.description = "Sun-baked straights, sandy runoffs and a tight desert hairpin."
 			definition.accent = Color("ffd45b")
+	var shot_path:="res://resources/cinematics/"+String(definition.identifier)+".tres"
+	if ResourceLoader.exists(shot_path):definition.intro_shot=load(shot_path) as RaceIntroShot
 	return definition

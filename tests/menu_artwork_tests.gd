@@ -6,6 +6,7 @@ func run(s: SceneTree,captures:=false) -> void:
 	var fixture: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_day_menu_scope.json"))
 	var attack_scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/collision_attack_scope.json")).approved_code_hashes
 	attack_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/startup_cinematic_scope.json")).approved_code_hashes,true)
+	attack_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_sequence_scope.json")).approved_code_hashes,true)
 	for path in fixture.unchanged_runtime:s.check(FileAccess.get_sha256("res://"+path)==attack_scope.get(path,fixture.unchanged_runtime[path]),"Menu task preserves "+path)
 	for path in fixture.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==attack_scope.get(path,fixture.approved_code_hashes[path]),"Explicit menu/version scope "+path)
 	var app:=load("res://scenes/app.tscn").instantiate() as TurboApplication

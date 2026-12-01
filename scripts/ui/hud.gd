@@ -75,6 +75,10 @@ func _ready() -> void:
 func _process(_delta: float) -> void:
 	if not kart or not race:
 		return
+	visible=race.phase!=RaceSession.State.INTRODUCTION
+	if not visible:
+		race.set_debug_visible(false)
+		return
 	if race.session.state == RaceSession.State.FINISHED: _inventory.cancel_reveal()
 	if Input.is_action_just_pressed("testing_hud"): testing_visible = not testing_visible
 	speed_label.text = "%03d  km/h" % roundi(Vector2(kart.velocity.x, kart.velocity.z).length() * 3.6)
@@ -122,6 +126,7 @@ func _process(_delta: float) -> void:
 func _refresh() -> void:
 	if not race:
 		return
+	visible=race.phase!=RaceSession.State.INTRODUCTION
 	var session := race.session
 	# Fit the default seven-name table at 720p; longer fields/lap details still scroll.
 	$Overlay/Center/Card/Stack/Scroll.custom_minimum_size.y = 330 if session.state == RaceSession.State.FINISHED and race.competitors.size() > 1 else 200
@@ -142,18 +147,14 @@ func _refresh() -> void:
 	race_label.text += "\nGATE %d / %d  |  %s" % [session.latest_checkpoint, session.checkpoint_count, kart.surface_detector.current.identifier]
 	indicator.text = session.indicator()
 	indicator.visible = not indicator.text.is_empty()
-	card.visible = session.state == RaceSession.State.READY or session.state == RaceSession.State.FINISHED
+	card.visible = session.state == RaceSession.State.FINISHED
 	if managed and card.visible and not _card_was_visible: focus_primary.call_deferred()
 	_card_was_visible = card.visible
 	ready_button.visible = session.state == RaceSession.State.FINISHED
 	if managed:
 		$Overlay/Center/Card/Stack/Scroll.focus_mode = Control.FOCUS_ALL if ready_button.visible else Control.FOCUS_NONE
 		primary.focus_neighbor_top = $Overlay/Center/Card/Stack/Scroll.get_path() if ready_button.visible else primary.get_path()
-	if session.state == RaceSession.State.READY:
-		card_title.text = "READY TO RACE"
-		card_text.text = "%d racers, %d laps. Follow the circuit in order.\n\nEnter / Space / Pad A starts the countdown.\nR recovers your kart; the clock keeps running.\nF5 / Pad X restarts every racer." % [race.competitors.size(), session.lap_count]
-		primary.text = "Start Race"
-	elif session.state == RaceSession.State.FINISHED:
+	if session.state == RaceSession.State.FINISHED:
 		card_title.text = "TIME TRIAL RESULTS" if time_trial else "RACE RESULTS"
 		var player := race.competitors[0]
 		card_text.text = "POSITION %s / %d\nFINAL TIME   %s\nBEST LAP      %s\n\n" % [
@@ -174,7 +175,7 @@ func _on_primary() -> void:
 		race.start_race()
 	else:
 		if managed: restart_requested.emit()
-		else: race.restart_race()
+		else: race.begin_introduction()
 
 func focus_primary() -> void:
 	if is_inside_tree() and is_instance_valid(primary) and card.is_visible_in_tree() and not get_tree().paused:

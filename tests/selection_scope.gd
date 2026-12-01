@@ -11,4 +11,5 @@ static func expected_hash(path: String,previous: String) -> String:
   approved.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/consolidated_audio_scope.json')).approved_code_hashes,true)
   approved.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/race_day_menu_scope.json')).approved_code_hashes,true)
   approved.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/startup_cinematic_scope.json')).approved_code_hashes,true)
+  approved.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/race_sequence_scope.json')).approved_code_hashes,true)
  return approved.get(path,previous)

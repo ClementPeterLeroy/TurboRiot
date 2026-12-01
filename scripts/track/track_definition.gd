@@ -15,6 +15,7 @@ extends Resource
 @export var default_laps := 3
 @export var racing_music: AudioStream
 @export var final_lap_music: AudioStream
+@export var intro_shot: RaceIntroShot
 @export var grid_row_spacing := 5.5
 @export var grid_lane_spacing := 4.2
 @export var grid_stagger := 2.0
@@ -24,6 +25,7 @@ extends Resource
 func instantiate_race() -> Node3D:
 	var world := load("res://scenes/main.tscn").instantiate() as Node3D
 	world.set_meta("circuit_id", identifier)
+	world.get_node("RaceManager").intro_shot=intro_shot
 	if scene == null: return world # Untouched original authoring fixture.
 	# Keep the original sibling's construction order and all exported node links.
 	var track := world.get_node("Track") as TrackBuilder

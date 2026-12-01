@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/camera/race_intro_camera.gd" id="1"]
+[node name="RaceIntroductionCamera" type="Node3D"]
+script = ExtResource("1")
+[node name="CameraPath" type="Path3D" parent="."]
+[node name="LookAtPath" type="Path3D" parent="."]
+[node name="Camera" type="Camera3D" parent="."]
+current = false
+fov = 58.0

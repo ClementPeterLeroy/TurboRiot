@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="AIDriverProfile" load_steps=2 format=3]
+[ext_resource type="Script" path="res://resources/ai_driver_profile.gd" id="1"]
+[resource]
+script = ExtResource("1")
+display_name = "Post-race cruise"
+speed_fraction = 0.55
+lateral_acceleration = 4.0
+braking_confidence = 0.55
+lookahead_base = 4.5
+lookahead_seconds = 0.4
+steering_response = 4.0
+imperfection = 0.0
+drift_enabled = false

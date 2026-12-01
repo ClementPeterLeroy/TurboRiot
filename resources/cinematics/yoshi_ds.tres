@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="RaceIntroShot" format=3]
+
+[ext_resource type="Script" path="res://scripts/camera/race_intro_shot.gd" id="1_ed6mx"]
+
+[sub_resource type="Curve3D" id="Curve3D_ed6mx"]
+bake_interval = 0.25
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -8.4179325, 40.04, 25.763765, 0, 0, 0, 0, 0, 0, 9.430278, 36.54, 90.49302, 0, 0, 0, 0, 0, 0, -24.949608, 33.04, 120.51633, 0, 0, 0, 0, 0, 0, -17.939566, 29.54, 132.16057, 0, 0, 0, 0, 0, 0, 49.833332, 28.04, 122.99936),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0)
+}
+point_count = 5
+
+[sub_resource type="Curve3D" id="Curve3D_8dmsa"]
+bake_interval = 0.25
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -30.936077, 1.04, 37.293427, 0, 0, 0, 0, 0, 0, -4.8986864, 1.0400001, 73.791794, 0, 0, 0, 0, 0, 0, -36.031593, 1.04, 105.34432, 0, 0, 0, 0, 0, 0, -28.49912, 1.04, 143.76859, 0, 0, 0, 0, 0, 0, 35.833332, 1.04, 146.99936),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0)
+}
+point_count = 5
+
+[resource]
+script = ExtResource("1_ed6mx")
+camera_path = SubResource("Curve3D_ed6mx")
+target_path = SubResource("Curve3D_8dmsa")

@@ -4,9 +4,12 @@ extends RefCounted
 signal state_changed(state: State)
 signal lap_completed(lap_number: int, seconds: float)
 
-enum State { READY, COUNTDOWN, RACING, FINISHED }
+enum State { READY, COUNTDOWN, RACING, FINISHED, INTRODUCTION, GRID_SETTLING }
+const COUNTDOWN_SECONDS := 3.0
+const START_INDICATOR_SECONDS := 1.0
 
 var state: State = State.READY
+var presentation_enabled := false
 var lap_count: int = 3
 var checkpoint_count: int = 12 # Includes finish gate zero.
 var next_checkpoint: int = 1
@@ -20,7 +23,7 @@ var lap_times: Array[float] = []
 func reset(to_countdown: bool = false) -> void:
 	next_checkpoint = 1
 	latest_checkpoint = 0
-	countdown_remaining = 3.0 if to_countdown else 0.0
+	countdown_remaining = COUNTDOWN_SECONDS if to_countdown else 0.0
 	race_time = 0.0
 	lap_start_time = 0.0
 	final_time = 0.0
@@ -81,8 +84,8 @@ func best_lap_time() -> float:
 func indicator() -> String:
 	if state == State.COUNTDOWN:
 		return str(clampi(ceili(countdown_remaining), 1, 3))
-	if state == State.RACING and race_time < 0.85:
-		return "GO!"
+	if state == State.RACING and race_time < START_INDICATOR_SECONDS:
+		return "START"
 	return ""
 
 func _set_state(value: State) -> void:

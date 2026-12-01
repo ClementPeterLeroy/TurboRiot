@@ -15,8 +15,7 @@ func _ready() -> void:
 		var definition := TrackRegistry.get_definition(get_meta("circuit_id",&"reference"))
 		_music().bind_session($RaceManager.session,definition.racing_music,definition.final_lap_music)
 		_music_session=$RaceManager.session
-	if "--auto-start" in OS.get_cmdline_user_args():
-		$RaceManager.start_race.call_deferred()
+	$RaceManager.begin_introduction()
 
 func _process(_delta: float) -> void:
 	if managed: return
@@ -25,12 +24,10 @@ func _process(_delta: float) -> void:
 		_race_audio.unbind_race()
 		await _music().shutdown()
 		get_tree().quit()
-	if Input.is_action_just_pressed("reset_kart"):
+	if Input.is_action_just_pressed("reset_kart") and $RaceManager.session.state==RaceSession.State.RACING:
 		$Kart/Recovery.recover()
-	if Input.is_action_just_pressed("start_race"):
-		$RaceManager.start_race()
 	if Input.is_action_just_pressed("restart_race"):
-		$RaceManager.restart_race()
+		$RaceManager.begin_introduction()
 
 func _exit_tree() -> void:
 	if is_instance_valid(_race_audio): _race_audio.unbind_race()

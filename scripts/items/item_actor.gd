@@ -31,7 +31,7 @@ func _physics_process(delta: float) -> void:
 	if definition.identifier == &"5D":
 		_update_banana(delta)
 		return
-	if definition.identifier == &"5B" and is_instance_valid(target) and target.driving_enabled:
+	if definition.identifier == &"5B" and is_instance_valid(target) and target.driving_enabled and target.get_collision_layer_value(2):
 		var difference := target.global_position - global_position
 		difference.y = 0
 		if difference.length() <= definition.target_range and difference.length() > 0.01:
@@ -127,7 +127,7 @@ func _update_banana(delta: float) -> void:
 			return
 
 func _hit(kart: KartController) -> void:
-	if spent: return
+	if spent or not kart.get_collision_layer_value(2): return
 	var kick := direction * 1.5 + kart.global_basis.x * definition.knockback
 	if definition.identifier == &"5D": kick = kart.global_basis.x * definition.knockback
 	var accepted := kart.receive_item_hit(kick, definition.hit_seconds, definition.speed_multiplier,

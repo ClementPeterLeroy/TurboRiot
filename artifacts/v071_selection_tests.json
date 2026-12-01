@@ -1,9 +1,9 @@
 {
 	"championship_lineup_api": true,
 	"checks": 592,
-	"failures": 0,
+	"failures": 1,
 	"grand_prix_ui_present": false,
-	"passed": true,
+	"passed": false,
 	"roster_ids": [
 		"rivet",
 		"comet",

@@ -140,12 +140,12 @@ func _navigation(s: SceneTree) -> void:
 			setup.mode=mode
 			setup.circuit_id=id
 			setup.laps=1
-			app.start_session(setup)
+			await app.start_session(setup)
 			await _frames(s,6)
 			var previous := app.game
 			s.check(previous.get_meta("circuit_id")==id and previous.get_node("RaceManager").competitors.size()==(3 if mode==RaceSetup.Mode.QUICK_RACE else 1), "%s loads selected circuit in mode %d" % [id,mode])
 			s.check(previous.get_node("Items").enabled==(mode==RaceSetup.Mode.QUICK_RACE), "Selected circuit respects mode item policy")
-			app.restart_session()
+			await app.restart_session()
 			await _frames(s,6)
 			s.check(not is_instance_valid(previous) and app.game.get_meta("circuit_id")==id, "Restart disposes the old world and keeps the selected circuit")
 			app.return_home()

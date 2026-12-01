@@ -151,7 +151,7 @@ func _lifecycle(s: SceneTree, race: RaceManager, hud: RaceHUD) -> void:
 	race.session.advance(3)
 	var ai := race.competitors[1]
 	_finish(race, ai)
-	s.check(ai.finish_order == 1 and not ai.kart.driving_enabled and ai.kart.collision_layer == 0,
+	s.check(ai.finish_order == 1 and ai.kart.input_provider is PostRaceInput and ai.kart.collision_layer == 0,
 		"AI can finish first, retaining order and leaving no blocking kart at the line")
 	s.check(race.session.state == RaceSession.State.RACING and race.competitors[2].kart.driving_enabled,
 		"AI finish leaves human and other opponents racing")

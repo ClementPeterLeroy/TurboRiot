@@ -2,6 +2,13 @@ class_name RaceManager
 extends Node
 signal race_reset
 signal field_completed
+signal introduction_started
+signal countdown_started
+@export var presentation: RaceDayConfig = preload("res://resources/race_day.tres")
+@export var intro_shot: RaceIntroShot
+var presentation_elapsed := 0.0
+var introduction_camera: RaceIntroCamera
+var _original_inputs := {}
 ## Each physical kart owns its own race model, validation and recovery cursor.
 const KART_SCENE := preload("res://scenes/kart.tscn")
 const PROFILES := [preload("res://resources/ai/casual.tres"), preload("res://resources/ai/standard.tres"), preload("res://resources/ai/challenging.tres")]
@@ -157,8 +164,34 @@ func _create_field() -> void:
 	add_child(contacts)
 	_ranking.assign(competitors)
 
+func introduction_seconds() -> float:
+	return intro_shot.duration_override if intro_shot and intro_shot.duration_override>0 else presentation.flyover_seconds
+
+func begin_introduction() -> void:
+	_reset_field(false)
+	presentation_elapsed=0
+	for record in competitors:record.session.presentation_enabled=true
+	_set_presentation_state(RaceSession.State.INTRODUCTION)
+	if not is_instance_valid(introduction_camera):
+		introduction_camera=load("res://scenes/camera/race_intro_camera.tscn").instantiate() as RaceIntroCamera
+		introduction_camera.race=self;add_child(introduction_camera)
+	introduction_camera.begin(intro_shot)
+	get_parent().get_node("HUD").visible=false
+	introduction_started.emit()
+
+func _set_presentation_state(value: RaceSession.State) -> void:
+	phase=value
+	for record in competitors:record.session._set_state(value)
+
+func _restore_racing_camera() -> void:
+	var camera:=get_parent().get_node_or_null("ChaseCamera") as Camera3D
+	if camera:
+		camera.snap_to_target()
+		camera.make_current()
+
 func start_race() -> void:
-	if session.state == RaceSession.State.READY: _reset_field(true)
+	# Explicit fixture/debug API; normal application flow calls begin_introduction.
+	if session.state in [RaceSession.State.READY,RaceSession.State.INTRODUCTION,RaceSession.State.GRID_SETTLING]:_reset_field(true)
 
 func restart_race() -> void:
 	_reset_field(true)
@@ -167,6 +200,9 @@ func return_to_ready() -> void:
 	_reset_field(false)
 
 func _reset_field(countdown: bool) -> void:
+	_release_post_race_inputs()
+	_restore_racing_camera()
+	presentation_elapsed=0
 	phase = RaceSession.State.COUNTDOWN if countdown else RaceSession.State.READY
 	race_complete = false
 	_clock = 0
@@ -187,6 +223,7 @@ func _reset_field(countdown: bool) -> void:
 		_update_driver_gates(record)
 	_update_ranking()
 	race_reset.emit()
+	if countdown:countdown_started.emit()
 
 func _restore_start() -> void:
 	for record in competitors:
@@ -194,6 +231,24 @@ func _restore_start() -> void:
 		record.kart.reset_to_spawn()
 
 func _physics_process(delta: float) -> void:
+	_update_post_race()
+	if phase in [RaceSession.State.INTRODUCTION,RaceSession.State.GRID_SETTLING]:
+		presentation_elapsed+=delta
+		var duration:=introduction_seconds() if phase==RaceSession.State.INTRODUCTION else presentation.settling_seconds
+		if phase==RaceSession.State.GRID_SETTLING and presentation.fanfare:
+			duration=maxf(duration,presentation.fanfare.get_length()-introduction_seconds())
+		if presentation_elapsed+0.000001>=duration:
+			presentation_elapsed=0
+			if phase==RaceSession.State.INTRODUCTION:
+				_restore_racing_camera()
+				_set_presentation_state(RaceSession.State.GRID_SETTLING)
+			else:
+				phase=RaceSession.State.COUNTDOWN
+				for record in competitors:
+					record.session.countdown_remaining=RaceSession.COUNTDOWN_SECONDS
+					record.session._set_state(RaceSession.State.COUNTDOWN)
+				countdown_started.emit()
+		return
 	var was_racing := phase == RaceSession.State.RACING
 	session.advance(delta)
 	if phase == RaceSession.State.COUNTDOWN:
@@ -286,7 +341,10 @@ func _on_competitor_state(state: RaceSession.State, record: CompetitorState) -> 
 		phase = RaceSession.State.RACING
 		for other in competitors:
 			if not other.is_player and other.session.state == RaceSession.State.COUNTDOWN: other.session.advance(other.session.countdown_remaining)
-	record.kart.driving_enabled = state == RaceSession.State.RACING and not record.dnf
+	if state == RaceSession.State.FINISHED and not record.dnf:
+		_begin_post_race(record)
+	else:
+		record.kart.driving_enabled = state == RaceSession.State.RACING and not record.dnf
 	if not record.kart.driving_enabled:
 		record.kart.velocity = Vector3.ZERO
 		record.kart.signed_speed = 0
@@ -332,8 +390,42 @@ func _sync_player_aliases() -> void:
 	_previous_position = competitors[0].previous_position
 	_interval_travel = competitors[0].interval_travel
 
+func _begin_post_race(record: CompetitorState) -> void:
+	if _original_inputs.has(record):return
+	var original:=record.kart.input_provider
+	_original_inputs[record]=original
+	original.set_physics_process(false)
+	var driver:=PostRaceInput.new()
+	driver.name="PostRaceInput";driver.kart=record.kart;driver.line=_driver_line(record.id)
+	driver.profile=presentation.post_race_profile
+	driver.driver_id=record.id
+	driver.recovery_requested.connect(_on_ai_recovery.bind(record))
+	record.kart.input_provider=driver
+	record.kart.add_child(driver)
+	record.kart.get_node("Inventory").clear()
+	record.kart.drift.clear();record.kart.boost.clear();record.kart.effects.clear()
+	# Keep the exact current velocity, pose, model and camera; only ownership changes.
+	record.kart.driving_enabled=true
+
+func _update_post_race() -> void:
+	for record: CompetitorState in _original_inputs:
+		var driver:=record.kart.input_provider as PostRaceInput
+		var at:=driver.current_offset # Reuse the cached pursuit projection, including on long circuits.
+		var forward:=driver.line.point_at(at+1)-driver.line.point_at(at)
+		forward.y=0
+		if forward.length_squared()>0.001:
+			record.kart.safe_spawn=Transform3D(Basis.looking_at(forward.normalized()),driver.line.point_at(at)+Vector3.UP*0.65)
+
+func _release_post_race_inputs() -> void:
+	for record: CompetitorState in _original_inputs:
+		var driver:=record.kart.input_provider
+		record.kart.input_provider=_original_inputs[record]
+		record.kart.input_provider.set_physics_process(true)
+		record.kart.remove_child(driver);driver.queue_free()
+	_original_inputs.clear()
+
 func _on_ai_recovery(_reason: String, record: CompetitorState) -> void:
-	if record.session.state == RaceSession.State.RACING and record.kart.get_node("Recovery").recover(): record.recoveries += 1
+	if (record.session.state == RaceSession.State.RACING or _original_inputs.has(record)) and record.kart.get_node("Recovery").recover(): record.recoveries += 1
 
 func _update_ranking() -> void:
 	if _ranking.size() != competitors.size(): _ranking.assign(competitors)

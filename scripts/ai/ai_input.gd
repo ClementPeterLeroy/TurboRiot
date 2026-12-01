@@ -127,14 +127,14 @@ func _traffic_decision(delta: float, speed: float, curvature: float) -> float:
 	_pass_hold = maxf(0, _pass_hold - delta)
 	if is_instance_valid(_pass_target):
 		var separation := (_pass_target.global_position - kart.global_position).dot(forward)
-		if not _pass_target.driving_enabled or (_pass_hold == 0 and (separation < -4 or separation > 30)):
+		if not _pass_target.driving_enabled or not _pass_target.get_collision_layer_value(2) or (_pass_hold == 0 and (separation < -4 or separation > 30)):
 			_pass_target = null
 			passing_side = 0
 			lane_target = 0
 	var nearest: KartController
 	var nearest_distance := profile.passing_distance
 	for other in traffic:
-		if other == kart or not other.driving_enabled:
+		if other == kart or not other.driving_enabled or not other.get_collision_layer_value(2):
 			continue
 		var difference := other.global_position - kart.global_position
 		if difference.length_squared() > 30 * 30:
@@ -154,7 +154,7 @@ func _traffic_decision(delta: float, speed: float, curvature: float) -> float:
 					continue
 				var clear := true
 				for other in traffic:
-					if other == kart or other == nearest or not other.driving_enabled:
+					if other == kart or other == nearest or not other.driving_enabled or not other.get_collision_layer_value(2):
 						continue
 					var difference := other.global_position - kart.global_position
 					if absf(difference.dot(forward)) < 7 and absf(difference.dot(right) + lane_offset - proposed) < 2.1:

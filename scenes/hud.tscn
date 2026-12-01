@@ -117,7 +117,7 @@ theme_override_constants/separation = 12
 [node name="Title" type="Label" parent="Overlay/Center/Card/Stack"]
 theme_override_font_sizes/font_size = 28
 horizontal_alignment = 1
-text = "READY TO RACE"
+text = "RACE RESULTS"
 [node name="Scroll" type="ScrollContainer" parent="Overlay/Center/Card/Stack"]
 custom_minimum_size = Vector2(420, 195)
 horizontal_scroll_mode = 0
@@ -127,7 +127,7 @@ theme_override_font_sizes/font_size = 18
 text = "Three laps."
 [node name="Primary" type="Button" parent="Overlay/Center/Card/Stack"]
 custom_minimum_size = Vector2(0, 42)
-text = "Start Race"
+text = "Restart Race"
 [node name="Ready" type="Button" parent="Overlay/Center/Card/Stack"]
 custom_minimum_size = Vector2(0, 38)
 text = "Return to Ready"

@@ -144,10 +144,18 @@ func resume_race() -> void:
 	if not paused:return
 	paused=false
 	if session and session.state==RaceSession.State.RACING:_sync_racing()
+	elif session and session.presentation_enabled and session.state in [RaceSession.State.INTRODUCTION,RaceSession.State.GRID_SETTLING,RaceSession.State.COUNTDOWN]:hold_grid()
 	else:play_menu()
 
+func hold_grid() -> void:
+	for player in [menu_player,race_player]:
+		player.stop();player.stream=null;player.stream_paused=false
+	_active=null;_target=null;_target_stream=null;_phase=0;_gain=0
+
 func _on_state(state: RaceSession.State) -> void:
-	if state in [RaceSession.State.READY,RaceSession.State.COUNTDOWN]:
+	if session and session.presentation_enabled and state in [RaceSession.State.INTRODUCTION,RaceSession.State.GRID_SETTLING,RaceSession.State.COUNTDOWN]:
+		_new_run();hold_grid()
+	elif state in [RaceSession.State.READY,RaceSession.State.COUNTDOWN]:
 		_new_run()
 		play_menu()
 	elif state==RaceSession.State.RACING:_sync_racing()

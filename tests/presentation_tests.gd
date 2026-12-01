@@ -79,6 +79,7 @@ func run(s: SceneTree) -> void:
 	s.check(capture.contains("render_visual_transform") and capture.contains("relative_pitch_deg") and capture.contains("A Normal"),
 		"Optional CSV captures render/physics transforms and relative screen-angle measurements")
 	var hud := main.get_node("HUD") as RaceHUD
+	main.get_node("RaceManager").return_to_ready()
 	hud.debug_visible = true
 	hud._process(1.0 / 120)
 	s.check(hud.debug_label.text.contains("A Normal") and hud.debug_label.text.contains("F4 mode"),

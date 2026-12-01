@@ -87,8 +87,7 @@ func _ready() -> void:
 		cue_requested.emit(&"back")
 		back_requested.emit())
 	_start.pressed.connect(func() -> void:
-		cue_requested.emit(&"confirm")
-		launch_requested.emit())
+		launch_requested.emit()) # Race launch owns its dedicated recorded confirmation.
 	# Preserve the common menu's control registry; gallery owns its 2D links.
 	focusables.append(_start)
 	focusables.append(_back)

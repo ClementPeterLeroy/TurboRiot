@@ -4,8 +4,9 @@ func frames(s: SceneTree,n:=4) -> void:
 func run(s: SceneTree) -> void:
 	var first: int=s.checks;var failed: int=s.failures
 	var scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/startup_cinematic_scope.json"))
-	for path in scope.unchanged_runtime:s.check(FileAccess.get_sha256("res://"+path)==scope.unchanged_runtime[path],"Startup preserves "+path)
-	for path in scope.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==scope.approved_code_hashes[path],"Explicit startup scope "+path)
+	var later: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_sequence_scope.json")).approved_code_hashes
+	for path in scope.unchanged_runtime:s.check(FileAccess.get_sha256("res://"+path)==later.get(path,scope.unchanged_runtime[path]),"Startup preserves "+path)
+	for path in scope.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==later.get(path,scope.approved_code_hashes[path]),"Explicit startup scope "+path)
 	var data: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://resources/px/intro_turbo_riot.json"))
 	s.check(data.frames==190 and data.width==1280 and data.height==720 and data.frame_rate=="24/1","Original dimensions, frame count and rate retained")
 	s.check(data.has_audio and absf(data.duration_seconds-7.93)<0.001,"Measured duration and original audio retained")

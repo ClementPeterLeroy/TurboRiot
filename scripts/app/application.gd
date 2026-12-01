@@ -121,7 +121,10 @@ func show_circuits(request: RaceSetup) -> void:
 	var gallery := CircuitGallery.new()
 	gallery.configure(TrackRegistry.entries(), draft.circuit_id)
 	gallery.selected.connect(func(identifier: StringName) -> void: draft.circuit_id = identifier)
-	gallery.launch_requested.connect(func() -> void: start_session(draft))
+	gallery.launch_requested.connect(func() -> void:
+		if transitioning:return
+		audio.presentation_audio.confirm_race()
+		start_session(draft))
 	gallery.back_requested.connect(func() -> void: show_configuration(draft.mode))
 	menu.show_gallery(gallery)
 
@@ -169,6 +172,12 @@ func start_session(request: RaceSetup, countdown := false, event: RacerEvent=nul
 	hud.menu_requested.connect(return_home)
 	_world.add_child(instance)
 	game = instance
+	if not countdown:
+		# Complete normal gravity/floor initialization behind the loading page.
+		# The presentation clock begins only after the whole field is at rest.
+		for tick in 15:
+			await get_tree().physics_frame
+			if generation != _generation:return
 	for button: Button in [hud.primary, hud.ready_button]:
 		button.theme = menu.theme
 		button.custom_minimum_size.y = 44
@@ -179,8 +188,10 @@ func start_session(request: RaceSetup, countdown := false, event: RacerEvent=nul
 	menu.visible = false
 	screen = "race"
 	transitioning = false
-	if countdown: race.start_race()
-	else: hud.focus_primary.call_deferred()
+	# countdown=true remains an explicit tooling API for isolated legacy regressions.
+	# Every normal menu launch/restart uses the complete automatic introduction.
+	if countdown:race.start_race()
+	else:race.begin_introduction()
 
 func _dispose_game() -> void:
 	if _music_session:_music().release_session(_music_session)
@@ -197,14 +208,14 @@ func _dispose_game() -> void:
 	game = null
 
 func restart_session() -> void:
-	start_session(setup, true, setup.event_roster)
+	await start_session(setup, false, setup.event_roster)
 
 func _seal_results() -> void:
 	if not is_instance_valid(game): return
 	var items := game.get_node("Items") as ItemSystem
 	items.reset_items()
 	items.process_mode = Node.PROCESS_MODE_DISABLED
-	game.get_node("RaceManager").set_physics_process(false)
+	# Keep the manager/recovery and result ghosts simulated after classification.
 
 func return_home() -> void:
 	_generation += 1
@@ -232,7 +243,7 @@ func resume_session() -> void:
 		return_home()
 		return
 	game.get_node("Kart/PlayerInput").suppress_item_until_release = true
-	game.get_node("HUD").visible = true
+	game.get_node("HUD").visible = game.get_node("RaceManager").phase!=RaceSession.State.INTRODUCTION
 	menu.visible = false
 	screen = "race"
 	audio.pause_audio(false)
@@ -263,7 +274,7 @@ func show_settings(back: String) -> void:
 		mute.toggled.connect(func(value: bool) -> void:
 			_draft.muted[bus] = value
 			_draft.apply_audio())
-	menu.text("CONTROLS\nWASD / arrows: drive  |  Triggers + left stick: drive\nShift / LB: drift  |  Space / B: item\nEnter / A: READY start  |  R / Y: recover\nF5 / X: restart  |  Esc / Start: pause\nMenus: arrows / D-pad, Enter / A, Esc / B back\nF3 debug; F4 presentation; F6 CSV; F7 FPS; F8 AI")
+	menu.text("CONTROLS\nWASD / arrows: drive  |  Triggers + left stick: drive\nShift / LB: drift  |  Space / B: item\nAutomatic race start  |  R / Y: recover\nF5 / X: restart  |  Esc / Start: pause\nMenus: arrows / D-pad, Enter / A, Esc / B back\nF3 debug; F4 presentation; F6 CSV; F7 FPS; F8 AI")
 	menu.button("Apply", apply_settings)
 	menu.button("Back", close_settings, true)
 	menu.finish()
@@ -318,8 +329,7 @@ func _unhandled_input(event: InputEvent) -> void:
 	if screen != "race" or not is_instance_valid(game) or get_tree().paused: return
 	if event is InputEventJoypadButton and setup.controller >= -1 and event.device != setup.controller: return
 	if event.is_action_pressed("restart_race"): restart_session()
-	elif event.is_action_pressed("reset_kart"): game.get_node("Kart/Recovery").recover()
-	elif event.is_action_pressed("start_race"): game.get_node("RaceManager").start_race()
+	elif event.is_action_pressed("reset_kart") and game.get_node("RaceManager").session.state==RaceSession.State.RACING: game.get_node("Kart/Recovery").recover()
 
 func _notification(what: int) -> void:
 	if not is_node_ready(): return

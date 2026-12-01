@@ -1,0 +1,250 @@
+{
+	"checks": 113,
+	"circuits": [
+		{
+			"circuit": "reference",
+			"stages": {
+				"285": {
+					"clock": 0.0,
+					"hud": false,
+					"indicator": "",
+					"phase": 4,
+					"seconds": 4.75
+				},
+				"330": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "",
+					"phase": 5,
+					"seconds": 5.5
+				},
+				"450": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "3",
+					"phase": 1,
+					"seconds": 7.5
+				},
+				"510": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "2",
+					"phase": 1,
+					"seconds": 8.5
+				},
+				"570": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "1",
+					"phase": 1,
+					"seconds": 9.5
+				},
+				"615": {
+					"clock": 0.25,
+					"hud": true,
+					"indicator": "START",
+					"phase": 2,
+					"seconds": 10.25
+				},
+				"659": {
+					"clock": 0.983333333333335,
+					"hud": true,
+					"indicator": "START",
+					"phase": 2,
+					"seconds": 10.9833333333333
+				},
+				"90": {
+					"clock": 0.0,
+					"hud": false,
+					"indicator": "",
+					"phase": 4,
+					"seconds": 1.5
+				}
+			}
+		},
+		{
+			"circuit": "figure_8",
+			"stages": {
+				"285": {
+					"clock": 0.0,
+					"hud": false,
+					"indicator": "",
+					"phase": 4,
+					"seconds": 4.75
+				},
+				"330": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "",
+					"phase": 5,
+					"seconds": 5.5
+				},
+				"450": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "3",
+					"phase": 1,
+					"seconds": 7.5
+				},
+				"510": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "2",
+					"phase": 1,
+					"seconds": 8.5
+				},
+				"570": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "1",
+					"phase": 1,
+					"seconds": 9.5
+				},
+				"615": {
+					"clock": 0.25,
+					"hud": true,
+					"indicator": "START",
+					"phase": 2,
+					"seconds": 10.25
+				},
+				"659": {
+					"clock": 0.983333333333335,
+					"hud": true,
+					"indicator": "START",
+					"phase": 2,
+					"seconds": 10.9833333333333
+				},
+				"90": {
+					"clock": 0.0,
+					"hud": false,
+					"indicator": "",
+					"phase": 4,
+					"seconds": 1.5
+				}
+			}
+		},
+		{
+			"circuit": "yoshi_ds",
+			"stages": {
+				"285": {
+					"clock": 0.0,
+					"hud": false,
+					"indicator": "",
+					"phase": 4,
+					"seconds": 4.75
+				},
+				"330": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "",
+					"phase": 5,
+					"seconds": 5.5
+				},
+				"450": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "3",
+					"phase": 1,
+					"seconds": 7.5
+				},
+				"510": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "2",
+					"phase": 1,
+					"seconds": 8.5
+				},
+				"570": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "1",
+					"phase": 1,
+					"seconds": 9.5
+				},
+				"615": {
+					"clock": 0.25,
+					"hud": true,
+					"indicator": "START",
+					"phase": 2,
+					"seconds": 10.25
+				},
+				"659": {
+					"clock": 0.983333333333335,
+					"hud": true,
+					"indicator": "START",
+					"phase": 2,
+					"seconds": 10.9833333333333
+				},
+				"90": {
+					"clock": 0.0,
+					"hud": false,
+					"indicator": "",
+					"phase": 4,
+					"seconds": 1.5
+				}
+			}
+		},
+		{
+			"circuit": "delfino_square_ds",
+			"stages": {
+				"285": {
+					"clock": 0.0,
+					"hud": false,
+					"indicator": "",
+					"phase": 4,
+					"seconds": 4.75
+				},
+				"330": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "",
+					"phase": 5,
+					"seconds": 5.5
+				},
+				"450": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "3",
+					"phase": 1,
+					"seconds": 7.5
+				},
+				"510": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "2",
+					"phase": 1,
+					"seconds": 8.5
+				},
+				"570": {
+					"clock": 0.0,
+					"hud": true,
+					"indicator": "1",
+					"phase": 1,
+					"seconds": 9.5
+				},
+				"615": {
+					"clock": 0.25,
+					"hud": true,
+					"indicator": "START",
+					"phase": 2,
+					"seconds": 10.25
+				},
+				"659": {
+					"clock": 0.983333333333335,
+					"hud": true,
+					"indicator": "START",
+					"phase": 2,
+					"seconds": 10.9833333333333
+				},
+				"90": {
+					"clock": 0.0,
+					"hud": false,
+					"indicator": "",
+					"phase": 4,
+					"seconds": 1.5
+				}
+			}
+		}
+	],
+	"failures": 0
+}

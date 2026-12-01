@@ -38,7 +38,7 @@ func _physics_process(delta: float) -> void:
 			if body is KartController: try_collect(body)
 
 func try_collect(kart: KartController) -> bool:
-	if not available or not system or not kart.driving_enabled or _inside.has(kart.get_instance_id()): return false
+	if not available or not system or not kart.driving_enabled or not kart.get_collision_layer_value(2) or _inside.has(kart.get_instance_id()): return false
 	_inside[kart.get_instance_id()] = true
 	var inventory := kart.get_node("Inventory") as KartInventory
 	if inventory.held: return false

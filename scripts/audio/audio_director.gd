@@ -6,6 +6,7 @@ var race: RaceManager
 var kart_audio := KartAudio.new()
 var item_box_audio := ItemBoxAudio.new()
 var race_audio := RaceEffectsAudio.new()
+var presentation_audio := RacePresentationAudio.new()
 var engine: AudioStreamPlayer = kart_audio.engine
 var drift_loop: AudioStreamPlayer = kart_audio.sliding
 var events := {} # Transient diagnostics, never persisted.
@@ -22,6 +23,7 @@ var _paused := false
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	MusicController.ensure_buses()
+	add_child(presentation_audio)
 	add_child(kart_audio)
 	add_child(item_box_audio)
 	add_child(race_audio)
@@ -64,6 +66,7 @@ func _connect_event(source: Signal, callback: Callable) -> void:
 func bind_race(value: RaceManager, items: ItemSystem) -> void:
 	unbind_race()
 	race = value
+	presentation_audio.bind(race)
 	_countdown = -1
 	_connect_event(race.session.state_changed, _on_state)
 	_connect_event(race.session.lap_completed, func(_lap: int, _time: float) -> void: play(&"lap"))
@@ -83,6 +86,7 @@ func unbind_race() -> void:
 		var source: Signal = connection.signal
 		if is_instance_valid(source.get_object()) and source.is_connected(connection.callback): source.disconnect(connection.callback)
 	_connections.clear()
+	presentation_audio.unbind()
 	race = null
 	_paused = false
 	kart_audio.unbind()
@@ -93,6 +97,7 @@ func unbind_race() -> void:
 
 func pause_audio(value: bool) -> void:
 	_paused = value
+	presentation_audio.pause_audio(value)
 	kart_audio.pause_audio(value)
 	item_box_audio.pause_audio(value)
 	race_audio.pause_audio(value)
@@ -101,8 +106,8 @@ func pause_audio(value: bool) -> void:
 func _on_state(state: RaceSession.State) -> void:
 	item_box_audio.set_active(state == RaceSession.State.RACING)
 	race_audio.set_active(state == RaceSession.State.RACING)
-	kart_audio.set_active(state != RaceSession.State.FINISHED)
-	if state == RaceSession.State.RACING: play(&"go")
+	kart_audio.set_active(state != RaceSession.State.FINISHED or race.kart.driving_enabled)
+	if state == RaceSession.State.RACING: events[&"go"]=int(events.get(&"go",0))+1
 	if state == RaceSession.State.FINISHED:
 		play(&"finish")
 
@@ -113,7 +118,7 @@ func _process(delta: float) -> void:
 		var count := ceili(race.session.countdown_remaining)
 		if count > 0 and count != _countdown:
 			_countdown = count
-			play(&"countdown")
+			events[&"countdown"]=int(events.get(&"countdown",0))+1
 	kart_audio.observe_events()
 
 func _exit_tree() -> void:

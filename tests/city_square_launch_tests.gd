@@ -11,6 +11,7 @@ func run(s: SceneTree) -> void:
 		setup.circuit_id=&"delfino_square_ds"
 		setup.controller=-2
 		await app.start_session(setup,true)
+		app.game.get_node("RaceManager").start_race() # Isolate the existing launch/handling regression from the new presentation.
 		var race := app.game.get_node("RaceManager") as RaceManager
 		var kart := race.kart
 		var camera := app.game.get_node("ChaseCamera") as Camera3D

@@ -91,7 +91,9 @@ func run(s: SceneTree) -> void:
 	await _key(s, KEY_DOWN)
 	s.check(s.root.gui_get_focus_owner() == app.menu.gallery._start, "Down moves from the gallery to Start Race")
 	await _key(s, KEY_ENTER)
-	await _frames(s, 6)
+	for tick in 120:
+		if not app.transitioning:break
+		await s.process_frame
 	s.check(app.screen == "race" and is_instance_valid(app.game) and app.game.get_meta("circuit_id") == &"figure_8", "Separate Start action launches the selected existing circuit")
 	app.return_home()
 	app.show_circuits(app.quick_setup)

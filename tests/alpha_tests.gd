@@ -156,7 +156,7 @@ func _application(s: SceneTree) -> void:
 	var race := app.game.get_node("RaceManager") as RaceManager
 	var kart := race.kart
 	s.check(race.competitors.size() == 2 and race.lap_count == 1 and race.difficulty == setup.difficulty and race.competitors[1].kart.input_provider.profile == RaceManager.PROFILES[setup.difficulty], "Session settings and selected driver profile are applied before racer initialization")
-	s.check(race.session.state == RaceSession.State.READY and not kart.driving_enabled, "Configured race enters READY with controls locked")
+	s.check(race.session.state == RaceSession.State.INTRODUCTION and not kart.driving_enabled, "Configured race automatically introduces the circuit with controls locked")
 	race.start_race()
 	for i in 35: await s.physics_frame
 	var countdown := race.session.countdown_remaining
@@ -225,11 +225,11 @@ func _application(s: SceneTree) -> void:
 	s.check(snapshot == after, "Pause freezes race clock, kart/AI transforms, boosts, spin, projectiles and box respawn")
 	s.check(app.menu.focusables.size() == 4 and s.root.gui_get_focus_owner() != null, "Pause UI remains focusable while all gameplay is frozen")
 	var old_game := app.game
-	await app.start_session(app.setup, true)
+	await app.start_session(app.setup, false, app.setup.event_roster)
 	await _frames(s)
 	s.check(not is_instance_valid(old_game) and not is_instance_valid(actor) and not s.paused, "Restart disposes old race and projectiles and clears pause")
 	race = app.game.get_node("RaceManager")
-	s.check(race.session.state == RaceSession.State.COUNTDOWN and race.session.lap_times.is_empty() and race.session.next_checkpoint == 1, "Restart creates fresh countdown/progress instead of reusing models")
+	s.check(race.session.state == RaceSession.State.INTRODUCTION and race.session.lap_times.is_empty() and race.session.next_checkpoint == 1, "Restart creates fresh introduction/progress instead of reusing models")
 	s.check(app.game.get_node("Items").actors.is_empty() and race.kart.get_node("Inventory").held == null and not race.kart.effects.active(), "Fresh race has no stale item/spin/inventory state")
 	app.return_home()
 	setup.mode = RaceSetup.Mode.TIME_TRIAL
@@ -248,7 +248,7 @@ func _application(s: SceneTree) -> void:
 	s.check(hud.card.visible and hud.card_title.text == "TIME TRIAL RESULTS" and race.session.lap_times.size() == 1, "Ordered model completion opens distinct Time Trial results")
 	s.check(not race.session.cross_checkpoint(0) and int(app.audio.events.get(&"finish", 0)) == finishes_before + 1, "Completed race cannot duplicate finish/audio events")
 	s.check(hud.ready_button.text == "Main Menu" and hud.primary.text == "Restart Race", "Results expose fresh restart and main-menu navigation")
-	s.check(not race.is_physics_processing() and app.game.get_node("Items").process_mode == Node.PROCESS_MODE_DISABLED and app.game.get_node("Items").actors.is_empty(), "Overall completion seals race/item timers while keeping results UI alive")
+	s.check(race.is_physics_processing() and app.game.get_node("Items").process_mode == Node.PROCESS_MODE_DISABLED and app.game.get_node("Items").actors.is_empty(), "Overall completion retires competitive items while result driving stays simulated")
 	await _key(s, KEY_UP)
 	s.check(s.root.gui_get_focus_owner() == hud.get_node("Overlay/Center/Card/Stack/Scroll"), "Results details are reachable through keyboard/controller focus")
 	await _key(s, KEY_RIGHT)

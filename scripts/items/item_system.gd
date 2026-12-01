@@ -41,6 +41,7 @@ func _ready() -> void:
 	if Engine.is_editor_hint(): return
 	race.race_reset.connect(reset_items)
 	for record in race.competitors:
+		record.session.state_changed.connect(_competitor_state_changed.bind(record.kart))
 		if record.kart.input_provider is AIInput: record.kart.input_provider.item_system = self
 	var contacts := race.get_node_or_null("KartContacts")
 	if contacts: contacts.impact.connect(func(at: Vector3, _strength: float) -> void: feedback(at, 3))
@@ -73,6 +74,12 @@ func rebuild_rows() -> void:
 		row.global_transform = track.global_transform * Transform3D(Basis.looking_at(track.sample_forward(row.track_offset)), track.sample_center(row.track_offset))
 		rows.append(row)
 
+func _competitor_state_changed(state: RaceSession.State, kart: KartController) -> void:
+	if state!=RaceSession.State.FINISHED:return
+	kart.get_node("Inventory").clear()
+	for actor in actors:
+		if is_instance_valid(actor) and (actor.source==kart or actor.target==kart):actor.expire()
+
 func reset_items() -> void:
 	for actor in actors:
 		if is_instance_valid(actor): actor.expire()
@@ -103,7 +110,7 @@ func _physics_process(delta: float) -> void:
 			_fx.remove_at(index)
 
 func activate(kart: KartController, inventory: KartInventory) -> bool:
-	if not inventory.held or inventory.is_revealing() or not kart.driving_enabled: return false
+	if not inventory.held or inventory.is_revealing() or not kart.driving_enabled or not kart.get_collision_layer_value(2): return false
 	var item := inventory.held
 	var launched_actor: ItemActor
 	if item.identifier == &"5A":
@@ -136,7 +143,7 @@ func target_ahead(kart: KartController, distance: float, alignment := 0.55) -> K
 	var nearest := distance
 	for record in race.competitors:
 		var other := record.kart
-		if other == kart or not other.driving_enabled: continue
+		if other == kart or not other.driving_enabled or not other.get_collision_layer_value(2): continue
 		var difference := other.global_position - kart.global_position
 		difference.y = 0
 		if difference.length() < 0.1 or difference.length() >= nearest or difference.normalized().dot(-kart.global_basis.z) < alignment: continue
