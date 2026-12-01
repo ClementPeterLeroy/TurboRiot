@@ -1,5 +1,7 @@
 # v0.7.4 - Item Box Audio Integration
 
+The current [consolidated audio overview](consolidated-audio.md) covers the complete v0.7.4 event/asset map and later collision/recovery/projectile integration. This guide preserves its focused implementation and dated results; its engine/drift or item-box code remains unchanged by consolidation.
+
 Part of **v0.7.4 - Sound of Speed**, runtime **0.7.4-dev**, Windows **0.7.4.0**. Unreleased pending developer acceptance. This continuation adds presentation audio; reward selection, eligibility, box collision/respawn, inventory ownership, item use and AI timing retain their existing rules.
 
 ## Existing recordings

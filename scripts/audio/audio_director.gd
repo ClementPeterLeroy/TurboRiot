@@ -5,6 +5,7 @@ const EVENTS := [&"navigate", &"confirm", &"back", &"countdown", &"go", &"engine
 var race: RaceManager
 var kart_audio := KartAudio.new()
 var item_box_audio := ItemBoxAudio.new()
+var race_audio := RaceEffectsAudio.new()
 var engine: AudioStreamPlayer = kart_audio.engine
 var drift_loop: AudioStreamPlayer = kart_audio.sliding
 var events := {} # Transient diagnostics, never persisted.
@@ -23,6 +24,7 @@ func _ready() -> void:
 	MusicController.ensure_buses()
 	add_child(kart_audio)
 	add_child(item_box_audio)
+	add_child(race_audio)
 	kart_audio.cue_triggered.connect(_on_kart_cue)
 	for i in 12:
 		var player := AudioStreamPlayer.new()
@@ -66,14 +68,13 @@ func bind_race(value: RaceManager, items: ItemSystem) -> void:
 	_connect_event(race.session.state_changed, _on_state)
 	_connect_event(race.session.lap_completed, func(_lap: int, _time: float) -> void: play(&"lap"))
 	_connect_event(items.sound_requested, func(event: StringName, at: Vector3) -> void:
-		if event != &"pickup": play(event, at))
-	if not items.enabled:
-		_connect_event(race.get_node("KartContacts").impact, func(at: Vector3, _strength: float) -> void: play(&"collision", at))
-	_connect_event(race.kart.wall_impacted, func(_strength: float) -> void: play(&"collision"))
+		if event not in [&"pickup",&"item_use",&"item_hit",&"collision"]: play(event, at))
 	var hud := race.get_parent().get_node("HUD") as RaceHUD
 	if not race.ai_only: item_box_audio.bind(race.kart, hud.item_slot)
 	_connect_event(items.box_collected, item_box_audio.collected)
 	item_box_audio.set_active(race.session.state == RaceSession.State.RACING)
+	race_audio.bind(race,items)
+	race_audio.set_active(race.session.state == RaceSession.State.RACING)
 	kart_audio.bind(race.kart)
 	kart_audio.set_active(race.session.state != RaceSession.State.FINISHED)
 
@@ -86,6 +87,7 @@ func unbind_race() -> void:
 	_paused = false
 	kart_audio.unbind()
 	item_box_audio.unbind()
+	race_audio.unbind()
 	for voice in _voices: voice.stop()
 	_cooldowns.clear()
 
@@ -93,10 +95,12 @@ func pause_audio(value: bool) -> void:
 	_paused = value
 	kart_audio.pause_audio(value)
 	item_box_audio.pause_audio(value)
+	race_audio.pause_audio(value)
 	for voice in _voices: voice.stop()
 
 func _on_state(state: RaceSession.State) -> void:
 	item_box_audio.set_active(state == RaceSession.State.RACING)
+	race_audio.set_active(state == RaceSession.State.RACING)
 	kart_audio.set_active(state != RaceSession.State.FINISHED)
 	if state == RaceSession.State.RACING: play(&"go")
 	if state == RaceSession.State.FINISHED:
@@ -119,6 +123,6 @@ func _exit_tree() -> void:
 		player.stream = null
 
 func _on_kart_cue(event: StringName) -> void:
-	if event in [&"drift", &"mini_turbo"]:
+	if event in [&"drift", &"mini_turbo", &"mushroom"]:
 		events[event] = int(events.get(event, 0)) + 1
 	else: play(event)

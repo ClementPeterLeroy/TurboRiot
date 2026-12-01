@@ -2,6 +2,7 @@ class_name KartContactSolver
 extends Node
 ## Resolve each actual contacting pair once after all CharacterBody movement.
 signal impact(position: Vector3, strength: float)
+signal contact_impact(a: KartController, b: KartController, position: Vector3, strength: float)
 var karts: Array[KartController] = []
 var pairs_resolved := 0
 
@@ -48,7 +49,9 @@ func _physics_process(_delta: float) -> void:
 			velocities[kart] = result[0]
 			velocities[other] = result[1]
 			pairs_resolved += 1
-			if closing > 2: impact.emit(contact.position, closing)
+			if closing > 2:
+				impact.emit(contact.position, closing)
+				contact_impact.emit(kart, other, contact.position, closing)
 	for kart: KartController in velocities:
 		# Preserve the engine's floor/ceiling resolution and actual wall response.
 		# Restore only the planar pre-contact motion, with the pair impulse above.

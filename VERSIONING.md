@@ -357,3 +357,15 @@ The existing final reveal displayed the predetermined item before playing one mu
 My full suite passed **4,906 checks**, including **451 item-audio and preservation checks**, and a native mixer/visual probe passed **14 checks** with the full seven-racer field. I captured the pickup, scrolling and final reward states. Subjective mix quality and exported-device listening remain pending; the patch remains in development.
 
 I then adjusted the box break and drift ignition after finding both too faint and slightly late in play. I raised each by **3 dB** and started playback about **15 ms into the break** and **9 ms into ignition**, skipping the quiet lead-ins near low-amplitude stereo crossings. I kept the original recordings and successful-action triggers intact, with no predictive pickup/drift sounds. Final listening balance remained pending within v0.7.4.
+
+#### Consolidated racing and power-up audio
+
+I completed the remaining current-game audio integration while preserving the validated engine, drift, item-box and music work. I added adaptive kart and wall impacts using actual closing/approach speeds, short normal contacts, heavier lower-pitched wall contacts and cooldowns that prevented resting contacts from repeatedly playing at full volume.
+
+I connected one complete supplied cartoon vocal to genuine human spin entry, keeping opponent spins silent on that channel. Recovery played after the kart actually reappeared; falling, initial grid placement and restarting could not trigger it. Recovery cleared obsolete local reactions and drifting without restarting the engine or valid shell loops.
+
+I added spatial red/green shell launches, a subtle continuous flying loop and dedicated accepted racer impacts. I limited flight to three nearby shells and retained each selected shell's transport until it ended, left range or lost a voice to a more relevant shell. Expiration and removal stopped its sound immediately. I used separate banana deployment/slip recordings and played mushroom audio only after successful consumption. Rejected uses and immune/spent hits remained silent.
+
+I kept the sound mix bounded: four protected local voices, four spatial event voices and three flight voices, with quieter nearby opponent sounds and no seven-engine stack. I added only observer notifications to the existing item, contact and recovery paths; their rules, calculations and timing stayed intact. I kept the extra Super Mushroom recording reserved for a future item and preserved the existing speed-pad cue.
+
+My full suite passed **5,376 checks**, including **470 consolidated audio and preservation checks**. A native mixer probe passed **42 checks** while the existing item-box, engine/drift and music probes also passed. I audited all **27 recordings**, with 19 current SFX and three music tracks in use; the remaining files stayed reserved or unused. Subjective mix/vocal quality, exported-device listening and target-PC full-grid testing remain pending before acceptance of v0.7.4.

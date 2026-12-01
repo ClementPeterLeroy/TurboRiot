@@ -1,0 +1,61 @@
+{
+	"checks": 42,
+	"counts": {
+		"banana_drop": 1,
+		"banana_hit": 1,
+		"kart_collision": 1,
+		"mushroom": 1,
+		"respawn": 1,
+		"shell_hit": 1,
+		"shell_launch": 4,
+		"spinout": 2,
+		"wall": 1
+	},
+	"failures": 0,
+	"manual_listening_accepted": false,
+	"metrics": [
+		{
+			"frames": 12288,
+			"peak": 0.133225187659264,
+			"rms": 0.0284903731230469,
+			"stage": "mushroom with engine/music"
+		},
+		{
+			"frames": 4096,
+			"peak": 0.0907270982861519,
+			"rms": 0.0272809260134231,
+			"stage": "speed pad"
+		},
+		{
+			"frames": 12288,
+			"peak": 0.152528375387192,
+			"rms": 0.0297397234950925,
+			"stage": "four AI shells, three flight voices"
+		},
+		{
+			"frames": 24576,
+			"peak": 0.245017826557159,
+			"rms": 0.0312452384089356,
+			"stage": "shell impact and spinout"
+		},
+		{
+			"frames": 8192,
+			"peak": 0.134590163826942,
+			"rms": 0.0312910238927606,
+			"stage": "banana deployment and slip"
+		},
+		{
+			"frames": 20480,
+			"peak": 0.249517664313316,
+			"rms": 0.0297389555786228,
+			"stage": "adaptive collisions"
+		},
+		{
+			"frames": 12288,
+			"peak": 0.201934069395065,
+			"rms": 0.0410348989109036,
+			"stage": "recovery"
+		}
+	],
+	"real_time_mixer": true
+}

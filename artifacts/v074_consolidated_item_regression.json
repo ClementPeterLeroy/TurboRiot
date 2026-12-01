@@ -1,0 +1,14 @@
+{
+	"checks": 14,
+	"counts": {
+		"break": 1,
+		"confirmation": 1,
+		"tick": 18
+	},
+	"decoded_frames": 131072,
+	"failures": 0,
+	"manual_listening_accepted": false,
+	"real_time_mixer": true,
+	"sampled_master_peak": 0.273365527391434,
+	"sampled_master_rms": 0.0189402580407903
+}

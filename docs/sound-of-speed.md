@@ -1,5 +1,7 @@
 # v0.7.4 - Sound of Speed
 
+The current [consolidated audio overview](consolidated-audio.md) covers the complete v0.7.4 event/asset map and later collision/recovery/projectile integration. This guide preserves its focused implementation and dated results; its engine/drift or item-box code remains unchanged by consolidation.
+
 Runtime **0.7.4-dev**, Windows **0.7.4.0**, Unreleased pending developer acceptance. This patch integrates existing local-player engine/drift recordings. Music, physics, charge thresholds, boosts, items, AI, roster and circuits retain their existing implementation.
 
 The continued v0.7.4 [item-box audio integration](item-box-audio.md) adds spatial collection, visual-driven roulette ticks and reward confirmation. Engine/drift sources and tuning remain unchanged. The initial delivery measurements and file manifest below retain their original context.

@@ -3,6 +3,8 @@ class_name ItemSystem
 extends Node3D
 signal sound_requested(event: StringName, at: Vector3)
 signal box_collected(kart: KartController, at: Vector3)
+signal item_activated(kart: KartController, item: ItemDefinition, actor: ItemActor)
+signal item_impacted(actor: ItemActor, kart: KartController)
 const ROW := preload("res://scenes/items/loot_box_row.tscn")
 const ROW_CONFIGS: Array[LootRowConfig] = [preload("res://resources/items/row_upper.tres"), preload("res://resources/items/row_lower.tres"), preload("res://resources/items/row_central.tres")]
 @export var track: TrackBuilder
@@ -103,6 +105,7 @@ func _physics_process(delta: float) -> void:
 func activate(kart: KartController, inventory: KartInventory) -> bool:
 	if not inventory.held or inventory.is_revealing() or not kart.driving_enabled: return false
 	var item := inventory.held
+	var launched_actor: ItemActor
 	if item.identifier == &"5A":
 		if not kart.activate_item_boost(&"mushroom", item.boost_strength, item.boost_duration): return false
 	else:
@@ -121,8 +124,10 @@ func activate(kart: KartController, inventory: KartInventory) -> bool:
 		actor.global_position = spawn
 		actor.reset_physics_interpolation()
 		actors.append(actor)
+		launched_actor = actor
 	inventory.consume()
 	activations += 1
+	item_activated.emit(kart, item, launched_actor)
 	feedback(kart.global_position, 1)
 	return true
 

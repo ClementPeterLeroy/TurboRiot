@@ -9,6 +9,7 @@ func run(s: SceneTree) -> void:
 	var scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/sound_of_speed_scope.json"))
 	var item_scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/item_box_audio_scope.json")).approved_code_hashes
 	item_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/audio_feedback_scope.json")).approved_code_hashes,true)
+	item_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/consolidated_audio_scope.json")).approved_code_hashes,true)
 	for path in scope.unchanged_runtime:
 		s.check(FileAccess.get_sha256("res://"+path)==item_scope.get(path,scope.unchanged_runtime[path]),"Audio patch preserves "+path)
 	for path in scope.approved_code_hashes:

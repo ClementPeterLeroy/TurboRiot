@@ -1,5 +1,6 @@
 class_name KartRecovery
 extends Node
+signal recovered
 ## Recovery stays separate from driving. RaceManager maintains safe_spawn.
 @export var fall_height: float = -8.0
 ## World-space safety bounds independent of road kerbs / barrier openings.
@@ -18,6 +19,7 @@ func recover() -> bool:
 	if cooldown_remaining > 0.0:
 		return false
 	kart.reset_to_spawn()
+	recovered.emit()
 	return true
 
 func _physics_process(delta: float) -> void:

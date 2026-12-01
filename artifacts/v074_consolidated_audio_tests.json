@@ -1,0 +1,113 @@
+{
+	"checks": 470,
+	"counts": {
+		"banana_drop": 1,
+		"banana_hit": 1,
+		"kart_collision": 3,
+		"mushroom": 1,
+		"respawn": 1,
+		"shell_hit": 2,
+		"shell_launch": 3,
+		"spinout": 2,
+		"wall": 2
+	},
+	"failures": 0,
+	"history": [
+		{
+			"duration": 0.0,
+			"event": "mushroom",
+			"gain_db": -12.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 1.03242630385488,
+			"event": "shell_launch",
+			"gain_db": -17.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.728775510204082,
+			"event": "shell_hit",
+			"gain_db": -9.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.0,
+			"event": "spinout",
+			"gain_db": -14.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.0,
+			"event": "respawn",
+			"gain_db": -11.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.683696145124717,
+			"event": "banana_drop",
+			"gain_db": -17.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 1.01616780045351,
+			"event": "banana_hit",
+			"gain_db": -15.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 1.03242630385488,
+			"event": "shell_launch",
+			"gain_db": -17.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.728775510204082,
+			"event": "shell_hit",
+			"gain_db": -9.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.0,
+			"event": "spinout",
+			"gain_db": -14.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 1.03242630385488,
+			"event": "shell_launch",
+			"gain_db": -17.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.221111111111111,
+			"event": "kart_collision",
+			"gain_db": -16.5555555555556,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.58,
+			"event": "kart_collision",
+			"gain_db": -9.0,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.58,
+			"event": "wall",
+			"gain_db": -8.0,
+			"pitch": 0.82
+		},
+		{
+			"duration": 0.411111030578613,
+			"event": "kart_collision",
+			"gain_db": -12.5555572509766,
+			"pitch": 1.0
+		},
+		{
+			"duration": 0.58,
+			"event": "wall",
+			"gain_db": -8.0,
+			"pitch": 0.82
+		}
+	]
+}

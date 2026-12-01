@@ -5,6 +5,22 @@ Current development version: **0.7.3-dev**, Unreleased pending developer accepta
 
 
 
+
+## v0.7.4 - Consolidated Audio - 2026-12-01
+
+**0.7.4-dev / Windows 0.7.4.0 / Sound of Speed**, Unreleased pending developer acceptance. [Complete asset/event inventory, architecture, files, tuning, commands and limits](consolidated-audio.md).
+
+- Final headless editor import passes. Full fixed-60-FPS Godot suite: **5,376 checks, zero failures**, including **470 consolidated audio/scope checks**. Real fixtures exercise relative-speed kart contact, wall approach normals, swept shell hits, settled banana contact, successful/rejected consumption, spent/immunity guards, human/six-AI fields, actual spin/recovery and lifecycle cleanup.
+- Native real-time consolidated mixer: **42/0**, all nine newly connected recordings, three-loop contention, shell loop seam, spatial playback, paused decoder continuity and unchanged engine/music transports. Sampled Master peak **0.250** at isolated defaults; headroom is sampled, not a universal guarantee for every simultaneous event/user gain.
+- Existing native item-box **14/0**, engine/drift **59/0**, unchanged music **2,018/0**. Their source implementation and current onset/gain settings are preserved. Frame-polled music counts vary with scheduling. Read-only Blender roof/locality audits: **114/0 and 115/0**.
+- The complete filesystem audit maps **27 recordings**: 19 active SFX, three current music tracks and five explicitly reserved/unused recordings. The newly supplied banana_drop.wav is included. No source audio is generated/replaced; all task-start WAV hashes remain unchanged. super_mushroom_boost.wav is reserved by developer instruction and the existing speed-pad cue stays intact.
+- Final documentation/preservation audit: **825 checks, zero failures**, covering source recordings, observer-only additions, metadata, all 386 criteria, historical records and links.
+- **423 existing runtime/resource paths** and metadata are preserved. Exactly five reviewed integration/observer files change; reversing the observer additions in ItemSystem, ItemActor, KartRecovery and KartContactSolver reproduces the original source text in all four cases. Physics/controller/effect/drift/boost/AI/item/configuration/circuit, existing KartAudio/ItemBoxAudio and MusicManager implementations are unchanged.
+
+Fresh reports: `artifacts/v074_consolidated_audio_inventory.json`, `v074_consolidated_audio_tests.json`, `v074_consolidated_playback.json`, `v074_consolidated_item_regression.json`, `v074_consolidated_kart_regression.json`, `v074_consolidated_music_regression.json`, `v074_consolidated_roof_audit.json`, `v074_consolidated_locality_audit.json`. Fresh copies of rerun historical reports are archived under `v074_consolidated_regression/` before restoring original JSONs. Existing native acquisition screenshots are refreshed by their unchanged probe. Local logs: ignored `.godot/v074_full_audio/`; the certificate-store warning remains unrelated.
+
+Manual checks **369-386** append to unchanged **1-368**. Perceptual seams, vocal/non-verbal quality, mix/low-frequency character, physical-device latency, prolonged full-grid target-PC performance and exported builds remain pending. No new gameplay/HUD/VFX/menu feature, release declaration or Git/GitHub operation.
+
 ## v0.7.4 - Pickup/drift-entry gain and onset - 2026-12-01
 
 Runtime **0.7.4-dev**, Windows **0.7.4.0**, title **Sound of Speed**, Unreleased. Break gain **-7 dB**, start offset **14.8 ms**; drift ignition gain **-3 dB**, start offset **9.3 ms**. Quiet lead-ins are skipped near low-amplitude stereo crossings without changing successful-action trigger timing. The developer's existing four revised WAV files are hash-preserved; the later scope fixture records those task-start revisions rather than rewriting historical fixtures.

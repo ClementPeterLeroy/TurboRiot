@@ -617,3 +617,27 @@ Checks 1-366 and their history remain unchanged. Current development remains 0.7
 
 - [ ] **367. Pickup attack and mix.** Collect a real box while racing with engine/music: the break is slightly louder and its attack more immediate, without a click, harsh transient or predicted/duplicate pickup. Review spatial clarity and existing Effects settings.
 - [ ] **368. Drift ignition attack and mix.** Enter repeated valid drifts: ignition is slightly louder and more immediate, without a start click, repeated entry cue or excessive level. Sliding, sparks, release, pause and recovery retain their existing behaviour.
+
+
+## v0.7.4 - Consolidated Audio - manual acceptance pending
+
+Keep checks 1-368 and their recorded history unchanged. Current development remains 0.7.4-dev - Sound of Speed; automated playback is not developer listening/release acceptance.
+
+- [ ] **369. Existing driving audio.** Rerun idle/acceleration/cruise/max-speed, boost accent, ignition, sustained slide, all charge tiers and successful/aborted drift release with music. Preserve accepted pickup/ignition gain and onset tuning.
+- [ ] **370. Kart contacts.** Test gentle/strong kart-to-kart impacts: recording intensity follows actual closing speed, normal pitch stays consistent and continuous contact does not spam impacts.
+- [ ] **371. Walls.** Test glancing, direct and heavy wall contacts: lower/heavier character and longer retained decay scale with actual normal approach speed. Resting/low-speed wall pressure stays restrained; physics is unchanged.
+- [ ] **372. Player reaction.** A genuine shell/banana spin starts one complete cartoon vocal. Prolonged spins/minor bumps never replay it, and a later valid spin never stacks multiple vocals. Review the supplied non-verbal character with speakers/headphones.
+- [ ] **373. AI reaction isolation.** All six AI may collide/spin without starting the human vocal. AI-only debug races likewise have no player-specific reaction.
+- [ ] **374. Reappearance.** Fall/recover and manually recover: one respawn recording follows actual repositioning, clears old vocal/drift tails and retains engine transport. Falling itself, initial grid placement, cooldown-rejected recovery and race restart stay silent.
+- [ ] **375. Shell launch.** Red and green shells from human/AI play spatial launch once only after successful activation. Empty inventory, roulette/use lock and actor-limit rejection stay silent; item rules are unchanged.
+- [ ] **376. Shell flight.** Follow both shell types: subtle spatial loop follows active position and stops on hit, expiry, removal or leaving range. Inspect seams and paused/resumed playback without transport restarts.
+- [ ] **377. Flight priorities.** Launch several nearby/distant shells: at most three relevant loops remain, closer/local threats are preferred and ordinary updates do not restart retained assignments. Whistles never overwhelm important local cues.
+- [ ] **378. Shell impact.** Accepted racer hits play the dedicated shell recording and appropriate existing spin/vocal. Spent/immune/repeated contacts cannot duplicate impact, and generic collision/item tones do not double it.
+- [ ] **379. Banana deployment.** Successful local/AI deployment uses banana_drop.wav once at the actual drop. Invalid use remains silent; banana placement, fall/settle and owner grace are unchanged.
+- [ ] **380. Banana slip.** A real settled-banana hit plays its playful dedicated recording and valid local reaction, with no violent generic impact stack or duplicate hit. Existing spin/recovery handling stays intact.
+- [ ] **381. Mushroom.** Successful consumption plays mushroom_boost.wav once, shares the existing brief engine accent and remains distinct from mini-turbo. Rejected activation is silent; boost strength/duration/off-road immunity are unchanged.
+- [ ] **382. Reserved assets/pads.** super_mushroom_boost.wav stays reserved for a future item; the existing speed-pad cue is unchanged. No new item, menu theme selection or reserve recording is introduced.
+- [ ] **383. Busy-grid mix.** Run a full seven-racer item race: protected local impacts/boosts remain distinct, nearby AI is quieter/spatial, distant events are culled and no stack of full-volume opponent engines or excessive voices occurs.
+- [ ] **384. Lifecycle.** Pause/resume with live shells, vocal, collision and boost. Restart, finish and exit repeatedly; old voices/callbacks stop, no stale event enters the next race and still-valid shells are not restarted by a local recovery.
+- [ ] **385. Item-box/music regression.** Preserve box break/visual ticks/final confirmation and existing settings. Menu/general/final music, final-lap transitions and decoder-preserving pause are unchanged; Effects/Master control all new effects.
+- [ ] **386. Acceptance and device regression.** Test an exported full-grid build on target PC, prolonged play, real audio-device latency/headroom, perception/voice stealing and all retained gameplay/checkpoint/item/AI/high-speed stability regressions. Record explicit acceptance before release.

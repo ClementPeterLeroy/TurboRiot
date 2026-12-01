@@ -16,6 +16,8 @@ The reusable `main.tscn` composes Track, Environment, TrackFeatures, Kart, RaceM
 
 `kart.tscn` contains a CharacterBody3D, compound collision hull, primitive visual chassis/nose/seat/helmet, four wheel pivots with spinning tyre children, PlayerInput, Recovery and Inventory. The upper box retains broad side contacts; two native spheres form a rounded lower contact surface. Combined bounds remain 1.25 × 0.75 × 2.1 m. This prevents the sharp underside catching Figure-8 incline seams; see [crossing correction](figure-8-crossing-fix.md). The front is local **-Z**; AI chassis/nose materials receive distinct colours without changing meshes or collision. Body layer 2 uses mask 3 to collide with static world layer 1 and other kart bodies. Finished/DNF bodies use world-only collision until restart. Layer 4 (bit mask 8) is reserved for non-solid surface regions/triggers. Wheel animation and body lean/pitch are cosmetic, not suspension or physical body rotation.
 
+RaceEffectsAudio extends the existing AudioDirector with four protected local effect voices, four prioritized spatial one-shots and a three-loop ProjectileAudio pool. It observes successful item/contact/recovery notifications and existing spin/contact state after physics; it never selects items or changes movement. KartAudio, ItemBoxAudio and MusicManager retain their implementation. See [consolidated audio](consolidated-audio.md) for ownership, signal contracts and lifecycle limits.
+
 ## Driving
 
 - `DrivingCommand` clamps throttle/brake to [0, 1], steering to [-1, 1], maps nonfinite values to zero and carries drift-held and use-item booleans.

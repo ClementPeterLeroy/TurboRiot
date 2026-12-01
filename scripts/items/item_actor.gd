@@ -1,5 +1,6 @@
 class_name ItemActor
 extends Node3D
+signal expired
 ## Swept physical queries, bounded steering and one hit per actor.
 var definition: ItemDefinition
 var source: KartController
@@ -132,12 +133,15 @@ func _hit(kart: KartController) -> void:
 	var accepted := kart.receive_item_hit(kick, definition.hit_seconds, definition.speed_multiplier,
 		definition.grip_multiplier, definition.momentum_retention, definition.spin_degrees,
 		definition.hit_control, definition.control_recovery_seconds)
-	if accepted: system.feedback(kart.global_position, 2)
+	if accepted:
+		system.feedback(kart.global_position, 2)
+		system.item_impacted.emit(self, kart)
 	expire()
 
 func expire() -> void:
 	if spent: return
 	spent = true
+	expired.emit()
 	visible = false
 	set_physics_process(false)
 	queue_free()

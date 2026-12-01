@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="RaceAudioProfile" load_steps=11 format=3]
+[ext_resource type="Script" path="res://scripts/audio/race_audio_profile.gd" id="1"]
+[ext_resource type="AudioStream" path="res://resources/sfx/kart_collision.wav" id="2"]
+[ext_resource type="AudioStream" path="res://resources/sfx/spinout_grunt.wav" id="3"]
+[ext_resource type="AudioStream" path="res://resources/sfx/kart_respawn.wav" id="4"]
+[ext_resource type="AudioStream" path="res://resources/sfx/shell_launch.wav" id="5"]
+[ext_resource type="AudioStream" path="res://resources/sfx/shell_flying.wav" id="6"]
+[ext_resource type="AudioStream" path="res://resources/sfx/shell_hit.wav" id="7"]
+[ext_resource type="AudioStream" path="res://resources/sfx/banana_hit.wav" id="8"]
+[ext_resource type="AudioStream" path="res://resources/sfx/mushroom_boost.wav" id="9"]
+[ext_resource type="AudioStream" path="res://resources/sfx/banana_drop.wav" id="10"]
+[resource]
+script = ExtResource("1")
+collision = ExtResource("2")
+spinout = ExtResource("3")
+respawn = ExtResource("4")
+shell_launch = ExtResource("5")
+shell_flight = ExtResource("6")
+shell_hit = ExtResource("7")
+banana_deploy = ExtResource("10")
+banana_hit = ExtResource("8")
+mushroom = ExtResource("9")
