@@ -1,0 +1,46 @@
+{
+  "version": "0.7.4-dev",
+  "modified": [
+    "CHANGELOG.md",
+    "README.md",
+    "ROADMAP.md",
+    "VERSIONING.md",
+    "docs/README.md",
+    "docs/architecture.md",
+    "docs/consolidated-audio.md",
+    "docs/testing/ACCEPTANCE_CHECKLIST.md",
+    "docs/validation.md",
+    "docs/versioning-policy.md",
+    "scripts/audio/projectile_audio.gd",
+    "scripts/audio/race_audio_profile.gd",
+    "scripts/audio/race_effects_audio.gd",
+    "tests/race_effects_audio_tests.gd",
+    "tests/run_tests.gd",
+    "tests/validate_consolidated_playback.gd"
+  ],
+  "created": [
+    "artifacts/v074_wall_threat_consolidated_regression.json",
+    "artifacts/v074_wall_threat_files.json",
+    "artifacts/v074_wall_threat_inventory.json",
+    "artifacts/v074_wall_threat_playback.json",
+    "artifacts/v074_wall_threat_preservation.json",
+    "artifacts/v074_wall_threat_regression/v061_city_feedback_contact.json",
+    "artifacts/v074_wall_threat_regression/v074_consolidated_audio_tests.json",
+    "artifacts/v074_wall_threat_regression/v074_consolidated_playback.json",
+    "artifacts/v074_wall_threat_tests.json",
+    "docs/wall-threat-audio.md",
+    "tests/fixtures/wall_threat_audio_scope.json",
+    "tests/validate_wall_threat_audio.gd",
+    "tests/validate_wall_threat_audio.gd.uid",
+    "tests/validate_wall_threat_playback.gd",
+    "tests/wall_threat_audio_tests.gd",
+    "tests/wall_threat_audio_tests.gd.uid"
+  ],
+  "historical_reports_restored": [
+    "artifacts/v061_city_feedback_contact.json",
+    "artifacts/v074_consolidated_audio_tests.json",
+    "artifacts/v074_consolidated_playback.json"
+  ],
+  "source_audio_changed": false,
+  "version_control_operations": false
+}

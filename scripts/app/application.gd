@@ -2,6 +2,7 @@ class_name TurboApplication
 extends Node
 const MENU := preload("res://scenes/ui/alpha_menu.tscn")
 var settings := AppSettings.new()
+var prepared_settings: AppSettings
 var setup := RaceSetup.new()
 var quick_setup := RaceSetup.new()
 var trial_setup := RaceSetup.new()
@@ -24,9 +25,12 @@ func _ready() -> void:
 	get_tree().auto_accept_quit = false
 	get_window().min_size = Vector2i(960, 540)
 	add_child(audio)
-	settings.load_settings()
-	settings.apply_audio()
-	settings.apply_display(get_window())
+	if prepared_settings != null:
+		settings = prepared_settings
+	else:
+		settings.load_settings()
+		settings.apply_audio()
+		settings.apply_display(get_window())
 	add_child(_world)
 	var canvas := CanvasLayer.new()
 	canvas.layer = 10
@@ -278,8 +282,8 @@ func close_settings() -> void:
 
 func show_credits() -> void:
 	screen = "credits"
-	menu.page("CREDITS", "Turbo Riot / development prototype")
-	menu.text("Built with Godot Engine (MIT license).\n\nGame code and procedural art: Turbo Riot project contributors.\n\nMusic: project-provided tracks in assets/music. Engine loop and feedback cues: synthesized prototype audio.\n\nThe educational reference circuit is retained for private testing. Original circuits and the Graffiti Speed identity are deferred to later milestones.")
+	menu.page("CREDITS", "")
+	menu.show_credits()
 	menu.button("Back", show_home, true)
 	menu.finish()
 

@@ -1,0 +1,1134 @@
+{
+  "checks": 282,
+  "failures": 0,
+  "results": [
+    {
+      "check": "Approved resource resources/audio/race_effects_audio.tres",
+      "pass": true
+    },
+    {
+      "check": "Original collision WAV unchanged",
+      "pass": true
+    },
+    {
+      "check": "Version metadata preserved project.godot",
+      "pass": true
+    },
+    {
+      "check": "Version metadata preserved export_presets.cfg",
+      "pass": true
+    },
+    {
+      "check": "Version metadata preserved scenes/hud.tscn",
+      "pass": true
+    },
+    {
+      "check": "User historical narrative preserved",
+      "pass": true
+    },
+    {
+      "check": "Original 400 criteria/history preserved",
+      "pass": true
+    },
+    {
+      "check": "401 cumulative criteria",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen AGENTS.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen CHANGELOG.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen README.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen ROADMAP.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen VERSIONING.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/acceptance.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/additional-karts.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/architecture.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/asset-contract.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/bikini-bottom-workflow-review.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/blender-circuit-workflow.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/blender-road-export.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/circuit-gallery.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/circuit-performance.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/city-square-architecture.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/city-square-feedback.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/city-square-structure.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/city-square-transitions.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/city-square.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/consolidated-audio.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/controls.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/figure-8-crossing-fix.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/figure8-environment.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/figure8-final-polish.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/figure8-road-reconstruction.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/figure8-stadium.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/history-sources.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/item-box-audio.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/kart-collection.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/music.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/playable-alpha.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/power-up-balancing.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/power-up-mayhem.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/presentation-investigation.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/race-day-menu.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/race-interface.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/racer-selection.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/racing-competitors.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/README.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/roadmap.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/roster-integration.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/sound-of-speed.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/testing-grounds.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/track-reference.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/v0.2.0-audit.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/v0.3.0-audit.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/v0.4.0-audit.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/v0.5.0-audit.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/validation.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/version-maintenance.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/versioning-policy.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/vertical-stability.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/wall-threat-audio.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/yoshi-environment.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/archive/versioning-through-v0.7.3.md",
+      "pass": true
+    },
+    {
+      "check": "ASCII hyphen docs/testing/ACCEPTANCE_CHECKLIST.md",
+      "pass": true
+    },
+    {
+      "check": "Historical report additional_karts_contact_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report additional_karts_metrics.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report additional_karts_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report ai_race_0_7_3_all_ai.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report ai_race_1_12_1_all_ai.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report ai_race_1_7_3_all_ai.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report ai_race_1_7_3_idle.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report ai_race_2_7_3_all_ai.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report balance_ai_race_0_7_1_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report balance_ai_race_1_7_1_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report balance_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report competitors_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report eight_kart_clearance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report eight_kart_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report figure8_road_before.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report figure8_road_milestone_a.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report items_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report kart_collection_clearance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report kart_collection_contact_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report kart_collection_metrics.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report kart_collection_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_city_contact_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_city_locality_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_city_roof_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_physical_race_1.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_physical_race_3.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_playback_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_state_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_asset_metrics.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_city_contact_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_city_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_contact_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_export.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_figure8_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_locality_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_local_race.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_music_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_perf_after.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_perf_after_batched.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_perf_after_matched.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_perf_after_unbatched.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_perf_before.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_perf_before_matched.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_reference_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_roof_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_integration_yoshi_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report roster_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v05_ai_race_0_7_1_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v05_ai_race_1_7_1_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v05_ai_race_2_7_1_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v05_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_circuit_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_after_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_before_entry.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_before_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_clearance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_editor.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_entry.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_native_lap.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_sources.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_architecture_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_corrected_ai_race_2_7_1_all_ai_baseline.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_diag_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_editor.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_house_preservation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_native_lap.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_gate_probe_ai_race_2_7_1_all_ai_baseline.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_initial_ai_race_2_7_1_all_ai_baseline.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_initial_native_lap.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_initial_stair_times.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_native_lap.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_player_launch.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_probe2_ai_race_2_7_1_all_ai_baseline.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_probe_ai_race_2_7_1_all_ai_baseline.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_roof_diagnosis.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_stair_times.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_structural_after_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_structural_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_structural_before_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_structural_diagnosis.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_structural_editor.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_structural_native_lap.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_structural_preservation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_structure_physics.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_after_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_ai_race_2_7_1_all_ai_baseline.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_before_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_changes.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_clearance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_driving.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_editor.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_native_lap.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_roof_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_structure_physics.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_transitions_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_crossing_fix_figure_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_crossing_fix_reference_ai_race_2_7_1_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_crossing_fix_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_crossing_fix_yoshi_ds_ai_race_2_7_1_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_figure8_environment_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_figure8_environment_baseline.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_figure8_environment_comparison.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_figure8_environment_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_figure8_milestone_a_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_figure8_milestone_a_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_figure_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_figure_final_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_final_polish_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_final_polish_native_lap.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_final_polish_pad_ai.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_final_polish_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_final_polish_preservation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_performance_reference_ai_race_2_7_1_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_performance_yoshi_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_stadium_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_stadium_native_lap.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_stadium_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_trace_comparison.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_yoshi_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_yoshi_environment_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_yoshi_environment_baseline.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_yoshi_environment_comparison.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_yoshi_environment_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_capture_lineup.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_city_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_contact_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_figure8_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_integration_regressions.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_locality_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_music_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_reference_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_roof_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_selection_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v071_yoshi_ai_race_2_7_3_all_ai_items.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v072_version_maintenance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_documentation_audit_20261130.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_history_reconstruction_20261130.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_history_voice_20261130.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_interface_locality_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_interface_performance.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_interface_roof_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_interface_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_music_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_punctuation_20261130.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v073_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_audio_locality_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_audio_roof_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_audio_inventory.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_audio_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_files.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_item_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_kart_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_locality_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_music_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_preservation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_roof_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_documentation_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_files.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_items_kart_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_items_locality_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_items_music_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_items_roof_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_item_box_audio_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_item_box_documentation_audit.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_item_box_files.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_item_box_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_kart_audio_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_kart_audio_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_music_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_onset_files.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_onset_item_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_onset_kart_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_onset_preservation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_wall_threat_consolidated_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_wall_threat_files.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_wall_threat_inventory.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_wall_threat_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_wall_threat_preservation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_wall_threat_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v075_menu_files.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v075_menu_headless.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v075_menu_music_regression.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v075_menu_native.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v075_menu_packaging.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v075_menu_preservation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_playback_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_playback_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_item_box_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_kart_audio_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_playback_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_kart_audio_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_item_box_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_kart_audio_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_playback_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_audio_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_playback.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report music_playback_validation.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v061_city_feedback_contact.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_consolidated_audio_tests.json",
+      "pass": true
+    },
+    {
+      "check": "Historical report v074_wall_threat_tests.json",
+      "pass": true
+    }
+  ]
+}

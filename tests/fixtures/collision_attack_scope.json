@@ -1,0 +1,12 @@
+{
+  "scope": "v0.7.5 collision recording attack only; one resource property; source WAV and trigger unchanged",
+  "previous_code_hashes": {
+    "resources/audio/race_effects_audio.tres": "ec6e0288c4a506f77075b2841e2315277297d1c7e544f57c91c73bab85196dbf"
+  },
+  "approved_code_hashes": {
+    "resources/audio/race_effects_audio.tres": "5ffe5f9e6c025c48dfbb49d56884ed4d839ac35288760ab7cc9e5f57107b70f5"
+  },
+  "collision_start_seconds_before": 0.0353,
+  "collision_start_seconds_after": 0.105,
+  "collision_wav_sha256": "b8f62dfaaed025c0fffd9d94ee67b362f18ca1422e295e1ebc313adb5f79f8ac"
+}

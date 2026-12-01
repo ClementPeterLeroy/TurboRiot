@@ -12,7 +12,14 @@ extends Resource
 @export var mushroom: AudioStream
 @export var flight_loop_begin := 6649
 @export var flight_loop_end := 82524
-@export var flight_gain_db := -18.0
+@export var collision_start_seconds := 0.0353
+@export var flight_gain_db := -10.0
+@export var flight_unit_size := 14.0
+@export var flight_max_distance := 45.0
+@export var threat_flight_gain_db := 1.0
+@export var threat_flight_unit_size := 40.0
+@export var threat_flight_max_distance := 70.0
+@export var threat_flight_pitch := 1.08
 @export var impact_gain_db := -9.0
 @export var spinout_gain_db := -14.0
 @export var respawn_gain_db := -11.0

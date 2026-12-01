@@ -24,8 +24,10 @@ func frames(s: SceneTree,n: int) -> void:
 func run(s: SceneTree) -> void:
 	var start: int=s.checks;var failed: int=s.failures
 	var scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/consolidated_audio_scope.json"))
-	for path in scope.unchanged_runtime:s.check(FileAccess.get_sha256("res://"+path)==scope.unchanged_runtime[path],"Consolidated audio preserves "+path)
-	for path in scope.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==scope.approved_code_hashes[path],"Explicit audio/observer scope "+path)
+	var menu_scope: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/race_day_menu_scope.json")).approved_code_hashes
+	menu_scope.merge(JSON.parse_string(FileAccess.get_file_as_string("res://tests/fixtures/startup_cinematic_scope.json")).approved_code_hashes,true)
+	for path in scope.unchanged_runtime:s.check(FileAccess.get_sha256("res://"+path)==menu_scope.get(path,scope.unchanged_runtime[path]),"Consolidated audio preserves "+path)
+	for path in scope.approved_code_hashes:s.check(FileAccess.get_sha256("res://"+path)==menu_scope.get(path,scope.approved_code_hashes[path]),"Explicit audio/observer scope "+path)
 	var app:=load("res://scenes/app.tscn").instantiate() as TurboApplication
 	app.settings.path="res://.godot/v074_full_audio/settings.cfg";app.auto_pause_on_focus_loss=false;s.root.add_child(app)
 	var setup:=RaceSetup.new();setup.opponents=6
@@ -37,7 +39,7 @@ func run(s: SceneTree) -> void:
 	var local:=race.kart;var ai: KartController=race.competitors[1].kart
 	s.check(audio.profile.issues().is_empty(),"Every required consolidated race recording is available")
 	s.check(audio.profile.banana_deploy.resource_path.ends_with("banana_drop.wav"),"Newly supplied banana deployment recording")
-	s.check(audio.get_child_count()==9 and audio.projectiles.voices.size()==3,"Fixed four local/four world/three flight voices")
+	s.check(audio.get_child_count()==10 and audio.projectiles.voices.size()==3,"Fixed five local/four world/three flight voices")
 	s.check(count(audio,&"respawn")==0,"Initial grid placement does not play recovery sound")
 	var profile:=audio.profile
 	s.check((audio.projectiles.voices[0].stream as AudioStreamWAV).data==profile.shell_flight.data and profile.shell_flight.loop_mode==AudioStreamWAV.LOOP_DISABLED,"Flight loop metadata preserves original PCM/imported resource")

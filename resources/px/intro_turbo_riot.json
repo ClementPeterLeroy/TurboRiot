@@ -1,0 +1,12 @@
+{
+  "source": "res://resources/px/intro_turbo_riot.mp4",
+  "runtime": "res://resources/px/intro_turbo_riot.ogv",
+  "duration_seconds": 7.93,
+  "width": 1280,
+  "height": 720,
+  "frame_rate": "24/1",
+  "frames": 190,
+  "has_audio": true,
+  "source_sha256": "622b89b8b792f789d4876b8e1ef5b242106d7696f6223a7f7a33937bd580e5ab",
+  "runtime_sha256": "44fd8689f7a55c778efc40d2ba42d56e53edb5a3677b1500c895c83ba02b544d"
+}

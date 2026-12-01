@@ -1,0 +1,47 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://scripts/ui/startup_cinematic.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/brand/turbo_riot_logo.png" id="2"]
+[node name="StartupCinematic" type="CanvasLayer"]
+layer = 100
+script = ExtResource("1")
+[node name="Surface" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+[node name="Content" type="Control" parent="Surface"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+[node name="Background" type="ColorRect" parent="Surface/Content"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0,0,0,1)
+[node name="VideoContainer" type="AspectRatioContainer" parent="Surface/Content"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+ratio = 1.7777778
+stretch_mode = 2
+[node name="Video" type="VideoStreamPlayer" parent="Surface/Content/VideoContainer"]
+layout_mode = 2
+expand = true
+bus = &"Music"
+[node name="LogoOverlay" type="TextureRect" parent="Surface/Content"]
+modulate = Color(1,1,1,0)
+mouse_filter = 2
+texture = ExtResource("2")
+expand_mode = 1
+stretch_mode = 5
+[node name="TransitionOverlay" type="ColorRect" parent="Surface"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0,0,0,0)

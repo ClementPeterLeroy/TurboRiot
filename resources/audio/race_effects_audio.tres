@@ -20,3 +20,4 @@ shell_hit = ExtResource("7")
 banana_deploy = ExtResource("10")
 banana_hit = ExtResource("8")
 mushroom = ExtResource("9")
+collision_start_seconds = 0.105

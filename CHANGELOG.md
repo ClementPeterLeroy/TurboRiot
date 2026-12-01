@@ -3,13 +3,48 @@
 <a id="development-history"></a>
 ## Development history and technical records
 
-The complete chronological account is in [VERSIONING.md](VERSIONING.md): every phase from v0.1 through v0.7.4, including circuit development, corrective investigations, asset production and the historical version-label distinctions. This changelog retains the detailed technical entries and dated validation evidence behind that account. Version-format/maintenance policy is separate in [docs/versioning-policy.md](docs/versioning-policy.md).
+The complete chronological account is in [VERSIONING.md](VERSIONING.md): every phase from v0.1 through v0.7.5, including circuit development, corrective investigations, asset production and the historical version-label distinctions. This changelog retains the detailed technical entries and dated validation evidence behind that account. Version-format/maintenance policy is separate in [docs/versioning-policy.md](docs/versioning-policy.md).
 
-Current development is **v0.7.4-dev - Sound of Speed**, Unreleased pending developer acceptance. Original delivery-time wording, runtime labels and test counts below are retained.
+Current development is **v0.7.5-dev - Race Day**, Unreleased pending developer acceptance. Original delivery-time wording, runtime labels and test counts below are retained.
+
+## Unreleased - v0.7.5-dev - Race Day
+
+Menu/credits and startup cinematic implementations added; remaining Race Day work and developer acceptance are pending. Runtime **0.7.5-dev**, Windows **0.7.5.0**, player-facing **v0.7.5 - Race Day**. No earlier development patch is marked released by this version advance.
+
+### Startup cinematic - 2026-12-01
+
+- Added independent native VideoStreamPlayer launch scene, played once per application session without skip controls or underlying menu/HUD. The actual `finished` signal begins a 0.3-second fade to black and 0.3-second existing-menu reveal; cinematic audio/resources stop before menu music starts.
+- Converted the supplied MP4 to Theora/Vorbis OGV: **1280x720, 24 FPS, all 190 decoded frames, 48 kHz stereo, measured 7.930 seconds**. Preserved source bytes. Windows export explicitly includes OGV/metadata and excludes MP4; no external runtime player/codec dependency. Build-time converter validates frame counts, dimensions, rate, audio channels/rate, duration and hashes before replacing the runtime asset.
+- Existing official transparent logo is a separate centered responsive TextureRect, initially invisible; actual playback position starts its smooth 0.5-second reveal two seconds before the measured end. Video uses aspect fitting/black letterboxing and supports window resizing/fullscreen.
+- Reused AppSettings and existing Music bus/manager, passing prepared settings into the original application rather than reloading them. All startup input is consumed; a held-input release gate prevents accidental menu actions. Missing/incompatible streams, stopped/stalled playback and overlong playback safely fall back to the existing menu with a warning.
+- Native playback **3,434/0**, actual finished signal and decoded cinematic PCM verified, transition **601 ms**; native menu **943/0**, native music **1,944/0**, circuit source audits **114/0 and 115/0**. Full suite **7,072/0**, including **297** startup/scope checks; isolated native exported-pack playback **9/0**. Details are recorded in [startup validation](docs/startup-cinematic.md). Cumulative criteria **402-413** append to unchanged 1-401. Version remains **0.7.5-dev / 0.7.5.0 / Race Day**, Unreleased.
+- Preserved existing menu/credits, controllers, circuits and source media. `race_countdown.wav` changed externally during this work and was left untouched/excluded from preservation claims. An existing unsupported `Race_Selection_Validation.wav` import remains unrelated to startup. Target-device smoothness, physical input and full Windows executable acceptance remain pending.
+
+### Collision attack follow-up - 2026-12-01
+
+- Following continued manual reports of late collision sound, moved the project audio profile's collision playback start from 35.3 ms to **105 ms**, directly into the stronger impact body. This skips another **69.7 ms** of recording; actual contact triggers, the independent voice, intensity/cooldown and source WAV are unchanged. No pre-contact prediction or new asset.
+- Full regression suite **6,775/0** and reused native wall/threat validation **12/0**. Its wall request-to-decoded-PCM sample was **70 ms** under this run's scheduling; this does not prove a physical-device latency improvement. The recording content is advanced; subjective confirmation of the original symptom remains pending. Version remains **0.7.5-dev / 0.7.5.0 / Race Day**.
+- Updated README/current audio note, first-person history, validation and manual check 401. One resource-property override is recorded in a later scope fixture, preserving previous fixtures/history. No Git/GitHub operations.
+
+### Supplied menu artwork and complete credits - 2026-12-01
+
+- Integrated resources/px/main_UI_Background.png on the home menu and credit_UI_background.png on credits. Original 1672x941 image bytes/appearance are preserved; reusable MenuArtwork covers the viewport with centered aspect-preserving crop, without stretching, tint or an additional background overlay.
+- Connected existing resources/credit.txt instead of the old embedded placeholder. Creation and Third-Party Software appear together in top-aligned 43/57 columns; every original word/entry and complete software disclaimer remain intact. Controlled paragraph spacing and responsive wrapping fit the full text without scrolling, pagination or wholesale font shrinking.
+- Preserved six home destinations, logo/showcase, focus/Back/Escape/controller routes and other menus. Added the dedicated credits view to the existing AlphaMenu lifecycle; no race/HUD presentation, music, SFX, gameplay, selection or environment changes. Home safe-area spacing and version-label contrast adapt to the supplied frame.
+- Updated authorized version/footer/export metadata and explicitly included the plain-text credits in Windows resource export. Data-pack and packed-application/content/layout smoke checks pass; no executable/device release is implied.
+- Full headless suite **6,775/0**, native menu/layout **943/0** across five resolutions/three UI scales plus fullscreen, unchanged native music **1,603/0**, headless import passes. Native screenshots include home at 1080p and complete credits at 1080p/720p. **451** existing runtime/resource paths are preserved, with six reviewed UI/application/metadata overrides and historical fixtures retained.
+- README/current guides/index, first-person history, roadmap/policy and validation updated. Checks **393-400** append to unchanged 1-392. Remaining patch work, artistic/readability/device/controller/executable acceptance remain pending. No source artwork/credit-text edits or Git/GitHub operations.
 
 ## Unreleased - v0.7.4-dev - Sound of Speed
 
 Pending developer acceptance. Runtime **0.7.4-dev**, Windows numeric metadata **0.7.4.0**, player-facing label **v0.7.4 - Sound of Speed**. Earlier headings, developer-reported releases and exact v0.7.0-v0.7.3 titles are preserved.
+
+### Wall timing and incoming red-shell correction - 2026-12-01
+
+- Reproduced the shared local item-impact priority gate suppressing wall audio during a 0.73-1.02 s tail. Added a protected collision voice so actual contacts start in their notifying physics frame without waiting for or cutting off item hits; collision gain is reduced 4 dB while an item hit is active. Existing cooldown/intensity remains. A configurable 35.3 ms playback offset brings the original collision attack forward without editing WAV data or predicting contact.
+- General flight rises from -18 to -10 dB with unit distance 14 m. A real red shell targeting the player wins the three-loop pool before non-threatening shells, using +1 dB, unit distance 40 m, 70 m range and 1.08 pitch. Retargeted/owned/green shells stay ordinary; retained transports do not restart. No gameplay/homing/target changes or new recordings.
+- Full suite **5,835/0**, including **459 correction/scope checks**; native wall/threat **12/0** and consolidated native **42/0**. Actual first wall contact and request have identical physics frames. Native request-to-PCM **54.8 ms**; controlled 30 m incoming-red RMS approximately **29x** ordinary flight. Hardware latency/listening remain unaccepted; no universal gain or latency guarantee is inferred.
+- Updated current documentation/history/README and checks **387-392**, preserving prior records and **439** existing runtime/resource paths. Only three audio implementation files change; version metadata remains **0.7.4-dev / 0.7.4.0 / Sound of Speed**. No Git/GitHub operations or release declaration.
 
 ### Consolidated audio integration - 2026-12-01
 

@@ -1,6 +1,6 @@
 # Architecture and editing
 
-Current integration applies to **v0.7.4-dev - Sound of Speed**, Unreleased and pending developer acceptance. Earlier implementation/validation records remain preserved.
+Current integration applies to **v0.7.5-dev - Race Day**, Unreleased and pending developer acceptance. Earlier implementation/validation records remain preserved.
 
 ## Scene composition
 
@@ -10,13 +10,15 @@ CircuitMap caches its display-sized route and projection until configuration or 
 
 v0.6.1 introduces TrackDefinition/TrackRegistry at the application loading boundary. RaceSetup carries a validated circuit ID; geometry scenes provide the route/gates/terrain while the same main scene and RaceManager own gameplay. CircuitMap uses that route for previews and live racer markers. See [Testing Grounds architecture and reference audit](testing-grounds.md) for loading order, tracing, elevation assumptions and circuit-specific item placement.
 
-`app.tscn` is the application entry: TurboApplication owns one AlphaMenu, AudioDirector, AppSettings, coherent RaceSetup copies and one disposable PAUSABLE gameplay subtree. UI processing and AudioDirector remain ALWAYS so pause freezes world simulation without blocking navigation. KartAudio is PAUSABLE, observes authoritative state after movement/race/items at physics priority 30 and also accepts event-only observation without advancing clocks twice. MusicManager is the existing persistent music autoload. See [Sound of Speed](sound-of-speed.md).
+`startup_cinematic.tscn` is the project entry: its independent CanvasLayer plays the native OGV once, loads/applies existing settings, blocks input through release and creates `app.tscn` beneath a short fade. Video audio is stopped and its stream released before the menu starts music. Missing/invalid/stalled playback safely hands off to the same application. `app.tscn` remains directly runnable for UI development; the startup supplies its prepared AppSettings rather than reloading them. See [startup cinematic](startup-cinematic.md).
+
+TurboApplication owns the application flow: TurboApplication owns one AlphaMenu, AudioDirector, AppSettings, coherent RaceSetup copies and one disposable PAUSABLE gameplay subtree. UI processing and AudioDirector remain ALWAYS so pause freezes world simulation without blocking navigation. KartAudio is PAUSABLE, observes authoritative state after movement/race/items at physics priority 30 and also accepts event-only observation without advancing clocks twice. MusicManager is the existing persistent music autoload. See [Sound of Speed](sound-of-speed.md).
 
 The reusable `main.tscn` composes Track, Environment, TrackFeatures, Kart, RaceManager, Items, ChaseCamera, HUD, sky and sun. `main.gd` routes start/restart/recover/exit actions. RaceManager derives the initial spawn and orchestrates race rules without implementing kart physics or camera math. Standalone F6 creates one AudioDirector and delegates item cues to it; managed scenes use the application-owned director. MusicManager remains the existing autoload. Physics runs at the default 60 Hz; camera, visual feedback and HUD update on rendered frames.
 
 `kart.tscn` contains a CharacterBody3D, compound collision hull, primitive visual chassis/nose/seat/helmet, four wheel pivots with spinning tyre children, PlayerInput, Recovery and Inventory. The upper box retains broad side contacts; two native spheres form a rounded lower contact surface. Combined bounds remain 1.25 × 0.75 × 2.1 m. This prevents the sharp underside catching Figure-8 incline seams; see [crossing correction](figure-8-crossing-fix.md). The front is local **-Z**; AI chassis/nose materials receive distinct colours without changing meshes or collision. Body layer 2 uses mask 3 to collide with static world layer 1 and other kart bodies. Finished/DNF bodies use world-only collision until restart. Layer 4 (bit mask 8) is reserved for non-solid surface regions/triggers. Wheel animation and body lean/pitch are cosmetic, not suspension or physical body rotation.
 
-RaceEffectsAudio extends the existing AudioDirector with four protected local effect voices, four prioritized spatial one-shots and a three-loop ProjectileAudio pool. It observes successful item/contact/recovery notifications and existing spin/contact state after physics; it never selects items or changes movement. KartAudio, ItemBoxAudio and MusicManager retain their implementation. See [consolidated audio](consolidated-audio.md) for ownership, signal contracts and lifecycle limits.
+RaceEffectsAudio extends the existing AudioDirector with five protected local effect voices (separate contact/item impact), four prioritized spatial one-shots and a three-loop ProjectileAudio pool. It observes successful item/contact/recovery notifications and existing spin/contact state after physics; it never selects items or changes movement. KartAudio, ItemBoxAudio and MusicManager retain their implementation. See [consolidated audio](consolidated-audio.md) for ownership, signal contracts and lifecycle limits.
 
 ## Driving
 

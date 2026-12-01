@@ -2,9 +2,11 @@
 
 Runtime **0.7.4-dev**, Windows **0.7.4.0**, title **Sound of Speed**. Unreleased pending developer acceptance. This is the current overview; [engine/drift](sound-of-speed.md) and [item-box audio](item-box-audio.md) retain their detailed implementation and dated measurements.
 
+Current [wall/threat correction](wall-threat-audio.md) separates immediate contact from item-hit tails and makes incoming red shells prominent. The validation table below retains the initial consolidated-delivery results; latest correction results are in that guide.
+
 ## Complete asset audit
 
-The audit covers every WAV/OGG/MP3/FLAC under the project outside engine caches/version-control internals. It found **27 recordings**: **19 active SFX**, three active music tracks, three reserved SFX and two unused alternate music tracks. Filenames, format, duration, task-start SHA-256 and event/validation mapping are in the [machine-readable inventory](../artifacts/v074_consolidated_audio_inventory.json). No source recording was generated, edited or replaced. `banana_drop.wav` was supplied during implementation and is included in preservation checks.
+The audit covers every WAV/OGG/MP3/FLAC under the project outside engine caches/version-control internals. It found **27 recordings**: **19 active SFX**, three active music tracks, three reserved SFX and two unused alternate music tracks. Filenames, format, duration, task-start SHA-256 and event/validation mapping are in the [machine-readable inventory](../artifacts/v074_wall_threat_inventory.json). No source recording was generated, edited or replaced. `banana_drop.wav` was supplied during implementation and is included in preservation checks.
 
 | Actual file | Format / duration | Event or reserved role |
 | --- | --- | --- |
@@ -68,17 +70,17 @@ Successful recovery stops local vocal/boost tails and plays its recording at -11
 
 ## Voice limits and priority
 
-RaceEffectsAudio adds **11 fixed players**:
+RaceEffectsAudio uses **12 fixed players**:
 
-- Four protected local voices: critical impact, boost, reaction and recovery.
+- Five protected local voices: item impact, contact, boost, reaction and recovery.
 - Four spatial one-shot voices for nearby launches, opponent impacts and collisions.
 - Three reusable spatial shell-flight loops owned by ProjectileAudio.
 
-AI effects cannot steal protected local voices. A dedicated item hit can replace a normal local collision; a collision cannot cut off that item's tail. Spatial slots prefer important/closer events and reject lower-priority arrivals when occupied. Nearby opponent effects are reduced 6 dB and culled beyond 45 m. Only the existing local/followed engine is mixed; no stack of seven full-volume engines is added. Bounds apply even in headless tests, where logical deadlines model native playback occupancy.
+AI effects cannot steal protected local voices. Contact and item impact have separate voices, so neither delays the other; contact is reduced 4 dB during an item-hit tail. Spatial slots prefer important/closer events and reject lower-priority arrivals when occupied. Nearby opponent one-shots are reduced 6 dB and culled beyond 45 m; incoming red flight has its separate priority mix. Only the existing local/followed engine is mixed; no stack of seven full-volume engines is added. Bounds apply even in headless tests, where logical deadlines model native playback occupancy.
 
-Flight uses the existing actor registry, not scene-tree searches. At most three active red/green shells within 45 m are selected by distance, with an 8 m preference for local launches. Retained assignments follow positions without replaying the loop; expired/destroyed/out-of-range actors release voices. This can intentionally mute the fourth-nearest shell.
+Flight uses the existing actor registry, not scene-tree searches. At most three active shell loops are selected. Incoming red shells whose existing target is the player take priority, with a 70 m range; other red/green shells use 45 m and distance/local-launch preference. Retained assignments follow positions without replaying the loop; expired/destroyed/out-of-range actors release voices. This can intentionally mute the fourth-nearest shell.
 
-The supplied flight recording is copied for playback metadata only, using 44.1 kHz frame bounds **6,649-82,524**, loop duration **1.720522 s** and measured stereo boundary sample step **0.0000916**. Original PCM/imported resources stay unchanged. Native tests cross the seam; perceptual loop quality still needs listening acceptance. Flight gain is -18 dB, unit distance 8 m, maximum distance 45 m.
+The supplied flight recording is copied for playback metadata only, using 44.1 kHz frame bounds **6,649-82,524**, loop duration **1.720522 s** and measured stereo boundary sample step **0.0000916**. Original PCM/imported resources stay unchanged. Native tests cross the seam; perceptual loop quality still needs listening acceptance. Current general flight gain is -10 dB, unit distance 14 m and range 45 m. Incoming targeted reds use +1 dB, unit distance 40 m, range 70 m and pitch 1.08; gain changes retain playback.
 
 ## Lifecycle
 

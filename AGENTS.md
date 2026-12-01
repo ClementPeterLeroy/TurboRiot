@@ -11,8 +11,9 @@ The developer-confirmed version titles are:
 - v0.7.2 - Character selection and AI identity implementation
 - v0.7.3 - Race Interface
 - v0.7.4 - Sound of Speed
+- v0.7.5 - Race Day
 
-The current development version is **0.7.4-dev**, Unreleased pending developer
+The current development version is **0.7.5-dev**, Unreleased pending developer
 acceptance. Preserve it unless the developer explicitly authorizes another
 patch. Never infer acceptance or release from tests. The exact titles above
 supersede shorthand labels in older briefs and historical maintenance notes.
@@ -65,7 +66,7 @@ Every completed task report must include:
 - Files created and modified.
 - Tests performed and remaining issues.
 - A proposed version-first release title, for example
-  `v0.7.4 - Sound of Speed`; never `feat:` or `fix:`.
+  `v0.7.5 - Race Day`; never `feat:` or `fix:`.
 
 ## Version control
 

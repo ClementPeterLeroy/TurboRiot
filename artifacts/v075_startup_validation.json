@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "version": "0.7.5-dev",
+  "windows_version": "0.7.5.0",
+  "title": "Race Day",
+  "checks": {
+    "full_suite": {
+      "checks": 7072,
+      "failures": 0
+    },
+    "startup_headless": {
+      "checks": 297,
+      "failures": 0
+    },
+    "startup_native": {
+      "checks": 3434,
+      "failures": 0,
+      "finished_signal": true,
+      "duration": 7.93,
+      "transition_ms": 601.265,
+      "cinematic_pcm_frames": 376320,
+      "cinematic_pcm_peak": 0.842876672744751
+    },
+    "menu_native": {
+      "checks": 943,
+      "failures": 0
+    },
+    "music_native": {
+      "checks": 1944,
+      "failures": 0
+    },
+    "roof": {
+      "checks": 114,
+      "failures": 0
+    },
+    "locality": {
+      "checks": 115,
+      "failures": 0
+    },
+    "isolated_pack_playback": {
+      "checks": 9,
+      "failures": 0
+    }
+  },
+  "preserved_runtime_paths": 274,
+  "preservation_failures": [],
+  "external_changes_observed": {
+    "resources/sfx/race_countdown.wav": {
+      "task_start_sha256": "f59070762b414cb8d162cb838436df860a8cfd17a8a32707e8927d0aa937f91b",
+      "observed_sha256": "5875a93da8b2c0276db857a456e49b2a33a381331e2bc64c0355b7678642d631",
+      "note": "Changed externally during task; left untouched and excluded from cinematic preservation claims."
+    }
+  },
+  "import_and_export_completed": true,
+  "import_export_diagnostics": [
+    "Existing reserved Race_Selection_Validation.wav is unsupported WAV; import fails and its imported sample is unavailable to pack. Startup does not reference it.",
+    "Existing Windows root certificate store warning."
+  ],
+  "exported_pack_native_playback_passed": true,
+  "exported_executable_device_acceptance": false,
+  "git_operations": false,
+  "documentation_audit": {
+    "documents": 12,
+    "broken_local_links": 0,
+    "em_dashes": 0,
+    "historical_versioning_prefix_preserved": true,
+    "previous_401_check_prefix_preserved": true,
+    "current_manual_check_count": 413,
+    "historical_json_reports_preserved": 208
+  }
+}

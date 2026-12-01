@@ -1,0 +1,53 @@
+{
+	"audio_driver_requested": "Dummy",
+	"checks": 1603,
+	"failures": 0,
+	"metrics": [
+		{
+			"capture": "menu",
+			"frames": 16384,
+			"peak": 0.118689827620983
+		},
+		{
+			"capture": "general",
+			"frames": 53248,
+			"peak": 0.217412114143372
+		},
+		{
+			"held": 0.386031746031746,
+			"pause": "general",
+			"resumed": 0.386031746864319,
+			"same_decoder": true,
+			"saved": 0.374421768707483
+		},
+		{
+			"capture": "general loop",
+			"frames": 36864,
+			"peak": 0.220645993947983
+		},
+		{
+			"capture": "final",
+			"frames": 12288,
+			"peak": 0.181678473949432
+		},
+		{
+			"held": 0.293151927437642,
+			"pause": "final",
+			"resumed": 0.293151915073395,
+			"same_decoder": true,
+			"saved": 0.281541950113379
+		},
+		{
+			"capture": "final loop",
+			"frames": 36864,
+			"peak": 0.308552443981171
+		},
+		{
+			"capture": "menu loop",
+			"frames": 49152,
+			"peak": 0.233481422066689
+		}
+	],
+	"passed": true,
+	"real_time_mixer": true
+}

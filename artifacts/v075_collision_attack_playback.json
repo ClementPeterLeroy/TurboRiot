@@ -1,0 +1,13 @@
+{
+	"checks": 12,
+	"combined_peak": 0.0620697252452374,
+	"driver_output_latency_seconds": 0.0,
+	"failures": 0,
+	"manual_listening_accepted": false,
+	"normal_flight_rms_30m": 0.000228252377468311,
+	"real_time_mixer": true,
+	"threat_flight_rms_30m": 0.00662161371604914,
+	"threat_normal_ratio": 29.0100536497957,
+	"wall_peak": 0.120565988123417,
+	"wall_request_to_pcm_ms": 70.047
+}

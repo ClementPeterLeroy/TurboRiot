@@ -12,6 +12,7 @@ var _scroll := ScrollContainer.new()
 var racer_selection: RacerSelection
 var gallery: CircuitGallery
 var home_view: HomePresentation
+var credits_view: CreditsPresentation
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -71,6 +72,8 @@ func _resize() -> void:
 	_column.custom_minimum_size.x = minf(640, maxf(260, size.x - 48))
 
 func page(title: String, detail: String, overlay := false) -> void:
+	if is_instance_valid(credits_view):
+		remove_child(credits_view);credits_view.queue_free();credits_view=null
 	if is_instance_valid(home_view):
 		remove_child(home_view)
 		home_view.queue_free()
@@ -122,6 +125,7 @@ func button(title: String, callback: Callable, back := false) -> Button:
 		var index := focusables.size()
 		control.focus_entered.connect(func() -> void: home_view.showcase.show_kart(index))
 		control.mouse_entered.connect(func() -> void: control.grab_focus())
+	elif is_instance_valid(credits_view): credits_view.footer.add_child(control)
 	else: body.add_child(control)
 	focusable(control)
 	control.pressed.connect(func() -> void:
@@ -163,6 +167,7 @@ func slider(title: String, value: float, minimum := 0.0, maximum := 1.0) -> HSli
 
 func finish() -> void:
 	if is_instance_valid(home_view): home_view._layout()
+	if is_instance_valid(credits_view): credits_view._layout()
 	for index in focusables.size():
 		var control := focusables[index]
 		control.focus_neighbor_top = focusables[posmod(index - 1, focusables.size())].get_path()
@@ -183,3 +188,8 @@ func show_racers(view: RacerSelection) -> void:
 	_column.visible=false;racer_selection=view;add_child(view)
 	view.cue_requested.connect(func(event: StringName) -> void:cue_requested.emit(event))
 	focusables.assign(view.focusables)
+
+func show_credits() -> void:
+	_column.visible = false
+	credits_view = CreditsPresentation.new()
+	add_child(credits_view)

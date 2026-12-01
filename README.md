@@ -1,8 +1,10 @@
-# Turbo Riot - v0.7.4-dev - Sound of Speed
+# Turbo Riot - v0.7.5-dev - Race Day
 
-A Godot 4 Windows arcade kart racer. **Current development is v0.7.4 - Sound of Speed (`0.7.4-dev`), Unreleased pending developer acceptance.** The latest developer-reported released baseline remains v0.3.2; implementation and automated tests do not establish release acceptance.
+A Godot 4 Windows arcade kart racer. **Current development is v0.7.5 - Race Day (`0.7.5-dev`), Unreleased pending developer acceptance.** The latest developer-reported released baseline remains v0.3.2; implementation and automated tests do not establish release acceptance.
 
 Quick Race supports one human and up to six AI; Time Trial uses one human without competitive items. Choose Racer saves one of **eight fixed identities**, each with its signature kart. All eight kart models exist; character artwork still reuses the Rivet prototype. The corner HUD, predetermined item roulette, independent F2/F3 telemetry and official-logo/six-kart home showcase are described in [Race Interface](docs/race-interface.md).
+
+The initial [Race Day menu/credits slice](docs/race-day-menu.md) integrates the supplied home and credits artwork, with the complete existing Creation and Third-Party Software credits together on one page. The [startup cinematic](docs/startup-cinematic.md) now plays once at application launch, with the official logo and a short fade into the existing menu. Remaining v0.7.5 work and developer acceptance are pending.
 
 The playable gallery currently contains **Desert Run, Circuit 8, Serpent Coast and City Square**. City Square remains beta; environmental and device acceptance are recorded separately from playability. Legend Park and the Anemone Rift working-title underwater prototype remain authoring/integration work, not additional selectable races. See [circuit readiness and authoring evidence](docs/README.md#circuits-and-authoring).
 
@@ -15,7 +17,7 @@ Start with the [documentation index](docs/README.md), [first-person development 
 For future Blender-authored circuits, see the [proposed import workflow and architecture](docs/blender-circuit-workflow.md). It records the required whole-scene loading refactor, reusable circuit package and validation tools; imported-track runtime support is not implemented yet.
 
 1. In Godot's Project Manager choose **Import** and select `project.godot` in this folder.
-2. Run **F5** to launch `scenes/app.tscn` and the main menu.
+2. Run **F5** to launch `scenes/ui/startup_cinematic.tscn`: the unskippable 7.93-second cinematic leads into the existing main menu. Returning to the menu does not replay it. F6 on `scenes/app.tscn` still opens the menu directly for UI work.
 3. Use **Choose Racer** to select an identity and **Confirm** to save it; then choose **Quick Race** (0-6 AI, difficulty, laps, controls) or **Time Trial** (one human, no competitive items).
 4. Select Choose Circuit, select a card and Start Race, then start from READY with Enter / Space / Pad A. Drive after 3, 2, 1, GO.
 5. Use **Esc / Pad Start** for Pause, Settings, Restart or Main Menu. Results provide a fresh Restart and Main Menu.
@@ -38,13 +40,14 @@ The inherited [balancing correction](docs/power-up-balancing.md) adds mushroom-o
 
 ## Included
 
-- Main menu, Quick Race/Time Trial configuration, pause/settings/results and fresh-scene restart, with keyboard/mouse/controller navigation and safe focus-loss pausing.
+- Native once-per-session startup cinematic, responsive centered official logo, black letterboxing, settings-controlled audio and safe menu fallback.
+- Main menu, Quick Race/Time Trial configuration, pause/settings/results and fresh-scene restart, with keyboard/mouse/controller navigation and safe focus-loss pausing. Supplied aspect-covered menu/credits backgrounds and two unscrolled credits columns preserve branding and source attribution wording.
 - Eight data-driven racer identities and signature karts, persistent player selection, unique AI fields, roster-aware names/colours/results and reusable event-lineup snapshots.
 - Shared CharacterBody3D handling: brake/reverse, speed-sensitive steering, terrain response, drifting/mini-turbos, boosts/pads, ramp/airborne behaviour and checkpoint-safe recovery.
 - Six configurable AI opponents using the same kart physics, cached navigation/braking/passing, ordered checkpoints, live positions, finish order and DNF handling.
 - Four existing competitive items: Mushroom, Red Shell, Green Shell and Banana; one-slot inventories, loot boxes, physical hit reactions, boost feedback and local icon roulette. Item 5E remains reserved.
 - Player HUD with item slot, ordinal position, official millisecond timing/laps and a cached live minimap; F2 enables testing telemetry and F3 independently retains debug tools.
-- Recorded [Sound of Speed audio](docs/consolidated-audio.md): continuous speed-responsive engine, drifting/charge/release, local item-box/roulette/reveal, adaptive kart/wall collisions, human spin/recovery, spatial shell launch/flight/hits, banana deployment/hits and mushroom consumption. Fixed voice limits prioritize local feedback over nearby AI. Current implementation uses 19 SFX and the existing three music tracks; reserved recordings remain unused. Listening/exported-device acceptance is pending.
+- Recorded [Sound of Speed audio](docs/consolidated-audio.md): continuous speed-responsive engine, drifting/charge/release, local item-box/roulette/reveal, adaptive kart/wall collisions, human spin/recovery, spatial shell launch/flight/hits, banana deployment/hits and mushroom consumption. Wall contacts have an independent voice with playback starting directly at the stronger impact attack; incoming red shells targeting the player get prominent, prioritized spatial flight audio. Fixed voice limits prioritize local feedback over nearby AI. Current implementation uses 19 SFX and the existing three music tracks; reserved recordings remain unused. Listening/exported-device acceptance is pending.
 - Persistent display/UI/audio settings and [centralized music](docs/music.md) with continuous menus, race/final-lap themes and decoder-preserving pause/resume. Human listening/exported-device acceptance remains separate.
 - Four selectable circuits, editable environments and Blender driving sandboxes. The initial v0.6.1 delivery added two beta layouts without environments; subsequent environment/performance/crossing corrections are preserved in the [history](CHANGELOG.md#development-history).
 - Reusable Blender/GLB character/kart [asset contracts](docs/asset-contract.md), the original [six-kart production record](docs/kart-collection.md) and later [Alleycat/Sovereign assets](docs/additional-karts.md). These do not imply final character-art approval.
@@ -63,6 +66,8 @@ scripts/input/               Device input and normalized driving commands
 scripts/kart/                Dynamics, controller, surfaces, drift/boost and visuals
 scripts/race/                Per-competitor state, field manager and directed gates
 scripts/roster/              Shared asset contract, identity registry and event lineups
+resources/px/                Supplied home and credits background artwork
+resources/credit.txt         Authoritative credits; explicitly included in export
 resources/audio/             Reusable kart and race-effects recording/tuning profiles
 resources/sfx/               Existing driving, item, collision/recovery WAVs and reserve
 resources/racers/            Eight fixed identity resources and central catalog
@@ -71,7 +76,7 @@ scripts/items/               Inventory, catalog, models, actors, rows and feedba
 scripts/camera/              Chase camera
 scripts/track/               Track builder, BoostPad, Ramp and feature placement
 scripts/world/               Primitive helpers and seeded environment
-scripts/ui/                  Player/testing/debug HUD, item slot, menus and shared kart showcase
+scripts/ui/                  Player/testing/debug HUD, menus/credits/artwork and kart showcase
 scripts/main.gd              Managed race wrapper / standalone legacy actions
 tests/                       Headless tests and optional screenshot helper
 docs/README.md               Documentation index and readiness/evidence boundaries
@@ -106,6 +111,12 @@ The inherited [presentation correction and investigation](docs/presentation-inve
 
 ## Tests
 
+The [startup guide](docs/startup-cinematic.md) documents native playback, failure guards, export validation and the build-time conversion command. The source MP4 stays in `resources/px/`; Windows exports include only its OGV runtime copy and duration metadata. FFmpeg is an asset-preparation tool, not a game dependency. Use `tests/validate_startup_playback.gd` natively without `--fixed-fps` to validate actual decoder timing.
+
+The [v0.7.5 menu/credits guide](docs/race-day-menu.md) documents artwork, complete credits, layouts and captures. Run `godot --headless --path . --script tests/validate_menu_artwork.gd` for focused checks; run it natively to validate fullscreen and refresh the requested screenshots.
+
+The [wall timing/red-shell correction](docs/wall-threat-audio.md) documents first-contact timing and incoming-threat audibility measurements, tuning and pending hardware listening checks.
+
 For collision/recovery/item/projectile coverage, run `godot --headless --path . --fixed-fps 60 --script tests/validate_race_effects_audio.gd` and `godot --path . --audio-driver Dummy --script tests/validate_consolidated_playback.gd`. The full runner includes these gameplay/scope checks. Use normal speakers/headphones for listening; Dummy probes validate decoding and lifecycle.
 
 The [consolidated v0.7.4 audio guide](docs/consolidated-audio.md) documents the existing WAV dependencies, loop points, pitch/gain tuning and native mixer checks. Effects volume controls all kart recordings; Music volume remains independent. Run `godot --headless --path . --fixed-fps 60 --script tests/validate_kart_audio.gd` for the focused suite and `godot --path . --audio-driver Dummy --script tests/validate_kart_audio_playback.gd` for real-time playback validation. Do not use fixed FPS for the native mixer probe. Pickup-break and drift-entry cues use a modest +3 dB adjustment and a short playback lead-in skip; details are in the audio guides. Final listening balance and loop quality require developer acceptance. The [item-box audio guide](docs/item-box-audio.md) covers collection identity, visual synchronization, assets and native captures; run `tests/validate_item_box_audio.gd` headlessly or `tests/validate_item_box_playback.gd` natively for focused checks.
@@ -130,7 +141,7 @@ The runner also includes `tests/runoff_tests.gd`, with real kart exits/rejoins o
 
 `tests/corrective_tests.gd` adds reference landmarks, grouped colour continuity, bounded gate coverage, continuous off-road laps, reverse/wrong-heading pad entries and real trunk/foliage collision checks. `godot --path . --script tests/capture_corrective_preview.gd` saves the overhead review to `artifacts/corrective_layout.png`.
 
-See [validation](docs/validation.md) for actual results and limits, the [cumulative manual checklist](docs/testing/ACCEPTANCE_CHECKLIST.md) for checks 1-386, and the [handling audit](docs/v0.3.0-audit.md) for baseline/reference inspection. The [earlier runoff procedures](docs/acceptance.md) are retained. See [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md) and [VERSIONING.md](VERSIONING.md) for scope, actual changes and historical development; [version policy](docs/versioning-policy.md) records current metadata and maintenance conventions. Each behavioural patch must rerun the accepted baseline and append its own manual criteria; v0.7.4 remains Unreleased, and earlier acceptance history is retained without inference. Documentation-only audits validate links, metadata and preservation instead of claiming old gameplay runs as new tests.
+See [validation](docs/validation.md) for actual results and limits, the [cumulative manual checklist](docs/testing/ACCEPTANCE_CHECKLIST.md) for checks 1-413, and the [handling audit](docs/v0.3.0-audit.md) for baseline/reference inspection. The [earlier runoff procedures](docs/acceptance.md) are retained. See [ROADMAP.md](ROADMAP.md), [CHANGELOG.md](CHANGELOG.md) and [VERSIONING.md](VERSIONING.md) for scope, actual changes and historical development; [version policy](docs/versioning-policy.md) records current metadata and maintenance conventions. Each behavioural patch must rerun the accepted baseline and append its own manual criteria; v0.7.5 remains Unreleased, and earlier acceptance history is retained without inference. Documentation-only audits validate links, metadata and preservation instead of claiming old gameplay runs as new tests.
 
 For real physical AI-only validation, run `godot --headless --fixed-fps 60 --path . --script tests/run_ai_race.gd`. Append `-- --difficulty=casual`, `-- --difficulty=challenging` or `-- --idle-human`; reports go to `artifacts/ai_race_*.json`. For an interactive AI-only game use `godot --path . -- --ai-only --auto-start`. The renderer preview is `tests/capture_competitor_preview.gd`; benchmark one/seven karts with `tests/benchmark_competitors.gd` **without** `--fixed-fps`. See [full instructions and limits](docs/racing-competitors.md).
 

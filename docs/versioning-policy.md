@@ -2,14 +2,14 @@
 
 ## Current development identity
 
-**v0.7.4 - Sound of Speed**, runtime **0.7.4-dev**, Unreleased pending developer acceptance. The audio implementation advances development metadata with explicit developer authorization; automated checks do not establish a release.
+**v0.7.5 - Race Day**, runtime **0.7.5-dev**, Unreleased pending remaining patch work and developer acceptance. The menu/credits and startup cinematic implementations are scoped separately from completion of the broader Race Day milestone.
 
 | Source | Field or responsibility | Current value |
 | --- | --- | --- |
-| `project.godot` | `application/config/version` | `0.7.4-dev` |
-| `project.godot` | `application/config/version_title` | `Sound of Speed` |
-| `export_presets.cfg` | Windows file/product versions | `0.7.4.0` |
-| `scripts/app/project_version.gd` | Derives public version/title from project settings | `v0.7.4 - Sound of Speed` |
+| `project.godot` | `application/config/version` | `0.7.5-dev` |
+| `project.godot` | `application/config/version_title` | `Race Day` |
+| `export_presets.cfg` | Windows file/product versions | `0.7.5.0` |
+| `scripts/app/project_version.gd` | Derives public version/title from project settings | `v0.7.5 - Race Day` |
 | `scenes/hud.tscn` and `scripts/ui/hud.gd` | Development footer; runtime text derives from project settings | Matching version, with Development build notice when shown |
 
 The normal menu omits only the `-dev` suffix for presentation. That does not mean the build is released. No independent menu version counter or duplicate version resource is used.
@@ -23,10 +23,11 @@ The normal menu omits only the `-dev` suffix for presentation. That does not mea
 | v0.7.2 | Character selection and AI identity implementation |
 | v0.7.3 | Race Interface |
 | v0.7.4 | Sound of Speed |
+| v0.7.5 | Race Day |
 
 Keep these exact titles in version documentation and in-game display. Short names in the supplied development-history draft are aliases, not instructions to rename accepted titles. The established v0.6.1 title remains **Circuit Selection & First Testing Grounds**; the draft's Testing Grounds & Circuit Framework describes its scope.
 
-Use version-first release/proposed commit titles, such as **v0.7.4 - Sound of Speed**. Do not use `feat:` or `fix:` prefixes. Documentation-only maintenance stays within the current patch unless the developer explicitly requests a different version.
+Use version-first release/proposed commit titles, such as **v0.7.5 - Race Day**. Do not use `feat:` or `fix:` prefixes. Documentation-only maintenance stays within the current patch unless the developer explicitly requests a different version.
 
 Use only the plain ASCII hyphen-minus (U+002D), never U+2014, in project documents, version-title separators and proposed/draft commit messages. This is the developer's punctuation convention for all future work.
 
@@ -54,7 +55,7 @@ At the end of every task:
 1. Inspect the actual runtime/version sources above. Preserve the version unless explicitly authorized to change it.
 2. Review README sections in place for actual features, installation, execution, configuration and architecture. Remove stale current-state claims; do not append a chronological work diary.
 3. Update VERSIONING.md with the actual chronological milestone/patch account, retaining earlier history. Record technical changes and known limits under the current Unreleased changelog heading. Keep future work in the roadmap and preserve previous history.
-4. Retain all cumulative acceptance checks (currently **1-386**) and their manual status; append stable criteria when behaviour changes. Choose checks appropriate to the task. Documentation-only audits must not present old gameplay tests as newly executed.
+4. Retain all cumulative acceptance checks (currently **1-413**) and their manual status; append stable criteria when behaviour changes. Choose checks appropriate to the task. Documentation-only audits must not present old gameplay tests as newly executed.
 5. Update the documentation index when adding or reclassifying guides. Label authoring prototypes and developer reports independently of gallery/race readiness.
 6. Report current version; metadata checked/modified; README/changelog changes; created/modified files; tests; remaining issues; and a version-first proposed release title.
 

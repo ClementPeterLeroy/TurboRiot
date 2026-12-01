@@ -1,5 +1,6 @@
 class_name HomePresentation
 extends Control
+var background := MenuArtwork.new()
 var buttons := VBoxContainer.new()
 var showcase: MenuShowcase
 var version := Label.new()
@@ -10,6 +11,8 @@ var _row := HBoxContainer.new()
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	background.texture = MenuArtwork.HOME
+	add_child(background)
 	add_child(_margin)
 	_margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	_margin.add_child(_row)
@@ -30,7 +33,9 @@ func _ready() -> void:
 	_row.add_child(showcase)
 	version.text = ProjectVersion.display()
 	version.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
-	version.modulate = Color("8da8bd")
+	version.modulate = Color("eef4ff")
+	version.add_theme_color_override("font_outline_color",Color("07142b"))
+	version.add_theme_constant_override("outline_size",3)
 	version.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	add_child(version)
 	version.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
@@ -43,7 +48,8 @@ func _layout() -> void:
 	var compact := size.y < 600
 	var margin := 20 if compact else 36
 	for side in ["left", "right", "top", "bottom"]: _margin.add_theme_constant_override("margin_" + side, margin)
-	_margin.add_theme_constant_override("margin_bottom", 48)
+	_margin.add_theme_constant_override("margin_top",roundi(size.y*0.13))
+	_margin.add_theme_constant_override("margin_bottom",maxi(48,roundi(size.y*0.13)))
 	_left.custom_minimum_size.x = clampf(size.x * 0.34, 240, 470)
 	logo.custom_minimum_size.y = minf(80 if compact else 150, size.y * 0.23)
 	_left.add_theme_constant_override("separation", 8 if compact else 20)

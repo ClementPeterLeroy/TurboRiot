@@ -1,0 +1,29 @@
+{
+  "version": "0.7.5-dev",
+  "modified": [
+    "resources/audio/race_effects_audio.tres",
+    "tests/wall_threat_audio_tests.gd",
+    "tests/menu_artwork_tests.gd",
+    "README.md",
+    "CHANGELOG.md",
+    "VERSIONING.md",
+    "ROADMAP.md",
+    "docs/README.md",
+    "docs/versioning-policy.md",
+    "docs/validation.md",
+    "docs/wall-threat-audio.md",
+    "docs/testing/ACCEPTANCE_CHECKLIST.md"
+  ],
+  "created": [
+    "tests/fixtures/collision_attack_scope.json",
+    "artifacts/v075_collision_attack_playback.json",
+    "artifacts/v075_collision_attack_files.json",
+    "artifacts/v075_collision_attack_preservation.json",
+    "artifacts/v075_collision_attack_regression/v061_city_feedback_contact.json",
+    "artifacts/v075_collision_attack_regression/v074_consolidated_audio_tests.json",
+    "artifacts/v075_collision_attack_regression/v074_wall_threat_playback.json",
+    "artifacts/v075_collision_attack_regression/v074_wall_threat_tests.json"
+  ],
+  "source_wav_changed": false,
+  "version_control_operations": false
+}

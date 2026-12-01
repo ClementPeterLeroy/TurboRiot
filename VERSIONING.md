@@ -2,7 +2,7 @@
 
 I started Turbo Riot as a Godot 4 driving prototype and progressively added race rules, computer-controlled opponents, power-ups, authored circuits, original karts and a player-facing interface. This history records the implementations, technical challenges and bug fixes that shaped the game.
 
-**Current development: v0.7.4 - Sound of Speed (`0.7.4-dev`), Unreleased pending my validation and acceptance.**
+**Current development: v0.7.5 - Race Day (`0.7.5-dev`), with its initial menu/credits work implemented and remaining patch work/acceptance pending.**
 
 ## Version index
 
@@ -14,7 +14,7 @@ I started Turbo Riot as a Godot 4 driving prototype and progressively added race
 | Racing Competitors | v0.4.0 |
 | Power-Up Mayhem | v0.5.0, v0.5.1 |
 | Playable Alpha and Testing Grounds | v0.6.0, the extended v0.6.1 circuit-development period, and the v0.6.2 Classic validation milestone |
-| Game Identity | v0.7.0, v0.7.1, v0.7.2, v0.7.3, v0.7.4 |
+| Game Identity | v0.7.0, v0.7.1, v0.7.2, v0.7.3, v0.7.4, v0.7.5 |
 
 ## v0.1 - First Drive
 
@@ -369,3 +369,34 @@ I added spatial red/green shell launches, a subtle continuous flying loop and de
 I kept the sound mix bounded: four protected local voices, four spatial event voices and three flight voices, with quieter nearby opponent sounds and no seven-engine stack. I added only observer notifications to the existing item, contact and recovery paths; their rules, calculations and timing stayed intact. I kept the extra Super Mushroom recording reserved for a future item and preserved the existing speed-pad cue.
 
 My full suite passed **5,376 checks**, including **470 consolidated audio and preservation checks**. A native mixer probe passed **42 checks** while the existing item-box, engine/drift and music probes also passed. I audited all **27 recordings**, with 19 current SFX and three music tracks in use; the remaining files stayed reserved or unused. Subjective mix/vocal quality, exported-device listening and target-PC full-grid testing remain pending before acceptance of v0.7.4.
+
+#### Wall impact timing and incoming red shells
+
+During manual testing I found wall impacts audibly late and shell flight too faint, especially when a red shell was hunting the player. I reproduced an audio-priority path that could suppress a wall contact behind an existing shell or banana impact tail. I gave collisions a separate protected voice so both could begin at the right moment, while keeping cooldowns and quieter contact gain during item impacts. I skipped a short quiet lead-in in collision playback without changing the original recording or predicting contact.
+
+I raised general shell flight and gave a red shell targeting the player priority over closer non-threatening shells. Its warning used stronger gain, gentler spatial attenuation, a longer audible range and a slight pitch distinction. I kept the three-flight-voice limit and each retained decoder; gameplay targeting, homing and item behaviour stayed unchanged.
+
+My full suite passed **5,835 checks**. A real wall contact and its sound request shared the same physics frame; a native probe measured about **55 ms** to decoded collision audio and a much stronger pursuing-red signal at the controlled listening position. These checks did not certify physical-device latency or subjective warning balance, which remained pending within v0.7.4.
+
+### v0.7.5 - Race Day
+
+I began Race Day with a focused visual update to the home menu and credits. I integrated the two supplied backgrounds, keeping each artwork's appearance and proportions through centered cover cropping. The existing six menu actions, official logo, kart showcase and navigation stayed intact.
+
+I connected the existing credit.txt content to the game, replacing the older placeholder page. Creation and Third-Party Software appeared simultaneously in two balanced, top-aligned columns. I preserved all supplied wording, including the complete software disclaimer, copyright and Blender acknowledgement. The longer software section received more width; controlled paragraph spacing kept the page readable without shrinking every entry or adding scrolling.
+
+I verified all five supported window sizes and the three existing UI scales, including 4:3 and native fullscreen. I checked the actual rendered paragraph bounds and captured the menu at 1080p and credits at 1080p/720p. I also explicitly included the plain-text credits in export and verified the credits and artwork inside a packaged data file.
+
+My full suite passed **6,775 checks**, with **943 native menu/layout checks**. This completed the scoped menu/credits implementation, not the entire Race Day patch. Broader patch work, artistic review and exported-device acceptance remained pending; I kept the development version at **0.7.5-dev**.
+
+During further Race Day testing I still found the collision thump late. I moved the recording's playback start from 35.3 ms to **105 ms**, bringing its stronger impact body forward by another **69.7 ms**. I preserved the original recording, actual-contact trigger and collision handling. Automated playback checks passed; the perceived timing on the target audio device remained pending confirmation.
+
+
+#### Startup cinematic
+
+I added the prepared stadium cinematic as the first screen at launch. I converted the source movie to Godot's native Theora/Vorbis format, keeping its 1280x720 resolution, 24 frames per second, all 190 frames and stereo audio. I measured the finished asset at 7.93 seconds rather than assuming eight seconds. An older encoder produced corrupted later frames despite reaching the end normally; I replaced that conversion and verified the decoded frame count and actual in-game images before integration.
+
+I kept the official logo independent of the movie. It stays invisible initially, then fades into the exact screen center during the final two seconds, with proportional sizing across windowed and fullscreen displays. Black letterboxing preserves the movie's composition. I kept the presentation free of extra labels, buttons and skip controls.
+
+I used the player's finished signal for a short fade to black and menu reveal. I stopped and released the cinematic audio before starting the existing menu music. The same saved display and volume settings carry into the application; held input cannot accidentally launch a menu action during the transition. A session guard prevents replay on menu returns, and missing, incompatible or stalled video safely falls back to the menu.
+
+I verified native playback, decoded audio, logo timing, windowed/fullscreen layout and the roughly 0.6-second handoff, alongside the existing menu, music and circuit regressions. The startup remains within 0.7.5-dev - Race Day. Target-device presentation review and full exported executable acceptance remain pending; this does not complete or release the broader patch.

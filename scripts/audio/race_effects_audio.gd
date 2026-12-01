@@ -5,6 +5,7 @@ extends Node
 var output_enabled := DisplayServer.get_name() != "headless"
 var projectiles := ProjectileAudio.new()
 var impact := AudioStreamPlayer.new()
+var contact := AudioStreamPlayer.new()
 var reaction := AudioStreamPlayer.new()
 var recovery := AudioStreamPlayer.new()
 var boost := AudioStreamPlayer.new()
@@ -22,12 +23,13 @@ var _connections: Array[Dictionary] = []
 var _cooldowns := {}
 var _spinning := false
 var _impact_until := 0.0
+var _contact_until := 0.0
 var _impact_rank := 9
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_PAUSABLE
 	process_physics_priority = 31
-	for voice in [impact,reaction,recovery,boost]:
+	for voice in [impact,contact,reaction,recovery,boost]:
 		voice.bus = "Effects"
 		add_child(voice)
 	for index in 4:
@@ -67,18 +69,19 @@ func unbind() -> void:
 	reset_audio()
 	active = false
 	paused = false
-	for voice in [impact,reaction,recovery,boost]+spatial: voice.stream_paused = false
+	for voice in [impact,contact,reaction,recovery,boost]+spatial: voice.stream_paused = false
 	projectiles.pause_audio(false)
 	race = null
 	system = null
 	local = null
 
 func reset_audio() -> void:
-	for voice in [impact,reaction,recovery,boost]+spatial: voice.stop()
+	for voice in [impact,contact,reaction,recovery,boost]+spatial: voice.stop()
 	projectiles.clear()
 	_cooldowns.clear()
 	_spinning = false
 	_impact_until = 0
+	_contact_until = 0
 	_impact_rank = 9
 	for slot in _slots: slot.until = 0;slot.score = INF
 
@@ -88,7 +91,7 @@ func set_active(value: bool) -> void:
 
 func pause_audio(value: bool) -> void:
 	paused = value
-	for voice in [impact,reaction,recovery,boost]+spatial: voice.stream_paused = value
+	for voice in [impact,contact,reaction,recovery,boost]+spatial: voice.stream_paused = value
 	projectiles.pause_audio(value)
 
 func _available() -> bool:
@@ -96,17 +99,17 @@ func _available() -> bool:
 
 func _note(event: StringName, gain: float, pitch := 1.0, duration := 0.0) -> void:
 	counts[event] = int(counts.get(event,0))+1
-	history.append({"event":event,"gain_db":gain,"pitch":pitch,"duration":duration})
+	history.append({"event":event,"gain_db":gain,"pitch":pitch,"duration":duration,"physics_frame":Engine.get_physics_frames(),"clock":clock})
 	if history.size() > 64: history.pop_front()
 
-func _play(voice: Node, stream: AudioStream, gain: float, pitch := 1.0) -> void:
+func _play(voice: Node, stream: AudioStream, gain: float, pitch := 1.0, start_seconds := 0.0) -> void:
 	voice.stop()
 	voice.stream = stream
 	voice.volume_db = gain
 	voice.pitch_scale = pitch
-	if output_enabled: voice.play()
+	if output_enabled: voice.play(start_seconds)
 
-func _world(event: StringName, stream: AudioStream, at: Vector3, gain: float, rank: int, pitch := 1.0, duration := 0.0) -> void:
+func _world(event: StringName, stream: AudioStream, at: Vector3, gain: float, rank: int, pitch := 1.0, duration := 0.0, start_seconds := 0.0) -> void:
 	if stream == null: return
 	var distance := at.distance_to(local.global_position)
 	if distance > 45: return
@@ -121,7 +124,7 @@ func _world(event: StringName, stream: AudioStream, at: Vector3, gain: float, ra
 	var length := duration if duration > 0 else stream.get_length()/pitch
 	_slots[selected] = {"until":clock+length,"score":score}
 	spatial[selected].global_position = at
-	_play(spatial[selected],stream,gain-6,pitch)
+	_play(spatial[selected],stream,gain-6,pitch,start_seconds)
 	_note(event,gain-6,pitch,length)
 
 func _critical(event: StringName, stream: AudioStream, gain: float, pitch: float, duration: float, rank: int) -> void:
@@ -141,8 +144,13 @@ func collision(a: KartController, b: KartController, at: Vector3, strength: floa
 	var gain := lerpf(-17,-9,intensity)+(1.0 if wall else 0.0)
 	var duration := lerpf(0.20,0.58,intensity) # Heavy contacts retain more of the original decay.
 	var event := &"wall" if wall else &"kart_collision"
-	if not race.ai_only and (a == local or b == local): _critical(event,profile.collision,gain,pitch,duration,1)
-	else: _world(event,profile.collision,at,gain,4,pitch,duration)
+	if not race.ai_only and (a == local or b == local):
+		# A collision starts now, independently of a still-playing item-hit tail.
+		var mix_gain := gain-4.0 if _impact_until > clock else gain
+		_contact_until = clock+duration
+		_play(contact,profile.collision,mix_gain,pitch,profile.collision_start_seconds)
+		_note(event,mix_gain,pitch,duration)
+	else: _world(event,profile.collision,at,gain,4,pitch,duration,profile.collision_start_seconds)
 
 func _on_contact(a: KartController,b: KartController,at: Vector3,strength: float) -> void:
 	collision(a,b,at,strength,false)
@@ -178,9 +186,10 @@ func observe_spin() -> void:
 	_spinning = spinning
 
 func _on_kart_reset() -> void:
-	for voice in [impact,reaction,recovery,boost]: voice.stop()
+	for voice in [impact,contact,reaction,recovery,boost]: voice.stop()
 	_spinning = false
 	_impact_until = 0
+	_contact_until = 0
 	_impact_rank = 9
 
 func _on_recovered() -> void:
@@ -201,11 +210,12 @@ func _physics_process(delta: float) -> void:
 		for normal in kart.environment_contacts: strength = maxf(strength,-kart.contact_velocity.dot(normal))
 		if strength > 2: collision(kart,null,kart.global_position,strength,true)
 	if _impact_until <= clock: impact.stop()
+	if _contact_until <= clock: contact.stop()
 	for index in spatial.size():
 		if _slots[index].until <= clock: spatial[index].stop()
 	projectiles.output_enabled = output_enabled
-	projectiles.update(system.actors,local)
+	projectiles.update(system.actors,local,delta)
 
 func _exit_tree() -> void:
 	unbind()
-	for voice in [impact,reaction,recovery,boost]+spatial: voice.stream = null
+	for voice in [impact,contact,reaction,recovery,boost]+spatial: voice.stream = null

@@ -7,6 +7,8 @@ func run(s: SceneTree) -> void:
  metadata.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/sound_of_speed_scope.json')).approved_code_hashes,true)
  metadata.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/item_box_audio_scope.json')).approved_code_hashes,true)
  metadata.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/consolidated_audio_scope.json')).approved_code_hashes,true)
+ metadata.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/race_day_menu_scope.json')).approved_code_hashes,true)
+ metadata.merge(JSON.parse_string(FileAccess.get_file_as_string('res://tests/fixtures/startup_cinematic_scope.json')).approved_code_hashes,true)
  for path in fixture.unchanged_runtime:s.check(FileAccess.get_sha256('res://'+path)==metadata.get(path,fixture.unchanged_runtime[path]),'Kart-only patch preserves '+path+' (later metadata maintenance allowed)')
  for path in fixture.approved_data_hashes:s.check(FileAccess.get_sha256('res://'+path)==fixture.approved_data_hashes[path],'Reviewed asset registration '+path)
  for pair in [[&'kat',&'alleycat'],[&'baron',&'sovereign']]:

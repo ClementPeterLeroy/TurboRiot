@@ -1,0 +1,145 @@
+{
+	"checks": 470,
+	"counts": {
+		"banana_drop": 1,
+		"banana_hit": 1,
+		"kart_collision": 3,
+		"mushroom": 1,
+		"respawn": 1,
+		"shell_hit": 2,
+		"shell_launch": 3,
+		"spinout": 2,
+		"wall": 2
+	},
+	"failures": 0,
+	"history": [
+		{
+			"clock": 0.0,
+			"duration": 0.0,
+			"event": "mushroom",
+			"gain_db": -12.0,
+			"physics_frame": 35062,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.0,
+			"duration": 1.03242630385488,
+			"event": "shell_launch",
+			"gain_db": -17.0,
+			"physics_frame": 35062,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.216666666666667,
+			"duration": 0.728775510204082,
+			"event": "shell_hit",
+			"gain_db": -9.0,
+			"physics_frame": 35076,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.216666666666667,
+			"duration": 0.0,
+			"event": "spinout",
+			"gain_db": -14.0,
+			"physics_frame": 35076,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.233333333333333,
+			"duration": 0.0,
+			"event": "respawn",
+			"gain_db": -11.0,
+			"physics_frame": 35077,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.233333333333333,
+			"duration": 0.683696145124717,
+			"event": "banana_drop",
+			"gain_db": -17.0,
+			"physics_frame": 35077,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.666666666666667,
+			"duration": 1.01616780045351,
+			"event": "banana_hit",
+			"gain_db": -15.0,
+			"physics_frame": 35103,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.700000000000001,
+			"duration": 1.03242630385488,
+			"event": "shell_launch",
+			"gain_db": -17.0,
+			"physics_frame": 35105,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.700000000000001,
+			"duration": 0.728775510204082,
+			"event": "shell_hit",
+			"gain_db": -9.0,
+			"physics_frame": 35105,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.700000000000001,
+			"duration": 0.0,
+			"event": "spinout",
+			"gain_db": -14.0,
+			"physics_frame": 35105,
+			"pitch": 1.0
+		},
+		{
+			"clock": 0.700000000000001,
+			"duration": 1.03242630385488,
+			"event": "shell_launch",
+			"gain_db": -17.0,
+			"physics_frame": 35105,
+			"pitch": 1.0
+		},
+		{
+			"clock": 1.7,
+			"duration": 0.221111111111111,
+			"event": "kart_collision",
+			"gain_db": -16.5555555555556,
+			"physics_frame": 35168,
+			"pitch": 1.0
+		},
+		{
+			"clock": 1.96666666666666,
+			"duration": 0.58,
+			"event": "kart_collision",
+			"gain_db": -9.0,
+			"physics_frame": 35184,
+			"pitch": 1.0
+		},
+		{
+			"clock": 1.96666666666666,
+			"duration": 0.58,
+			"event": "wall",
+			"gain_db": -8.0,
+			"physics_frame": 35184,
+			"pitch": 0.82
+		},
+		{
+			"clock": 2.7,
+			"duration": 0.411111030578613,
+			"event": "kart_collision",
+			"gain_db": -12.5555572509766,
+			"physics_frame": 35228,
+			"pitch": 1.0
+		},
+		{
+			"clock": 3.43333333333333,
+			"duration": 0.58,
+			"event": "wall",
+			"gain_db": -8.0,
+			"physics_frame": 35271,
+			"pitch": 0.82
+		}
+	]
+}

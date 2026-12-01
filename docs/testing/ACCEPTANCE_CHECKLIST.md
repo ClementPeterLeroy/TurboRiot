@@ -641,3 +641,54 @@ Keep checks 1-368 and their recorded history unchanged. Current development rema
 - [ ] **384. Lifecycle.** Pause/resume with live shells, vocal, collision and boost. Restart, finish and exit repeatedly; old voices/callbacks stop, no stale event enters the next race and still-valid shells are not restarted by a local recovery.
 - [ ] **385. Item-box/music regression.** Preserve box break/visual ticks/final confirmation and existing settings. Menu/general/final music, final-lap transitions and decoder-preserving pause are unchanged; Effects/Master control all new effects.
 - [ ] **386. Acceptance and device regression.** Test an exported full-grid build on target PC, prolonged play, real audio-device latency/headroom, perception/voice stealing and all retained gameplay/checkpoint/item/AI/high-speed stability regressions. Record explicit acceptance before release.
+
+
+## v0.7.4 - Wall timing and incoming red audio - manual acceptance pending
+
+Checks 1-386 and their history remain unchanged. Current development remains 0.7.4-dev - Sound of Speed.
+
+- [ ] **387. Immediate wall response.** Hit a wall normally and while a shell/banana impact tail is playing: the collision should sound at contact, without waiting roughly half a second or cutting off the dedicated item hit. Check the original reported case on the target audio device.
+- [ ] **388. Contact mix/lifecycle.** Review the new attack for clicks, heavy/soft intensity, simultaneous-contact balance, cooldown spam suppression, pause, recovery and restart. No gameplay collision behaviour changes.
+- [ ] **389. Incoming red prominence.** Have AI launch a red shell that actually targets the player: its flight is obvious and spatially readable with engine/music, including from behind and at longer range. Adjust subjective loudness only after listening.
+- [ ] **390. Threat selection.** With several closer green/owned/non-targeting shells, the actual pursuing red remains audible within the three-loop cap. No extra warning plays for a red targeting somebody else or an owned shell.
+- [ ] **391. Threat continuity.** Approach/retarget/pause/resume and expire/hit: gain changes do not restart the loop, physical targets/steering stay unchanged and the warning stops with its actual shell.
+- [ ] **392. Real-device acceptance.** Test busy-grid masking/headroom, multiple incoming reds, speakers/headphones and an exported build. Record physical-device latency and regress all retained audio/gameplay checks before accepting v0.7.4.
+
+
+## v0.7.5 - Race Day: initial menu/credits - manual acceptance pending
+
+Checks 1-392 retain their original scope/history. Initial UI work does not complete or release the whole Race Day patch.
+
+- [ ] **393. General menu artwork.** Home uses main_UI_Background.png with its original colours/composition and aspect-preserving cover crop. Logo, six existing options, showcase and visible focus remain readable; no stretch or unnecessary overlay.
+- [ ] **394. Dedicated credits artwork.** Credits uses credit_UI_background.png, distinct from the home image, with readable text and consistent branding.
+- [ ] **395. Complete content.** Compare both visible columns against resources/credit.txt: Creation on the left, Third-Party Software on the right, every contributor/content/software/copyright/disclaimer/independence entry intact and in its original category. No abbreviations or invented attribution.
+- [ ] **396. Single-page typography.** Both sections appear simultaneously with comfortable type, consistent wrapping/paragraph spacing and balanced columns; no scrolling, pagination, hidden lines, overlap or clipped footer.
+- [ ] **397. Resolutions and scaling.** Review 1920x1080, 1600x900, 1280x720, 960x540 and 1024x768 at UI scales 0.85/1.0/1.25, including fullscreen/window changes. Background proportions and complete credits remain correct; judge readability on the actual device.
+- [ ] **398. Navigation regression.** Mouse, arrows, D-pad/analog, Enter/A, Back and Escape/B retain the existing menu/credits routes and visible focus. Repeated entries/exits never leave obsolete pages or block other menus.
+- [ ] **399. Packaging and preservation.** An exported executable loads both supplied images and the complete credit.txt. Existing settings, selections, music/SFX, races/HUD/gameplay/circuits and all retained regressions remain intact.
+- [ ] **400. Race Day status.** Menu displays v0.7.5 - Race Day; metadata/docs match and prior history stays intact. Record artistic/device acceptance and the remaining planned Race Day work before accepting/releasing the patch.
+
+
+## v0.7.5 - Collision attack follow-up - manual acceptance pending
+
+Checks 1-400 and their history remain unchanged.
+
+- [ ] **401. Stronger immediate collision attack.** Recheck the reported late wall sound with the 105 ms recording start, both normally and during item reactions, on the actual audio device. The thump should feel immediate without clicks, false pre-contact cues, duplicate impacts or changed collision physics; retain existing audio/gameplay regressions.
+
+
+## v0.7.5 - Startup cinematic - manual acceptance pending
+
+Checks 1-401 and their recorded status remain unchanged. Current version stays 0.7.5-dev - Race Day; automation does not establish developer acceptance.
+
+- [ ] **402. Automatic launch.** F5/application launch immediately plays the supplied stadium movie. No menu, HUD, debug labels, skip button or prompt is visible.
+- [ ] **403. Once per session.** Settings, credits, a completed race and returning from gameplay all reach the menu without replaying the cinematic. Relaunching the application plays it again.
+- [ ] **404. Native presentation.** Playback is visually smooth at its original 1280x720/24 FPS; no corruption appears in later lightning frames. Window resizing and fullscreen preserve 16:9 with black letterboxing as needed.
+- [ ] **405. Logo timing.** Official transparent logo stays invisible until about 5.93 seconds, fades in over 0.5 seconds and remains through the actual end near 7.93 seconds.
+- [ ] **406. Logo layout.** Independent logo remains precisely centered and proportional at supported resolutions, UI scales and fullscreen; approximately 45% viewport width in 16:9.
+- [ ] **407. Transition.** Movie/logo fade to black, followed by the existing menu reveal, in roughly 0.6 seconds without flashes, loading text or duplicate menus.
+- [ ] **408. Audio handoff.** Original movie audio is audible with normal settings; existing menu music starts only during the reveal, without overlap or restarting on menu returns.
+- [ ] **409. Settings.** Previously saved resolution/fullscreen, Master/Music volume and mute apply from startup and persist into the menu; Effects remains independent.
+- [ ] **410. Input isolation.** Keyboard, mouse and controller cannot skip or activate an underlying menu. Holding Enter/A, a mouse button or stick through the end cannot unintentionally navigate/start a race; releasing restores normal navigation.
+- [ ] **411. Failure recovery.** Missing/incompatible video, stopped playback and a stalled decoder produce a diagnostic warning and safely open the menu. Failure cannot block the game indefinitely.
+- [ ] **412. Windows package.** Export includes the playable OGV and duration metadata, excludes the source MP4, plays without external codecs/programs and reaches the normal menu. Test a complete executable on the target PC.
+- [ ] **413. Lifecycle/regression.** Video/audio resources are released after transition. Credits, menu music, racer/circuit selection, pause, racing and all retained mechanics remain correct; close the window safely during movie/transition/menu.

@@ -1,0 +1,25 @@
+Creation
+CREATED BY ClementPeterLeroy
+Game Design · Programming · Project Management
+
+ORIGINAL CONTENT
+All original game content has been developed for Turbo Riot, including:
+- Game design and gameplay systems
+- 3D models, environments and visual assets
+- User interface and graphical design
+- Original music and sound effects
+
+© 2026 ClementPeterLeroy. All rights reserved.
+All original content created for Turbo Riot is protected by its respective intellectual property rights.
+
+
+Third-Party Software
+Turbo Riot is developed using Godot Engine and Blender.
+Godot Engine is free and open-source software distributed under the MIT License.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Blender is used as a 3D modelling and content creation tool.
+Blender is free and open-source software developed by the Blender Foundation.
+
+Turbo Riot is an independent project and is not affiliated with or endorsed by the software developers credited above.

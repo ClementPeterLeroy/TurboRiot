@@ -1,10 +1,53 @@
 # Turbo Riot validation
 
-Current development version: **0.7.3-dev**, Unreleased pending developer acceptance. The developer-confirmed classification is recorded in [CHANGELOG.md](../CHANGELOG.md); dated measurement artifacts retain their original filenames and contents.
+Current development version: **0.7.5-dev - Race Day**, Unreleased pending developer acceptance. The developer-confirmed classification is recorded in [CHANGELOG.md](../CHANGELOG.md); dated measurement artifacts retain their original filenames and contents.
 
 
 
 
+
+
+
+
+## v0.7.5 - Startup cinematic - 2026-12-01
+
+Native Theora/Vorbis playback, separate final-two-second logo and finished-signal 0.3/0.3-second menu handoff are implemented within **0.7.5-dev / 0.7.5.0 / Race Day**, Unreleased. Full suite **7,072/0**, including **297** startup/scope/failure checks; actual native playback **3,434/0**, existing menu **943/0**, music **1,944/0**, Blender audits **114/0 and 115/0**, isolated exported-pack playback **9/0**. All 190 frames decode at original 1280x720/24 FPS; measured duration **7.930 seconds**; native handoff **601.265 ms**.
+
+Editor import/export completed with the existing unsupported reserved `Race_Selection_Validation.wav` import/missing sample diagnostics and Windows certificate-store warning. The actual pack plays the cinematic and excludes source MP4, but is not a full executable/device acceptance. An externally changed `race_countdown.wav` was left untouched and excluded from preservation claims. See [startup details and limits](startup-cinematic.md) and [validation report](../artifacts/v075_startup_validation.json). Permanent manual checks **402-413** append to unchanged 1-401. No release/version advance or Git/GitHub operations.
+
+## v0.7.5 - Collision attack follow-up - 2026-12-01
+
+Runtime **0.7.5-dev / Windows 0.7.5.0 / Race Day**, Unreleased. Project audio resource overrides `collision_start_seconds` from **0.0353 to 0.105 s**. Another **69.7 ms** of the recording's beginning is skipped so the stronger hit body arrives earlier; actual-contact detection, independent collision voice and source WAV remain unchanged.
+
+Native wall/threat probe **12/0**, request-to-observed PCM **70.0 ms** in this run. Dummy output latency is zero; scheduling/physical output delay is not removed by a source start-offset change. This validates playback/lifecycle and preserves the red-threat regression, not subjective resolution of the original audible complaint. Manual check **401** extends unchanged 1-400. Full Godot suite **6,775 checks, zero failures**. Fresh report: `artifacts/v075_collision_attack_playback.json`; scope/files: `tests/fixtures/collision_attack_scope.json` and `artifacts/v075_collision_attack_files.json`. No version advance, source-audio edit or Git/GitHub operation.
+
+## v0.7.5 - Race Day: menu/credits - 2026-12-01
+
+**0.7.5-dev / Windows 0.7.5.0 / Race Day**, initial UI slice; remaining patch work and developer acceptance pending. [Assets, unchanged source content, layout, commands, screenshots and file scope](race-day-menu.md).
+
+Full Godot suite **6,775 checks / 0 failures**, including **940 menu/layout/scope checks**. Native focused validation **943/0** covers 1920x1080, 1600x900, 1280x720, 960x540 and 1024x768 at UI scales 0.85/1.0/1.25, plus actual fullscreen. It checks every source/rendered paragraph, unscrolled content height, column/footer bounds, complete section wording, original backgrounds, focus/Back callbacks and uninterrupted menu music. Headless editor import passes; unchanged native music PCM/loop/pause validation **1,603/0**.
+
+Windows data-pack export succeeds. Independent packed-resource and packed-application smoke runs load unchanged credit.txt/both textures, open the real two-column page and verify its content/layout. This is data-package validation, not an accepted executable/device release. Native captures are `artifacts/v075_home_1920x1080.png`, `v075_credits_1920x1080.png`, `v075_credits_1280x720.png`.
+
+Final documentation/preservation validation: **885 checks, zero failures**.
+
+**451 existing runtime/resource paths** are hash-preserved, including artwork, authoritative credits, audio, physics, AI, HUD logic and circuits. Six reviewed paths change: home/AlphaMenu presentation, only the application's show_credits body, and project/Windows/static-footer metadata. Explicit later overrides retain older fixtures/history; fresh reruns of old reports are archived under `artifacts/v075_menu_regression/` before historical originals are restored. Reports use `v075_menu_` prefixes; logs/temp pack are under ignored `.godot/v075_menu/`. The certificate-store warning remains unrelated.
+
+Checks **393-400** append to unchanged **1-392**. Remaining Race Day scope, artistic/readability review, physical controller/device testing and a Windows executable remain pending. No new race presentation/HUD/music/SFX/gameplay or circuit work, release declaration or Git/GitHub operation.
+
+## v0.7.4 - Wall timing and incoming-red correction - 2026-12-01
+
+**0.7.4-dev / Windows 0.7.4.0 / Sound of Speed**, Unreleased. [Diagnosis, exact mix/priority changes, files, commands and practical limits](wall-threat-audio.md).
+
+Full Godot suite **5,835/0**, including **459 correction/scope checks**; native wall/threat **12/0**; existing consolidated native **42/0**. Headless editor import passes. The old priority gate is reproduced under a shell-hit tail, while independent contact audio requests in the same frame. A real CharacterBody wall encounter records identical first-contact/audio-request physics frames. A real AI red-shell activation supplies the human target; priority, retarget/self cases, longer range, pause, no-restart and expiry are checked.
+
+With other channels isolated, the native probe records **54.8 ms** request-to-observed decoded collision PCM. At the controlled 30 m listening position incoming-red RMS is **0.006623**, ordinary flight **0.0002283**, ratio **29.0x**. Three-flight/engine/music sampled Master peak **0.0521** at isolated defaults. These are probe measurements, not universal gain/latency guarantees. Dummy reports zero hardware latency; real-device listening and the original symptom require manual confirmation.
+
+Only RaceEffectsAudio, ProjectileAudio and RaceAudioProfile change in runtime. **439 existing runtime/resource paths**, all WAVs, engine/drift/item-box/music, physics/AI/targeting and metadata are hash-preserved. Five local + four spatial + three flight players remain fixed and bounded. Existing action/impact cooldowns and Super Mushroom reservation are retained.
+
+Fresh evidence: `artifacts/v074_wall_threat_tests.json`, `v074_wall_threat_playback.json`, `v074_wall_threat_consolidated_regression.json`, `v074_wall_threat_inventory.json`; rerun copies of older reports are saved under `v074_wall_threat_regression/` before original JSONs are restored. Local logs: ignored `.godot/v074_wall_threat/`. The certificate-store warning remains unrelated.
+
+README/current guides/history/changelog and manual checks **387-392** are updated, preserving 1-386. No version advance, release claim, source-audio edits or Git/GitHub operations. Hardware output timing, perceived attack/whistle level, busy-grid masking and exported builds remain unaccepted.
 
 ## v0.7.4 - Consolidated Audio - 2026-12-01
 

@@ -1,0 +1,80 @@
+{
+  "version": "0.7.5-dev",
+  "title": "v0.7.5 - Race Day",
+  "status": "Unreleased, pending developer acceptance",
+  "created": [
+    "scripts/ui/startup_cinematic.gd",
+    "scripts/ui/startup_cinematic.gd.uid",
+    "scenes/ui/startup_cinematic.tscn",
+    "resources/px/intro_turbo_riot.ogv",
+    "resources/px/intro_turbo_riot.ogv.uid",
+    "resources/px/intro_turbo_riot.json",
+    "tools/convert_startup_video.py",
+    "tests/startup_cinematic_tests.gd",
+    "tests/startup_cinematic_tests.gd.uid",
+    "tests/validate_startup_playback.gd",
+    "tests/validate_startup_playback.gd.uid",
+    "tests/validate_startup_pack.gd",
+    "tests/validate_startup_pack.gd.uid",
+    "tests/fixtures/startup_cinematic_scope.json",
+    "docs/startup-cinematic.md"
+  ],
+  "modified": [
+    "CHANGELOG.md",
+    "README.md",
+    "ROADMAP.md",
+    "VERSIONING.md",
+    "docs/README.md",
+    "docs/architecture.md",
+    "docs/playable-alpha.md",
+    "docs/race-day-menu.md",
+    "docs/testing/ACCEPTANCE_CHECKLIST.md",
+    "docs/validation.md",
+    "docs/versioning-policy.md",
+    "export_presets.cfg",
+    "project.godot",
+    "scripts/app/application.gd",
+    "tests/additional_karts_tests.gd",
+    "tests/audit_city_architecture.py",
+    "tests/audit_city_transitions.py",
+    "tests/item_box_audio_tests.gd",
+    "tests/kart_audio_tests.gd",
+    "tests/menu_artwork_tests.gd",
+    "tests/race_effects_audio_tests.gd",
+    "tests/race_interface_tests.gd",
+    "tests/run_tests.gd",
+    "tests/selection_scope.gd",
+    "tests/wall_threat_audio_tests.gd"
+  ],
+  "external_changes_not_edited": [
+    "resources/sfx/race_countdown.wav"
+  ],
+  "fresh_regression_reports": [
+    "music_playback_validation.json",
+    "v061_city_feedback_contact.json",
+    "v074_consolidated_audio_tests.json",
+    "v074_wall_threat_tests.json"
+  ],
+  "preserved_historical_json_reports": 200,
+  "metadata_checked": [
+    "project.godot",
+    "export_presets.cfg",
+    "scenes/hud.tscn",
+    "VERSIONING.md",
+    "docs/versioning-policy.md"
+  ],
+  "git_operations": false,
+  "new_evidence": [
+    "artifacts/v075_startup_conversion.json",
+    "artifacts/v075_startup_headless.json",
+    "artifacts/v075_startup_native.json",
+    "artifacts/v075_startup_validation.json",
+    "artifacts/v075_startup_files.json",
+    "artifacts/v075_startup_letterbox.png",
+    "artifacts/v075_startup_logo.png",
+    "artifacts/v075_startup_roof_audit.json",
+    "artifacts/v075_startup_locality_audit.json",
+    "artifacts/v075_startup_regression/"
+  ],
+  "snapshot_limit": "Task-start hashes cover listed text/runtime/media paths; unsnapshotted pre-existing Blender/GLB/SVG and cache files are not inferred to be new files."
+}

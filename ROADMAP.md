@@ -1,6 +1,6 @@
 # Turbo Riot roadmap
 
-**Current development: v0.7.4-dev - Sound of Speed**, Unreleased pending developer acceptance. The [history](VERSIONING.md) records the complete development chronology; [CHANGELOG.md](CHANGELOG.md) retains technical entries; [version policy](docs/versioning-policy.md) owns metadata conventions and exact titles. This roadmap describes scope and priorities, not releases.
+**Current development: v0.7.5-dev - Race Day**, Unreleased pending developer acceptance. The [history](VERSIONING.md) records the complete development chronology; [CHANGELOG.md](CHANGELOG.md) retains technical entries; [version policy](docs/versioning-policy.md) owns metadata conventions and exact titles. This roadmap describes scope and priorities, not releases.
 
 ## Established milestone scope
 
@@ -15,7 +15,7 @@ These milestones retain their existing scope and evidence. Detailed implementati
 | v0.5.0 - Power-Up Mayhem | Momentum exchange, shared inventory, Mushroom/Red Shell/Green Shell/Banana (5A-5D), feedback and balancing; 5E reserved. |
 | v0.6.0 - Playable Alpha | Cohesive Quick Race/Time Trial application, configuration, pause/results/settings/audio. New circuit/framework work belongs to v0.6.1. |
 | v0.6.1 - Circuit Selection & First Testing Grounds | Circuit gallery, two initial beta circuits without finished environments, FPS/crossing corrections, subsequent Circuit 8/Serpent Coast/City Square environments and Blender/imported sandbox work. |
-| v0.7 - Game Identity | Original identity/assets, branding and presentation. v0.7.0 Menu and Music System Update; v0.7.1 Character Selection & AI Roster System; v0.7.2 Character selection and AI identity implementation; v0.7.3 Race Interface; v0.7.4 Sound of Speed (recorded driving/drift, item acquisition, collisions/recovery and bounded spatial power-up/projectile feedback). Original distribution-ready content remains required. |
+| v0.7 - Game Identity | Original identity/assets, branding and presentation. v0.7.0 Menu and Music System Update; v0.7.1 Character Selection & AI Roster System; v0.7.2 Character selection and AI identity implementation; v0.7.3 Race Interface; v0.7.4 Sound of Speed (recorded driving/drift, item acquisition, collisions/recovery and bounded spatial power-up/projectile feedback). v0.7.5 Race Day includes supplied home/credits artwork, the complete two-column credits page and the native once-per-session startup cinematic; remaining Race Day scope/acceptance are pending. Original distribution-ready content remains required. |
 
 The latest developer-reported released baseline remains v0.3.2. Later implementation does not establish acceptance. Current racing entry points are Quick Race and Time Trial; a complete Grand Prix mode is not implemented in this checkout.
 
@@ -52,6 +52,6 @@ Item 5E, extra items, shields/shockwaves, split-screen, free kart selection, per
 
 ## Acceptance and maintenance
 
-Keep all **386** cumulative acceptance checks and their recorded results, including the exact v0.2.0 ten-check baseline. Add stable criteria for each behavioural patch and rerun relevant regressions; do not replace older checks. Separate source inspection, automated results and developer-reported/manual acceptance.
+Keep all **413** cumulative acceptance checks and their recorded results, including the exact v0.2.0 ten-check baseline. Add stable criteria for each behavioural patch and rerun relevant regressions; do not replace older checks. Separate source inspection, automated results and developer-reported/manual acceptance.
 
 Actual changes belong in CHANGELOG.md; future scope belongs here. Never mark a new patch released before developer acceptance. Review README and version metadata at the end of each task; follow [the version policy](docs/versioning-policy.md) and [AGENTS.md](AGENTS.md). All automated version-control/Git/GitHub operations remain prohibited; the developer manages them manually through VS Code.

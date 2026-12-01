@@ -96,11 +96,11 @@ func run() -> void:
 	measure("banana deployment and slip")
 	local.clear_temporary_states();audio.reset_audio()
 	audio.collision(local,race.competitors[1].kart,local.global_position,4,false);await wait_wall(0.1)
-	var soft_gain:=audio.impact.volume_db
-	check(audio.impact.playing and audio.impact.pitch_scale==1,"Normal collision recording is short and standard pitch")
+	var soft_gain:=audio.contact.volume_db
+	check(audio.contact.playing and audio.contact.pitch_scale==1,"Normal collision recording is short and standard pitch")
 	await wait_wall(0.2)
 	audio.collision(local,null,local.global_position,20,true);await wait_wall(0.1)
-	check(audio.impact.playing and audio.impact.pitch_scale<1 and audio.impact.volume_db>soft_gain,"Heavy wall collision is lower/louder with retained decay")
+	check(audio.contact.playing and audio.contact.pitch_scale<1 and audio.contact.volume_db>soft_gain,"Heavy wall collision is lower/louder with retained decay")
 	measure("adaptive collisions")
 	var respawns: int=audio.counts.get(&"respawn",0)
 	local.global_position.y=-30;await wait_wall(0.1)
