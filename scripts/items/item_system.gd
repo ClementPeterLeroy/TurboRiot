@@ -78,7 +78,9 @@ func _competitor_state_changed(state: RaceSession.State, kart: KartController) -
 	if state!=RaceSession.State.FINISHED:return
 	kart.get_node("Inventory").clear()
 	for actor in actors:
-		if is_instance_valid(actor) and (actor.source==kart or actor.target==kart):actor.expire()
+		if is_instance_valid(actor):
+			if actor.source==kart:actor.expire()
+			elif actor.target==kart:actor.lose_target()
 
 func reset_items() -> void:
 	for actor in actors:
@@ -138,12 +140,18 @@ func activate(kart: KartController, inventory: KartInventory) -> bool:
 	feedback(kart.global_position, 1)
 	return true
 
+func eligible_target(candidate: KartController, owner: KartController) -> bool:
+	if not is_instance_valid(candidate) or candidate==owner or not candidate.driving_enabled or not candidate.get_collision_layer_value(2):return false
+	for record in race.competitors:
+		if record.kart==candidate:return record.session.state==RaceSession.State.RACING and not record.dnf
+	return false
+
 func target_ahead(kart: KartController, distance: float, alignment := 0.55) -> KartController:
 	var best: KartController
 	var nearest := distance
 	for record in race.competitors:
 		var other := record.kart
-		if other == kart or not other.driving_enabled or not other.get_collision_layer_value(2): continue
+		if not eligible_target(other,kart): continue
 		var difference := other.global_position - kart.global_position
 		difference.y = 0
 		if difference.length() < 0.1 or difference.length() >= nearest or difference.normalized().dot(-kart.global_basis.z) < alignment: continue

@@ -63,6 +63,7 @@ func _run() -> void:
 	await preload("res://tests/settings_page_tests.gd").new().run(self)
 	await preload("res://tests/contact_corrections_tests.gd").new().run(self)
 	await preload("res://tests/city_contact_tests.gd").new().run(self)
+	await preload("res://tests/shell_menu_tests.gd").new().run(self)
 	await root.get_node("MusicManager").shutdown() # Retire restarted menu decoders before engine exit.
 	print("Turbo Riot: %d checks, %d failures" % [checks, failures])
 	quit(1 if failures else 0)

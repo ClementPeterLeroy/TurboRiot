@@ -431,3 +431,12 @@ I reproduced the garden-to-avenue speed loss without braking or off-road handlin
 For item boxes I found that overlap polling already existed and had no speed requirement. The failed case was a full inventory marking the kart as handled before any award. Emptying that inventory while remaining stationary could never retry. I moved the contact latch after successful pickup, keeping one award per contact, the five-second respawn, existing feedback and item selection. Real stationary human/AI overlap tests reproduced the failure before the change and passed afterward.
 
 These corrections remain within 0.7.5-dev - Race Day, pending manual acceptance. They do not rebalance acceleration/friction or change other circuits.
+
+
+#### Shell eligibility, spin input and menu safe areas
+
+I kept red shells locked to the originally selected eligible racing opponent. A shot with no valid target, or one whose target disappears, finishes or leaves tracking range, now permanently switches to the existing green-shell movement and ricochet rules. It does not select another opponent. I adjusted finish cleanup so losing a target does not destroy the shell, while the existing owner-finish cleanup remains intact.
+
+I blocked red/green shell input in the human input provider during the existing spin and control-recovery state. Rejected presses do not consume the item or create a projectile. Holding that press through recovery cannot fire automatically; releasing and pressing again restores normal activation. I left AI item decisions and inventory/cooldown rules unchanged.
+
+I also tightened the home menu button stack: reference minimum heights decreased from 48 to 43, compact heights from 34 to 31 and gaps from 10 to 8 or 5 to 4. A responsive spacer provides lower-stripe clearance without moving or shrinking the logo or changing the right-side preview. The version now aligns with the content's left margin in the dark footer. I preserved button fonts, widths, colours, focus styles and navigation, and captured both layouts at 1280x720 and 1920x1080. These refinements remain within 0.7.5-dev - Race Day, pending developer acceptance.

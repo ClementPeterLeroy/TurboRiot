@@ -9,6 +9,10 @@ Current development version: **0.7.5-dev - Race Day**, Unreleased pending develo
 
 
 
+## v0.7.5 - Shell fallback/input and home safe areas - 2026-12-02
+
+Full suite **7,321/0**, native shell/menu **59/0**, all supported resolutions/UI scales and before/after captures at 1280x720 and 1920x1080. See [implementation, captures and limits](shell-menu-polish.md). Existing reserved-WAV/certificate-store import diagnostics remain; physical-controller and target-device acceptance are pending. Runtime **0.7.5-dev / 0.7.5.0 / Race Day**, Unreleased. Manual checks **455-465** append to unchanged 1-454. No Git operations.
+
 ## v0.7.5 - City Square and stationary loot contacts - 2026-12-01
 
 Full suite **7,262/0**, including **22** contact regressions. City supports three human-command initial speeds and nine fixed-lane AI cases without reproduced false ceiling contacts/near-stops. Stationary human/AI inventory-rejection cases fail before the latch change and pass afterward; moving collection, respawn, competing pickups and source-preservation regressions remain covered. Blender audits **114/0 and 115/0**. See [diagnosis, collision bake and limits](contact-corrections.md). Existing reserved-WAV/certificate import diagnostics persist. Version **0.7.5-dev / 0.7.5.0 / Race Day** remains Unreleased; manual checks **446-454** append to 1-445. No Git operations.

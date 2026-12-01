@@ -52,6 +52,6 @@ Item 5E, extra items, shields/shockwaves, split-screen, free kart selection, per
 
 ## Acceptance and maintenance
 
-Keep all **454** cumulative acceptance checks and their recorded results, including the exact v0.2.0 ten-check baseline. Add stable criteria for each behavioural patch and rerun relevant regressions; do not replace older checks. Separate source inspection, automated results and developer-reported/manual acceptance.
+Keep all **465** cumulative acceptance checks and their recorded results, including the exact v0.2.0 ten-check baseline. Add stable criteria for each behavioural patch and rerun relevant regressions; do not replace older checks. Separate source inspection, automated results and developer-reported/manual acceptance.
 
 Actual changes belong in CHANGELOG.md; future scope belongs here. Never mark a new patch released before developer acceptance. Review README and version metadata at the end of each task; follow [the version policy](docs/versioning-policy.md) and [AGENTS.md](AGENTS.md). All automated version-control/Git/GitHub operations remain prohibited; the developer manages them manually through VS Code.

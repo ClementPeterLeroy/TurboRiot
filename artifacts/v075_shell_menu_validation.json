@@ -1,0 +1,16 @@
+{
+  "version": "0.7.5-dev",
+  "windows_version": "0.7.5.0",
+  "status": "Unreleased",
+  "full_suite": {
+    "checks": 7321,
+    "failures": 0
+  },
+  "native": {
+    "checks": 59,
+    "failures": 0
+  },
+  "preserved_runtime_paths": 418,
+  "manual_acceptance": false,
+  "git_operations": false
+}

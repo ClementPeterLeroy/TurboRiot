@@ -59,6 +59,7 @@ selection.update(json.loads((ROOT/'tests/fixtures/startup_cinematic_scope.json')
 selection.update(json.loads((ROOT/'tests/fixtures/race_sequence_scope.json').read_text())['approved_code_hashes'])
 selection.update(json.loads((ROOT/'tests/fixtures/settings_page_scope.json').read_text())['approved_code_hashes'])
 selection.update(json.loads((ROOT/'tests/fixtures/contact_corrections_scope.json').read_text())['approved_code_hashes'])
+selection.update(json.loads((ROOT/'tests/fixtures/shell_menu_scope.json').read_text())['approved_code_hashes'])
 frozen.update({p:h for p,h in selection.items() if p in frozen})
 for path,digest in frozen.items():check(hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest,'Feature freeze: '+path)
 result={'checks':len(checks),'failures':sum(not c['pass'] for c in checks),'details':details,'results':checks}
@@ -66,6 +67,6 @@ output='v061_city_transitions_roof_audit.json' if local.exists() else 'v061_city
 if (ROOT/'tests/fixtures/music_update.json').exists():output='music_city_roof_audit.json'
 output='roster_integration_roof_audit.json'
 output='v071_roof_audit.json'
-output='v075_contacts_roof_audit.json'
+output='v075_shell_menu_roof_audit.json'
 (ROOT/'artifacts'/output).write_text(json.dumps(result,indent=2)+'\n');print('CITY_ARCHITECTURE_AUDIT',result['checks'],result['failures'],flush=True)
 if result['failures']:raise RuntimeError('Architecture audit failed')

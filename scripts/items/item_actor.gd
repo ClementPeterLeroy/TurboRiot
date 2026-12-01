@@ -10,12 +10,21 @@ var direction := Vector3.FORWARD
 var age := 0.0
 var bounces := 0
 var spent := false
+var green_fallback := false
 var settled := false
 var fall_speed := 0.0
 var _shape := SphereShape3D.new()
 var _model: Node3D
 
+func lose_target() -> void:
+	if definition.identifier!=&"5B":return
+	target=null;green_fallback=true
+
+func movement_definition() -> ItemDefinition:
+	return ItemCatalog.ITEMS[2] if green_fallback else definition
+
 func _ready() -> void:
+	if definition.identifier==&"5B" and not system.eligible_target(target,source):lose_target()
 	_shape.radius = 0.26 if definition.identifier != &"5D" else 0.45
 	_model = definition.model.instantiate()
 	_model.scale = Vector3.ONE * 0.65
@@ -24,14 +33,19 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	if spent: return
+	if definition.identifier==&"5B" and not green_fallback and not system.eligible_target(target,source):lose_target()
+	if definition.identifier==&"5B" and not green_fallback and is_instance_valid(target):
+		var separation:=target.global_position-global_position
+		separation.y=0
+		if separation.length()>definition.target_range:lose_target()
 	age += delta
-	if age >= definition.lifetime:
+	if age >= movement_definition().lifetime:
 		expire()
 		return
 	if definition.identifier == &"5D":
 		_update_banana(delta)
 		return
-	if definition.identifier == &"5B" and is_instance_valid(target) and target.driving_enabled and target.get_collision_layer_value(2):
+	if definition.identifier == &"5B" and not green_fallback and is_instance_valid(target):
 		var difference := target.global_position - global_position
 		difference.y = 0
 		if difference.length() <= definition.target_range and difference.length() > 0.01:
@@ -43,7 +57,7 @@ func _physics_process(delta: float) -> void:
 		global_position.y = support.position.y + 0.3
 		fall_speed = 0
 	else: fall_speed -= 18 * delta
-	var motion := direction * definition.speed * delta + Vector3.UP * fall_speed * delta
+	var motion := direction * movement_definition().speed * delta + Vector3.UP * fall_speed * delta
 	_sweep(motion)
 	rotation.y = atan2(-direction.x, -direction.z)
 
@@ -96,7 +110,7 @@ func _sweep(motion: Vector3) -> void:
 				fall_speed = 0
 			else: expire() # Obstacle tops are not ground-follow support.
 			return
-		if definition.identifier != &"5C" or bounces >= definition.maximum_bounces:
+		if not (definition.identifier == &"5C" or green_fallback) or bounces >= movement_definition().maximum_bounces:
 			expire()
 			return
 		bounces += 1

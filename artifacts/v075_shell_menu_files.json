@@ -1,0 +1,53 @@
+{
+  "version": "0.7.5-dev",
+  "modified": [
+    "CHANGELOG.md",
+    "README.md",
+    "ROADMAP.md",
+    "VERSIONING.md",
+    "docs/README.md",
+    "docs/testing/ACCEPTANCE_CHECKLIST.md",
+    "docs/validation.md",
+    "docs/versioning-policy.md",
+    "scripts/input/player_input.gd",
+    "scripts/items/item_actor.gd",
+    "scripts/items/item_system.gd",
+    "scripts/ui/home_presentation.gd",
+    "tests/additional_karts_tests.gd",
+    "tests/audit_city_architecture.py",
+    "tests/audit_city_transitions.py",
+    "tests/item_box_audio_tests.gd",
+    "tests/item_tests.gd",
+    "tests/kart_audio_tests.gd",
+    "tests/menu_artwork_tests.gd",
+    "tests/race_effects_audio_tests.gd",
+    "tests/race_interface_tests.gd",
+    "tests/run_tests.gd",
+    "tests/selection_scope.gd",
+    "tests/startup_cinematic_tests.gd",
+    "tests/wall_threat_audio_tests.gd"
+  ],
+  "created": [
+    "tests/shell_menu_tests.gd",
+    "tests/shell_menu_tests.gd.uid",
+    "tests/validate_shell_menu.gd",
+    "tests/validate_shell_menu.gd.uid",
+    "tests/fixtures/shell_menu_scope.json",
+    "docs/shell-menu-polish.md"
+  ],
+  "fresh_regressions": [
+    "v061_city_feedback_contact.json",
+    "v061_city_transitions_driving.json",
+    "v061_city_transitions_structure_physics.json",
+    "v074_consolidated_audio_tests.json",
+    "v074_wall_threat_tests.json"
+  ],
+  "metadata_checked": [
+    "project.godot",
+    "export_presets.cfg",
+    "scenes/hud.tscn",
+    "VERSIONING.md",
+    "docs/versioning-policy.md"
+  ],
+  "git_operations": false
+}

@@ -1,0 +1,27 @@
+{
+	"fountain_facade_clearance": 13.5,
+	"lanes": [
+		{
+			"airborne": 0,
+			"completed": true,
+			"lane": -6.0,
+			"last_offset": 1120.05017089844,
+			"maximum_y_step": 0.0261809825897217
+		},
+		{
+			"airborne": 0,
+			"completed": true,
+			"lane": 0.0,
+			"last_offset": 1120.06591796875,
+			"maximum_y_step": 0.00971722602844238
+		},
+		{
+			"airborne": 0,
+			"completed": true,
+			"lane": 6.0,
+			"last_offset": 1120.09240722656,
+			"maximum_y_step": 0.0262265205383301
+		}
+	],
+	"maximum_grade_factor": 0.143779456615448
+}

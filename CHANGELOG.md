@@ -11,6 +11,13 @@ Current development is **v0.7.5-dev - Race Day**, Unreleased pending developer a
 
 Menu/credits and startup cinematic implementations added; remaining Race Day work and developer acceptance are pending. Runtime **0.7.5-dev**, Windows **0.7.5.0**, player-facing **v0.7.5 - Race Day**. No earlier development patch is marked released by this version advance.
 
+### Red-shell fallback, spin input and home safe areas - 2026-12-02
+
+- Red shells lock the selected eligible RACING opponent. Missing, finished, removed or out-of-range targets enter permanent green-style movement/speed/lifetime/ricochet behaviour through the existing ItemActor, with no arbitrary reacquisition. Target-finish cleanup falls back rather than expiring; owner-finish cleanup is preserved.
+- Human PlayerInput suppresses red/green shell use through the existing spin/control-recovery state and latches rejected presses until release. Held inventory/cooldowns and AI activation are unchanged; normal drift/boost shell use remains available.
+- Home button minimum heights change 48 to 43 / compact 34 to 31, gaps 10 to 8 / compact 5 to 4, preserving font sizes, widths, styling and logo dimensions. A responsive local spacer keeps the six actions above lower decoration without changing the kart showcase. Version moves to the lower-left footer. Background artwork and all other screen implementations are unchanged.
+- Native shell/menu validation and before/after captures are recorded in [shell/menu polish](docs/shell-menu-polish.md). Manual criteria 455-465 append to unchanged 1-454. Version remains 0.7.5-dev / Windows 0.7.5.0 / Race Day, Unreleased.
+
 ### City Square and item contact corrections - 2026-12-01
 
 - Reproduced City garden/avenue speed collapses to zero during asphalt travel with no brake input, with erroneous downward contact normals from the old native road trimesh. A local regular contact patch replaces the problematic collision tessellation; exact rectangle clipping preserves original collision outside accepted cells. Center-height agreement is checked within 5 mm; discontinuous/border cells keep their original collision. Visible road/source meshes, route, scenery, physics constants and AI difficulty are unchanged.

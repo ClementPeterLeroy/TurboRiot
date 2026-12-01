@@ -751,3 +751,20 @@ Checks 1-445 and their recorded status remain unchanged.
 - [ ] **452. Feedback and respawn.** Existing break effect/sound and five-second timer remain intact; movement, empty/full inventory and existing cooldown behaviour remain correct.
 - [ ] **453. Lifecycle.** Recovery, restart, pre-race locks and finished ghosts retain item restrictions; no extra awards or stuck contact latches.
 - [ ] **454. Circuit/device regression.** Regress other circuits, checkpoints, normal momentum/drifting, target-PC frame pacing and sustained seven-racer City play before accepting this patch.
+
+
+## v0.7.5 - Red shell, player spin input and home safe areas - manual acceptance pending
+
+Checks 1-454 and their status remain unchanged.
+
+- [ ] **455. Valid lock.** A red shell follows only its selected eligible racing opponent; original homing rate, hit and wall rules remain intact.
+- [ ] **456. No target.** An empty/ineligible field produces a forward green-style shot, including existing ricochets, lifetime and destruction limits; no arbitrary target is selected.
+- [ ] **457. Target loss.** Removal, finish, invalid state or range loss permanently switches to green-style travel without reacquiring or crashing.
+- [ ] **458. Spin rejection.** Human red/green shell attempts during spin/control recovery preserve inventory and create no actor.
+- [ ] **459. No queued fire.** Hold a rejected press through recovery: no automatic launch. Release/repress fires immediately once control is restored.
+- [ ] **460. Driving regression.** Drift/boost shell input remains responsive, AI usage is unaffected and inventory/cooldowns are preserved.
+- [ ] **461. Footer.** Version is discreet, lower-left, aligned to content and clear of the right checkers and lower stripes.
+- [ ] **462. Button safe area.** All six consistent buttons have breathing room above/below, without touching decorative bands.
+- [ ] **463. Identity preservation.** Logo dimensions/proportions, background, button fonts/colours/focus and right-side kart/rotation remain unchanged.
+- [ ] **464. Responsive navigation.** Review all supported resolutions/UI scales and mouse, keyboard and physical controller access without clipping.
+- [ ] **465. Acceptance.** Compare before/after 1280x720 and 1920x1080 captures, then validate target-device presentation and retained race/menu regressions before release.

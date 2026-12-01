@@ -75,6 +75,7 @@ selection.update(json.loads((ROOT/'tests/fixtures/startup_cinematic_scope.json')
 selection.update(json.loads((ROOT/'tests/fixtures/race_sequence_scope.json').read_text())['approved_code_hashes'])
 selection.update(json.loads((ROOT/'tests/fixtures/settings_page_scope.json').read_text())['approved_code_hashes'])
 selection.update(json.loads((ROOT/'tests/fixtures/contact_corrections_scope.json').read_text())['approved_code_hashes'])
+selection.update(json.loads((ROOT/'tests/fixtures/shell_menu_scope.json').read_text())['approved_code_hashes'])
 expected.update({p:h for p,h in selection.items() if p in expected})
 for path,digest in expected.items():
     check(hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest,'File scope/hash: '+path)
@@ -108,7 +109,7 @@ report={'checks':len(results),'failures':sum(not r['passed'] for r in results),'
 output='music_city_locality_audit.json' if (ROOT/'tests/fixtures/music_update.json').exists() else 'v061_city_transitions_audit.json'
 output='roster_integration_locality_audit.json'
 output='v071_locality_audit.json'
-output='v075_contacts_locality_audit.json'
+output='v075_shell_menu_locality_audit.json'
 (ROOT/'artifacts'/output).write_text(json.dumps(report,indent=2)+'\n')
 print('CITY_TRANSITION_AUDIT',report['checks'],report['failures'],details,flush=True)
 if report['failures']:raise RuntimeError('Source/locality audit failed')

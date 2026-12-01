@@ -191,11 +191,12 @@ func _contacts(s: SceneTree, a: KartController, b: KartController, race: RaceMan
 	s.check(maximum_pairs == 1, "Reciprocal slide contacts resolve one unordered pair per tick")
 	s.check(a.position.distance_to(b.position) > 1.9, "Momentum exchange preserves physical nonpenetration")
 
-func _spawn(world: ItemSystem, index: int, owner: KartController, at: Vector3, direction := Vector3.FORWARD) -> ItemActor:
+func _spawn(world: ItemSystem, index: int, owner: KartController, at: Vector3, direction := Vector3.FORWARD, locked_target: KartController=null) -> ItemActor:
 	var actor := ItemActor.new()
 	actor.system = world
 	actor.source = owner
 	actor.definition = ItemCatalog.ITEMS[index]
+	actor.target=locked_target
 	actor.direction = direction
 	world.add_child(actor)
 	actor.global_position = at
@@ -208,7 +209,7 @@ func _actors(s: SceneTree, world: ItemSystem, a: KartController, b: KartControll
 	_place(b, Vector3(500, 0.5, 498))
 	for i in 20: await s.physics_frame
 	s.check(world.target_ahead(a, 40) == b and world.target_ahead(b, 40) == null, "Red-shell acquisition selects eligible ahead opponents, excludes owner and behind")
-	var red := _spawn(world, 1, a, Vector3(500, 0.3, 507))
+	var red := _spawn(world, 1, a, Vector3(500, 0.3, 507), Vector3.FORWARD, b)
 	red.target = b
 	var hit := false
 	for i in 35:
@@ -220,7 +221,7 @@ func _actors(s: SceneTree, world: ItemSystem, a: KartController, b: KartControll
 	for i in ceili((ItemCatalog.ITEMS[1].hit_seconds + ItemCatalog.ITEMS[1].control_recovery_seconds + 0.1) * 60): await s.physics_frame
 	s.check(b.effects.remaining == 0 and b.effects.grip_multiplier == 1, "Hit effect expires and restores normal handling")
 	_place(b, Vector3(505, 0.5, 499))
-	red = _spawn(world, 1, a, Vector3(500, 0.3, 507))
+	red = _spawn(world, 1, a, Vector3(500, 0.3, 507), Vector3.FORWARD, b)
 	red.target = b
 	var before := red.direction
 	await s.physics_frame

@@ -49,10 +49,17 @@ func get_command() -> DrivingCommand:
 			drifting = Input.is_joy_button_pressed(assigned_device, JOY_BUTTON_LEFT_SHOULDER)
 			item = Input.is_joy_button_pressed(assigned_device, JOY_BUTTON_B)
 		if not item: suppress_item_until_release = false
-		return DrivingCommand.new(gas, brake, steering, drifting, item and not suppress_item_until_release)
+		return DrivingCommand.new(gas, brake, steering, drifting, _shell_input(item))
 	if not Input.is_action_pressed("use_item"): suppress_item_until_release = false
 	return DrivingCommand.new(Input.get_action_strength("accelerate"),
-		Input.get_action_strength("brake"), Input.get_axis("steer_left", "steer_right"), Input.is_action_pressed("drift"), Input.is_action_pressed("use_item") and not suppress_item_until_release)
+		Input.get_action_strength("brake"), Input.get_axis("steer_left", "steer_right"), Input.is_action_pressed("drift"), _shell_input(Input.is_action_pressed("use_item")))
+
+func _shell_input(pressed: bool) -> bool:
+	var kart:=get_parent() as KartController
+	var inventory:=kart.get_node("Inventory") as KartInventory
+	if pressed and inventory.held and inventory.held.identifier in [&"5B",&"5C"] and kart.effects.total_rotation!=0 and kart.effects.active():
+		suppress_item_until_release=true
+	return pressed and not suppress_item_until_release
 
 func _axis_strength(value: float, action: String) -> float:
 	# Match InputMap normalization when polling one assigned device directly.
